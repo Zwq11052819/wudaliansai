@@ -1,0 +1,684 @@
+{
+ "PL": [
+  {
+   "code": "ARS",
+   "id": 9825,
+   "name": "Arsenal",
+   "shortName": "Arsenal",
+   "slug": "arsenal"
+  },
+  {
+   "code": "MCI",
+   "id": 8456,
+   "name": "Manchester City",
+   "shortName": "Man City",
+   "slug": "manchester-city"
+  },
+  {
+   "code": "BHA",
+   "id": 10204,
+   "name": "Brighton & Hove Albion",
+   "shortName": "Brighton",
+   "slug": "brighton-hove-albion"
+  },
+  {
+   "code": "LIV",
+   "id": 8650,
+   "name": "Liverpool",
+   "shortName": "Liverpool",
+   "slug": "liverpool"
+  },
+  {
+   "code": "BOU",
+   "id": 8678,
+   "name": "AFC Bournemouth",
+   "shortName": "Bournemouth",
+   "slug": "afc-bournemouth"
+  },
+  {
+   "code": "BRE",
+   "id": 9937,
+   "name": "Brentford",
+   "shortName": "Brentford",
+   "slug": "brentford"
+  },
+  {
+   "code": "LEE",
+   "id": 8463,
+   "name": "Leeds United",
+   "shortName": "Leeds",
+   "slug": "leeds-united"
+  },
+  {
+   "code": "TOT",
+   "id": 8586,
+   "name": "Tottenham Hotspur",
+   "shortName": "Tottenham",
+   "slug": "tottenham-hotspur"
+  },
+  {
+   "code": "HUL",
+   "id": 8667,
+   "name": "Hull City",
+   "shortName": "Hull",
+   "slug": "hull-city"
+  },
+  {
+   "code": "EVE",
+   "id": 8668,
+   "name": "Everton",
+   "shortName": "Everton",
+   "slug": "everton"
+  },
+  {
+   "code": "CHE",
+   "id": 8455,
+   "name": "Chelsea",
+   "shortName": "Chelsea",
+   "slug": "chelsea"
+  },
+  {
+   "code": "NEW",
+   "id": 10261,
+   "name": "Newcastle United",
+   "shortName": "Newcastle",
+   "slug": "newcastle-united"
+  },
+  {
+   "code": "AVL",
+   "id": 10252,
+   "name": "Aston Villa",
+   "shortName": "Aston Villa",
+   "slug": "aston-villa"
+  },
+  {
+   "code": "NFO",
+   "id": 10203,
+   "name": "Nottingham Forest",
+   "shortName": "Nottm Forest",
+   "slug": "nottingham-forest"
+  },
+  {
+   "code": "IPS",
+   "id": 9902,
+   "name": "Ipswich Town",
+   "shortName": "Ipswich",
+   "slug": "ipswich-town"
+  },
+  {
+   "code": "COV",
+   "id": 8669,
+   "name": "Coventry City",
+   "shortName": "Coventry",
+   "slug": "coventry-city"
+  },
+  {
+   "code": "FUL",
+   "id": 9879,
+   "name": "Fulham",
+   "shortName": "Fulham",
+   "slug": "fulham"
+  },
+  {
+   "code": "SUN",
+   "id": 8472,
+   "name": "Sunderland",
+   "shortName": "Sunderland",
+   "slug": "sunderland"
+  },
+  {
+   "code": "MUN",
+   "id": 10260,
+   "name": "Manchester United",
+   "shortName": "Man United",
+   "slug": "manchester-united"
+  },
+  {
+   "code": "CRY",
+   "id": 9826,
+   "name": "Crystal Palace",
+   "shortName": "Crystal Palace",
+   "slug": "crystal-palace"
+  }
+ ],
+ "PD": [
+  {
+   "code": "BAR",
+   "id": 8634,
+   "name": "Barcelona",
+   "shortName": "Barcelona",
+   "slug": "barcelona"
+  },
+  {
+   "code": "ATM",
+   "id": 9906,
+   "name": "Atlético Madrid",
+   "shortName": "Atlético Madrid",
+   "slug": "atletico-madrid"
+  },
+  {
+   "code": "RMA",
+   "id": 8633,
+   "name": "Real Madrid",
+   "shortName": "Real Madrid",
+   "slug": "real-madrid"
+  },
+  {
+   "code": "BET",
+   "id": 8603,
+   "name": "Real Betis",
+   "shortName": "Real Betis",
+   "slug": "real-betis"
+  },
+  {
+   "code": "SEV",
+   "id": 8302,
+   "name": "Sevilla",
+   "shortName": "Sevilla",
+   "slug": "sevilla"
+  },
+  {
+   "code": "RSO",
+   "id": 8560,
+   "name": "Real Sociedad",
+   "shortName": "Real Sociedad",
+   "slug": "real-sociedad"
+  },
+  {
+   "code": "RAC",
+   "id": 8696,
+   "name": "Racing Santander",
+   "shortName": "Racing Santander",
+   "slug": "racing-santander"
+  },
+  {
+   "code": "ATH",
+   "id": 8315,
+   "name": "Athletic Club",
+   "shortName": "Athletic Club",
+   "slug": "athletic-club"
+  },
+  {
+   "code": "ALA",
+   "id": 9866,
+   "name": "Deportivo Alavés",
+   "shortName": "Deportivo Alavés",
+   "slug": "deportivo-alaves"
+  },
+  {
+   "code": "VIL",
+   "id": 10205,
+   "name": "Villarreal",
+   "shortName": "Villarreal",
+   "slug": "villarreal"
+  },
+  {
+   "code": "ESP",
+   "id": 8558,
+   "name": "Espanyol",
+   "shortName": "Espanyol",
+   "slug": "espanyol"
+  },
+  {
+   "code": "OSA",
+   "id": 8371,
+   "name": "Osasuna",
+   "shortName": "Osasuna",
+   "slug": "osasuna"
+  },
+  {
+   "code": "DEP",
+   "id": 9783,
+   "name": "Deportivo A Coruña",
+   "shortName": "Deportivo A Coruña",
+   "slug": "deportivo-coruna"
+  },
+  {
+   "code": "RAY",
+   "id": 8370,
+   "name": "Rayo Vallecano",
+   "shortName": "Rayo Vallecano",
+   "slug": "rayo-vallecano"
+  },
+  {
+   "code": "CEL",
+   "id": 9910,
+   "name": "Celta Vigo",
+   "shortName": "Celta Vigo",
+   "slug": "celta-vigo"
+  },
+  {
+   "code": "VAL",
+   "id": 10267,
+   "name": "Valencia",
+   "shortName": "Valencia",
+   "slug": "valencia"
+  },
+  {
+   "code": "GET",
+   "id": 8305,
+   "name": "Getafe",
+   "shortName": "Getafe",
+   "slug": "getafe"
+  },
+  {
+   "code": "LEV",
+   "id": 8581,
+   "name": "Levante",
+   "shortName": "Levante",
+   "slug": "levante"
+  },
+  {
+   "code": "ELC",
+   "id": 10268,
+   "name": "Elche",
+   "shortName": "Elche",
+   "slug": "elche"
+  },
+  {
+   "code": "MAL",
+   "id": 9864,
+   "name": "Málaga",
+   "shortName": "Málaga",
+   "slug": "malaga"
+  }
+ ],
+ "SA": [
+  {
+   "code": "LAZ",
+   "id": 8543,
+   "name": "Lazio",
+   "shortName": "Lazio",
+   "slug": "lazio"
+  },
+  {
+   "code": "ROM",
+   "id": 8686,
+   "name": "Roma",
+   "shortName": "Roma",
+   "slug": "roma"
+  },
+  {
+   "code": "INT",
+   "id": 8636,
+   "name": "Inter",
+   "shortName": "Inter",
+   "slug": "inter"
+  },
+  {
+   "code": "MIL",
+   "id": 8564,
+   "name": "Milan",
+   "shortName": "Milan",
+   "slug": "milan"
+  },
+  {
+   "code": "COM",
+   "id": 10171,
+   "name": "Como",
+   "shortName": "Como",
+   "slug": "como"
+  },
+  {
+   "code": "FRO",
+   "id": 9891,
+   "name": "Frosinone",
+   "shortName": "Frosinone",
+   "slug": "frosinone"
+  },
+  {
+   "code": "JUV",
+   "id": 9885,
+   "name": "Juventus",
+   "shortName": "Juventus",
+   "slug": "juventus"
+  },
+  {
+   "code": "NAP",
+   "id": 9875,
+   "name": "Napoli",
+   "shortName": "Napoli",
+   "slug": "napoli"
+  },
+  {
+   "code": "BOL",
+   "id": 9857,
+   "name": "Bologna",
+   "shortName": "Bologna",
+   "slug": "bologna"
+  },
+  {
+   "code": "ATA",
+   "id": 8524,
+   "name": "Atalanta",
+   "shortName": "Atalanta",
+   "slug": "atalanta"
+  },
+  {
+   "code": "GEN",
+   "id": 10233,
+   "name": "Genoa",
+   "shortName": "Genoa",
+   "slug": "genoa"
+  },
+  {
+   "code": "CAG",
+   "id": 8529,
+   "name": "Cagliari",
+   "shortName": "Cagliari",
+   "slug": "cagliari"
+  },
+  {
+   "code": "TOR",
+   "id": 9804,
+   "name": "Torino",
+   "shortName": "Torino",
+   "slug": "torino"
+  },
+  {
+   "code": "MON",
+   "id": 6504,
+   "name": "Monza",
+   "shortName": "Monza",
+   "slug": "monza"
+  },
+  {
+   "code": "LEC",
+   "id": 9888,
+   "name": "Lecce",
+   "shortName": "Lecce",
+   "slug": "lecce"
+  },
+  {
+   "code": "FIO",
+   "id": 8535,
+   "name": "Fiorentina",
+   "shortName": "Fiorentina",
+   "slug": "fiorentina"
+  },
+  {
+   "code": "UDI",
+   "id": 8600,
+   "name": "Udinese",
+   "shortName": "Udinese",
+   "slug": "udinese"
+  },
+  {
+   "code": "SAS",
+   "id": 7943,
+   "name": "Sassuolo",
+   "shortName": "Sassuolo",
+   "slug": "sassuolo"
+  },
+  {
+   "code": "PAR",
+   "id": 10167,
+   "name": "Parma",
+   "shortName": "Parma",
+   "slug": "parma"
+  },
+  {
+   "code": "VEN",
+   "id": 7881,
+   "name": "Venezia",
+   "shortName": "Venezia",
+   "slug": "venezia"
+  }
+ ],
+ "BL1": [
+  {
+   "code": "BVB",
+   "id": 9789,
+   "name": "Borussia Dortmund",
+   "shortName": "Dortmund",
+   "slug": "borussia-dortmund"
+  },
+  {
+   "code": "FCB",
+   "id": 9823,
+   "name": "Bayern München",
+   "shortName": "Bayern München",
+   "slug": "bayern-munchen"
+  },
+  {
+   "code": "SCF",
+   "id": 8358,
+   "name": "Freiburg",
+   "shortName": "Freiburg",
+   "slug": "freiburg"
+  },
+  {
+   "code": "RBL",
+   "id": 178475,
+   "name": "RB Leipzig",
+   "shortName": "RB Leipzig",
+   "slug": "rb-leipzig"
+  },
+  {
+   "code": "B04",
+   "id": 8178,
+   "name": "Bayer Leverkusen",
+   "shortName": "Leverkusen",
+   "slug": "bayer-leverkusen"
+  },
+  {
+   "code": "SVW",
+   "id": 8697,
+   "name": "Werder Bremen",
+   "shortName": "Werder Bremen",
+   "slug": "werder-bremen"
+  },
+  {
+   "code": "SGE",
+   "id": 9810,
+   "name": "Eintracht Frankfurt",
+   "shortName": "Frankfurt",
+   "slug": "eintracht-frankfurt"
+  },
+  {
+   "code": "FCA",
+   "id": 8406,
+   "name": "Augsburg",
+   "shortName": "Augsburg",
+   "slug": "augsburg"
+  },
+  {
+   "code": "VFB",
+   "id": 10269,
+   "name": "VfB Stuttgart",
+   "shortName": "VfB Stuttgart",
+   "slug": "vfb-stuttgart"
+  },
+  {
+   "code": "KOE",
+   "id": 8722,
+   "name": "1. FC Köln",
+   "shortName": "Köln",
+   "slug": "1-fc-koln"
+  },
+  {
+   "code": "PAD",
+   "id": 8460,
+   "name": "Paderborn",
+   "shortName": "Paderborn",
+   "slug": "paderborn"
+  },
+  {
+   "code": "MAI",
+   "id": 9905,
+   "name": "Mainz 05",
+   "shortName": "Mainz",
+   "slug": "mainz-05"
+  },
+  {
+   "code": "ELV",
+   "id": 8232,
+   "name": "Elversberg",
+   "shortName": "Elversberg",
+   "slug": "elversberg"
+  },
+  {
+   "code": "HSV",
+   "id": 9790,
+   "name": "Hamburger SV",
+   "shortName": "Hamburger SV",
+   "slug": "hamburger-sv"
+  },
+  {
+   "code": "TSG",
+   "id": 8226,
+   "name": "Hoffenheim",
+   "shortName": "Hoffenheim",
+   "slug": "hoffenheim"
+  },
+  {
+   "code": "S04",
+   "id": 10189,
+   "name": "Schalke 04",
+   "shortName": "Schalke 04",
+   "slug": "schalke-04"
+  },
+  {
+   "code": "UNB",
+   "id": 8149,
+   "name": "Union Berlin",
+   "shortName": "Union Berlin",
+   "slug": "union-berlin"
+  },
+  {
+   "code": "BMG",
+   "id": 9788,
+   "name": "Borussia Mönchengladbach",
+   "shortName": "M'gladbach",
+   "slug": "borussia-monchengladbach"
+  }
+ ],
+ "FL1": [
+  {
+   "code": "PSG",
+   "id": 9847,
+   "name": "Paris Saint-Germain",
+   "shortName": "PSG",
+   "slug": "paris-saint-germain"
+  },
+  {
+   "code": "PFC",
+   "id": 6379,
+   "name": "Paris FC",
+   "shortName": "Paris FC",
+   "slug": "paris-fc"
+  },
+  {
+   "code": "OM",
+   "id": 8592,
+   "name": "Marseille",
+   "shortName": "Marseille",
+   "slug": "marseille"
+  },
+  {
+   "code": "SB29",
+   "id": 8521,
+   "name": "Brest",
+   "shortName": "Brest",
+   "slug": "brest"
+  },
+  {
+   "code": "LIL",
+   "id": 8639,
+   "name": "Lille",
+   "shortName": "Lille",
+   "slug": "lille"
+  },
+  {
+   "code": "NIC",
+   "id": 9831,
+   "name": "Nice",
+   "shortName": "Nice",
+   "slug": "nice"
+  },
+  {
+   "code": "OL",
+   "id": 9748,
+   "name": "Lyon",
+   "shortName": "Lyon",
+   "slug": "lyon"
+  },
+  {
+   "code": "ASM",
+   "id": 9829,
+   "name": "Monaco",
+   "shortName": "Monaco",
+   "slug": "monaco"
+  },
+  {
+   "code": "RCL",
+   "id": 8588,
+   "name": "Lens",
+   "shortName": "Lens",
+   "slug": "lens"
+  },
+  {
+   "code": "TFC",
+   "id": 9941,
+   "name": "Toulouse",
+   "shortName": "Toulouse",
+   "slug": "toulouse"
+  },
+  {
+   "code": "SRFC",
+   "id": 9851,
+   "name": "Rennes",
+   "shortName": "Rennes",
+   "slug": "rennes"
+  },
+  {
+   "code": "LOR",
+   "id": 8689,
+   "name": "Lorient",
+   "shortName": "Lorient",
+   "slug": "lorient"
+  },
+  {
+   "code": "LEM",
+   "id": 8682,
+   "name": "Le Mans",
+   "shortName": "Le Mans",
+   "slug": "le-mans"
+  },
+  {
+   "code": "STR",
+   "id": 9848,
+   "name": "Strasbourg",
+   "shortName": "Strasbourg",
+   "slug": "strasbourg"
+  },
+  {
+   "code": "TRO",
+   "id": 10242,
+   "name": "Troyes",
+   "shortName": "Troyes",
+   "slug": "troyes"
+  },
+  {
+   "code": "AUX",
+   "id": 8583,
+   "name": "Auxerre",
+   "shortName": "Auxerre",
+   "slug": "auxerre"
+  },
+  {
+   "code": "ANG",
+   "id": 8121,
+   "name": "Angers",
+   "shortName": "Angers",
+   "slug": "angers"
+  },
+  {
+   "code": "HAC",
+   "id": 9746,
+   "name": "Le Havre",
+   "shortName": "Le Havre",
+   "slug": "le-havre"
+  }
+ ]
+}

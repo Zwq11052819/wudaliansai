@@ -1,2 +1,154 @@
-# wudaliansai
-五大联赛和欧冠数据
+# 五大联赛 + 欧冠 · 球队数据分析
+
+一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-11-30，共 686 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每 12 小时自动更新并部署到静态托管。
+
+![工具预览](preview.png)
+
+![欧冠积分榜](preview-ucl.png)
+
+![胜平负预测](preview-prediction.png)
+
+![球员榜](preview-players.png)
+
+![伤停与阵容](preview-squad.png)
+
+## 功能
+
+- **积分榜**：20/18 队当前积分榜，支持按任意指标排序、中英文/缩写搜索、前四/欧战区/降级区标识。
+- **欧冠联赛阶段**：36 队单循环排名，前 8 直通 16 强、9–24 附加赛、25–36 出局；支持同一套积分榜、赛果、xG、攻防象限与球队对比分析。
+- **攻防象限**：场均进球 × 场均失球散点图，可一键切换为 **xG × xGA**；含联赛平均线、四象限、球队标签和悬浮数据卡。
+- **攻防榜**：进攻/防守 Top 10 条形榜，标注联赛平均位置。
+- **球队对比**：同联赛最多 4 队，六维百分位雷达图 + 18 项指标对比（含 xG/xGA/xG 差），自动高亮每项最佳；新增**胜平负概率预测**（可选主客队，Poisson 模型，含预期进球）。
+- **球队详情抽屉**：积分走势、能力百分位、主客场拆分、近 5 场比分、xG 表现、零封/大球/强强对话/赛程强度，以及**伤停名单（标注关键球员）与完整阵容**（按门将/后卫/中场/前锋分组）。
+- **球员榜**：当前联赛射手榜、助攻榜 Top 10（含出场数、所属球队），球员名中文音译并保留英文原名。
+- **赛果浏览**：按月份、球队筛选，按日期分组；点击队名查看详情。
+- **联赛对比**：五大联赛场均进球、场均 xG、主胜率、平局率、大 2.5 球、积分差等横向对比。
+- **实用细节**：深/浅主题、响应式移动端布局、CSV 导出（含 xG 字段）、键盘可操作、数据口径说明弹窗。
+
+## 使用
+
+直接双击打开：
+
+```text
+五大联赛球队数据分析工具.html
+```
+
+页面已经内嵌全部数据与脚本，可以复制到任何电脑离线打开，也可以放到静态网站托管。
+
+### 本地网页链接
+
+如果希望通过浏览器链接访问，而不是双击文件，可在项目根目录运行：
+
+```bash
+python -m http.server 8765 --directory site
+```
+
+然后打开 `http://127.0.0.1:8765/`。`site/` 是 A 档拆分版的发布镜像（`index.html` + `data.js` + `live.js` + `manifest.json`），页面打开后会轮询 `manifest.json`；重建后把 `dist/` 内容复制到 `site/` 即可。服务只暴露 `site/` 目录，不会暴露工作区其他文件。
+
+### 实时更新（A 档）
+
+零后端方案：GitHub Actions 每 12 小时跑一次 `pipeline.py`，把 `dist/` 部署到 GitHub Pages；前端每 60 秒轮询 `manifest.json`，发现版本变化后提示并刷新。
+
+- 定时：`.github/workflows/update.yml`，`0 */12 * * *`（UTC，约北京时间 08:00 / 20:00）
+- 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠）；`--full` 可同时刷新球员/阵容/伤停/中文名
+- 发布：GitHub Pages（Actions artifact），失败不覆盖上一版
+- 客户端：`src/live.js`，无 SSE、无 API，保留刷新前的联赛/页签/滚动位置
+- 本地验证：`python live/verify.py`；详细说明见 [live/README.md](live/README.md)
+
+> 赛果和 xG 是赛后数据，不是比赛中的秒级比分；A 档目标是“打开即最新一轮”。
+
+## 数据说明
+
+- 数据源：[football-data.co.uk](https://www.football-data.co.uk/)，2026/27 赛季五大联赛 CSV。该站点数据面向个人使用免费，**请勿用于商业产品或自动化数据训练**。
+- 欧冠数据源：[FotMob Champions League](https://www.fotmob.com/leagues/42/overview/champions-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
+- 球员榜数据源：[ESPN Soccer](https://www.espn.com/soccer/)，仅嵌入联赛进球/助攻 Top 10；球员名为中文音译并保留英文原名，球队名使用中文。
+- 阵容与伤停数据源：[FotMob](https://www.fotmob.com/)；覆盖 96 支球队的当前赛季阵容（2,546 名球员）、370 条伤停状态（其中 79 条为关键球员）。**关键球员定义为队内身价前 3，或身价 ≥ 3000 万欧元**（FotMob 估值），仅用于伤停重要性提示；伤停以数据源标注为准，可能未覆盖全部停赛。FotMob 为公开页面数据，建议仅用于个人分析，再分发前请核对数据源条款。
+- 球员中文名：MyMemory + 子代理模型机器音译，英文原名保留；个别冷门姓名可能存在非标准译法。
+- 欧冠暂未接入球员榜、阵容与伤停；欧冠球队详情中的这部分会显示暂无数据。
+- 覆盖：5 个国内联赛 + 欧冠，132 支球队（96 + 36）、686 场已进行比赛（截至 2026-11-30）；各队场次可能因延期/补赛不同（国内 11–14 场，欧冠 5 场）。
+- 原始数据包含比分、xG、射门、射正、角球、犯规、红黄牌等；**不含控球率、传球等事件数据**。
+- 所有积分、排名、场均、零封、大球率、主客场拆分、对手强度、百分位等指标均由原始数据在浏览器中计算。
+- 同分排名按「积分 → 净胜球 → 进球数」排序，未实现部分联赛的相互战绩细则；用于分析足够，但不应作为官方排名依据。
+- 赛季仍在进行中，页面显示的是当前积分榜和当前指标，会随数据更新变化。
+
+## 项目结构
+
+```text
+.
+├─ 五大联赛球队数据分析工具.html   # 构建产物：单文件离线工具
+├─ dist/                            # A 档拆分包（index/data.js/live.js/manifest）
+├─ site/                            # 静态服务镜像（dist 的副本，供本地/隧道访问）
+├─ live/                            # 采集流水线、静态预览、A 档自检
+├─ .github/workflows/update.yml     # 每 12 小时更新并部署 GitHub Pages
+├─ preview.png                      # 总览预览图
+├─ preview-ucl.png                  # 欧冠联赛阶段预览图
+├─ preview-prediction.png           # 球队对比胜平负预测预览图
+├─ preview-players.png              # 球员榜预览图
+├─ preview-squad.png                # 伤停与阵容预览图
+├─ README.md
+├─ data/raw/2026-27/               # 原始 CSV（五大联赛）+ ucl.json + 球员/阵容 JSON
+├─ src/
+│  ├─ index.template.html          # 页面骨架
+│  ├─ styles.css                   # 视觉样式
+│  ├─ data.js                      # 由 build_data.py 生成的嵌入数据
+│  ├─ util.js                      # 通用工具
+│  ├─ analytics.js                 # 赛果 → 指标计算引擎（纯函数）
+│  ├─ charts.js                    # 原生 SVG 图表
+│  ├─ app.js                       # 状态、渲染、交互
+│  ├─ build_data.py                # 原始 CSV/球员/阵容 JSON → data.js
+│  ├─ build_html.py                # 内联资源 → 单文件 HTML
+│  ├─ build_site.py                # data.js → dist/ 拆分包 + manifest
+│  ├─ live.js                      # A 档前端：轮询 manifest、提示刷新
+│  ├─ fetch_data.py                # 可选：重新下载球队赛果 CSV
+│  ├─ fetch_ucl.py                 # 可选：重新下载欧冠联赛阶段与逐场 xG
+│  ├─ fetch_players.py             # 可选：重新下载球员榜
+│  ├─ fetch_squads.py              # 可选：重新下载阵容与伤停
+│  └─ fetch_names_zh.py            # 可选：重新生成球员中文音译
+└─ test/
+   └─ analytics.test.js            # 数据一致性 / 指标单元测试
+```
+
+## 开发与重建
+
+需要 Python 3（仅标准库）和 Node.js（跑测试）。
+
+```bash
+# 可选：重新下载 2026/27 球队赛果（会覆盖 data/raw/2026-27 的 CSV）
+python src/fetch_data.py
+
+# 可选：重新下载欧冠联赛阶段与逐场 xG（会覆盖 ucl.json）
+python src/fetch_ucl.py
+
+# 可选：重新下载球员榜（会覆盖 data/raw/2026-27/players.json）
+python src/fetch_players.py
+
+# 可选：重新下载阵容与伤停（会覆盖 data/raw/2026-27/squads.json）
+python src/fetch_squads.py
+
+# 可选：重新生成球员中文音译（会写入 player_names_zh.json）
+python src/fetch_names_zh.py
+
+# 原始 CSV/球员/阵容 JSON → src/data.js
+python src/build_data.py
+
+# 内联 CSS/JS/数据 → 单文件 HTML
+python src/build_html.py
+
+# A 档：下载赛果 → data.js → dist/ 拆分包（含 manifest/版本号）
+python live/pipeline.py
+
+# A 档静态链路自检
+python live/verify.py
+
+# 数据一致性测试：场次、进失球平衡、积分公式、xG 覆盖、球员榜、阵容/伤停、中文名、排名、百分位等
+node test/analytics.test.js
+```
+
+## 实现要点
+
+- 数据层只存球队索引、比分与 xG，所有指标在浏览器端计算；`src/analytics.js` 是纯函数，可在 Node 中单测。
+- 图表全部由原生 SVG 生成，不依赖任何 CDN 或第三方库。
+- 页面使用 CSS 变量实现主题切换；图表颜色通过 `var(--series-*)` 等变量自动适配。
+- 单文件构建时由 Python 将样式、脚本、数据内联到 HTML，避免 `file://` 下的模块/跨域限制。
+- A 档拆分包把数据放到带内容哈希的 `data.js`，页面只保留视图外壳；`manifest.json` 是唯一版本入口，前端轮询它即可发现更新。
+- GitHub Actions 失败时不部署，线上保持上一版；所有资源用相对路径，兼容 GitHub Pages 的项目子路径。

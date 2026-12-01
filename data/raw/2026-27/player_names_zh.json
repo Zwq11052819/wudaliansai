@@ -1,0 +1,10234 @@
+{
+ "source": "MyMemory + 子代理模型",
+ "sourceUrl": "https://mymemory.translated.net/",
+ "names": {
+  "Erling Haaland": {
+   "zh": "埃尔林·哈兰德",
+   "source": "mymemory"
+  },
+  "Alexander Isak": {
+   "zh": "亚历山大·伊萨克",
+   "source": "mymemory"
+  },
+  "Nicolas Jackson": {
+   "zh": "尼古拉斯·杰克逊",
+   "source": "mymemory"
+  },
+  "Evanilson": {
+   "zh": "埃瓦尼尔松",
+   "source": "mymemory"
+  },
+  "Marcus Tavernier": {
+   "zh": "马库斯·塔弗尼尔",
+   "source": "mymemory"
+  },
+  "Thierno Barry": {
+   "zh": "蒂埃尔诺·巴里",
+   "source": "mymemory"
+  },
+  "Rayan Cherki": {
+   "zh": "拉扬·谢尔基",
+   "source": "mymemory"
+  },
+  "Dominic Calvert-Lewin": {
+   "zh": "多米尼克·卡尔弗特-勒温",
+   "source": "mymemory"
+  },
+  "Morgan Rogers": {
+   "zh": "摩根·罗杰斯",
+   "source": "mymemory"
+  },
+  "Oliver McBurnie": {
+   "zh": "奥利弗·麦克伯尼",
+   "source": "mymemory"
+  },
+  "Declan Rice": {
+   "zh": "德克兰·赖斯",
+   "source": "mymemory"
+  },
+  "Florian Wirtz": {
+   "zh": "弗洛里安·维尔茨",
+   "source": "mymemory"
+  },
+  "Johan Manzambi": {
+   "zh": "约翰·曼赞比",
+   "source": "mymemory"
+  },
+  "Bradley Barcola": {
+   "zh": "布拉德利·巴尔科拉",
+   "source": "mymemory"
+  },
+  "Jaidon Anthony": {
+   "zh": "贾登·安东尼",
+   "source": "mymemory"
+  },
+  "John McGinn": {
+   "zh": "约翰·麦金恩",
+   "source": "mymemory"
+  },
+  "Josko Gvardiol": {
+   "zh": "约什科-格瓦迪奥尔",
+   "source": "mymemory"
+  },
+  "Pascal Gross": {
+   "zh": "帕斯卡尔·格罗斯",
+   "source": "mymemory"
+  },
+  "Raphinha": {
+   "zh": "拉菲尼亚",
+   "source": "mymemory"
+  },
+  "Kylian Mbappé": {
+   "zh": "基利安·姆巴佩",
+   "source": "mymemory"
+  },
+  "Yassir Zabiri": {
+   "zh": "亚西尔·扎比里",
+   "source": "mymemory"
+  },
+  "Lamine Yamal": {
+   "zh": "拉明·亚马尔",
+   "source": "mymemory"
+  },
+  "Ante Budimir": {
+   "zh": "安特·布迪米尔",
+   "source": "mymemory"
+  },
+  "Fermín López": {
+   "zh": "费尔明·洛佩斯",
+   "source": "mymemory"
+  },
+  "Adrián Niño": {
+   "zh": "阿德里安·尼尼奥",
+   "source": "mymemory"
+  },
+  "Roberto Fernández": {
+   "zh": "罗伯托·费尔南德斯",
+   "source": "mymemory"
+  },
+  "Sergio Camello": {
+   "zh": "塞尔希奥·卡梅略",
+   "source": "mymemory"
+  },
+  "Fer Niño": {
+   "zh": "费尔·尼尼奥",
+   "source": "mymemory"
+  },
+  "Javi Hernandez": {
+   "zh": "哈维·埃尔南德斯",
+   "source": "mymemory"
+  },
+  "Anthony Gordon": {
+   "zh": "安东尼·戈登",
+   "source": "mymemory"
+  },
+  "Alberto Moleiro": {
+   "zh": "阿尔贝托·莫莱罗",
+   "source": "mymemory"
+  },
+  "Mariano Díaz": {
+   "zh": "马里亚诺·迪亚斯",
+   "source": "mymemory"
+  },
+  "Iñigo Vicente": {
+   "zh": "伊尼戈·比森特",
+   "source": "mymemory"
+  },
+  "Jude Bellingham": {
+   "zh": "朱德·贝林厄姆",
+   "source": "mymemory"
+  },
+  "Pedri": {
+   "zh": "佩德里",
+   "source": "mymemory"
+  },
+  "Álex Berenguer": {
+   "zh": "亚历克斯·贝伦格尔",
+   "source": "mymemory"
+  },
+  "Donyell Malen": {
+   "zh": "多尼尔·马伦",
+   "source": "mymemory"
+  },
+  "Gustavo Varela": {
+   "zh": "古斯塔沃·瓦雷拉",
+   "source": "mymemory"
+  },
+  "Antonio Raimondo": {
+   "zh": "安东尼奥·赖蒙多",
+   "source": "mymemory"
+  },
+  "Marcus Thuram": {
+   "zh": "马库斯·图拉姆",
+   "source": "mymemory"
+  },
+  "Nikola Krstovic": {
+   "zh": "尼古拉·克尔斯托维奇",
+   "source": "mymemory"
+  },
+  "Tasos Douvikas": {
+   "zh": "塔索斯·杜维卡斯",
+   "source": "mymemory"
+  },
+  "Adrien Rabiot": {
+   "zh": "阿德里安·拉比奥特",
+   "source": "mymemory"
+  },
+  "Milutin Osmajic": {
+   "zh": "米卢廷·奥斯马伊奇",
+   "source": "mymemory"
+  },
+  "Tijjani Noslin": {
+   "zh": "蒂贾尼·诺斯林",
+   "source": "mymemory"
+  },
+  "Pio Esposito": {
+   "zh": "皮奥·埃斯波西托",
+   "source": "mymemory"
+  },
+  "Mattia Zaccagni": {
+   "zh": "马蒂亚·扎卡尼",
+   "source": "mymemory"
+  },
+  "Nicola Zalewski": {
+   "zh": "尼古拉·扎莱夫斯基",
+   "source": "mymemory"
+  },
+  "Juan Miranda": {
+   "zh": "胡安·米兰达",
+   "source": "mymemory"
+  },
+  "Wesley": {
+   "zh": "韦斯利",
+   "source": "mymemory"
+  },
+  "Nico Paz": {
+   "zh": "尼科·帕斯",
+   "source": "mymemory"
+  },
+  "Yan Couto": {
+   "zh": "扬·库托",
+   "source": "mymemory"
+  },
+  "Giorgi Kvernadze": {
+   "zh": "乔吉·克韦尔纳泽",
+   "source": "mymemory"
+  },
+  "Romano Schmid": {
+   "zh": "罗曼诺·施米德",
+   "source": "mymemory"
+  },
+  "Niclas Füllkrug": {
+   "zh": "尼克拉斯·菲尔克鲁格",
+   "source": "mymemory"
+  },
+  "Patrik Schick": {
+   "zh": "帕特里克·希克",
+   "source": "mymemory"
+  },
+  "Michael Gregoritsch": {
+   "zh": "米夏埃尔·格雷戈里奇",
+   "source": "mymemory"
+  },
+  "Phillip Tietz": {
+   "zh": "菲利普·蒂茨",
+   "source": "mymemory"
+  },
+  "Younes Ebnoutalib": {
+   "zh": "尤尼斯·埃布努塔利布",
+   "source": "mymemory"
+  },
+  "Rômulo": {
+   "zh": "罗穆洛",
+   "source": "mymemory"
+  },
+  "Michael Olise": {
+   "zh": "迈克尔·奥利塞",
+   "source": "mymemory"
+  },
+  "Felix Nmecha": {
+   "zh": "菲利克斯·恩梅查",
+   "source": "mymemory"
+  },
+  "Igor Matanovic": {
+   "zh": "伊戈尔·马塔诺维奇",
+   "source": "mymemory"
+  },
+  "Jonathan Burkardt": {
+   "zh": "乔纳森·布尔卡特",
+   "source": "mymemory"
+  },
+  "Harry Kane": {
+   "zh": "哈里·凯恩",
+   "source": "mymemory"
+  },
+  "Antonio Nusa": {
+   "zh": "安东尼奥·努萨",
+   "source": "mymemory"
+  },
+  "Marco Grüll": {
+   "zh": "马尔科·格吕尔",
+   "source": "mymemory"
+  },
+  "Fabian Rieder": {
+   "zh": "法比安·里德尔",
+   "source": "mymemory"
+  },
+  "Brajan Gruda": {
+   "zh": "布拉扬·格鲁达",
+   "source": "mymemory"
+  },
+  "Albert Grønbaek": {
+   "zh": "阿尔伯特·格伦贝克",
+   "source": "mymemory"
+  },
+  "Derry Scherhant": {
+   "zh": "德里·舍尔汉特",
+   "source": "mymemory"
+  },
+  "Miguel Gutiérrez": {
+   "zh": "米格尔·古铁雷斯",
+   "source": "mymemory"
+  },
+  "Sheraldo Becker": {
+   "zh": "谢拉尔多·贝克尔",
+   "source": "mymemory"
+  },
+  "Tidiam Gomis": {
+   "zh": "蒂迪亚姆·戈米斯",
+   "source": "mymemory"
+  },
+  "Esteban Lepaul": {
+   "zh": "埃斯特班·勒波尔",
+   "source": "mymemory"
+  },
+  "Elye Wahi": {
+   "zh": "埃利·瓦伊",
+   "source": "mymemory"
+  },
+  "Lassine Sinayoko": {
+   "zh": "拉辛·西纳约科",
+   "source": "mymemory"
+  },
+  "Amine Gouiri": {
+   "zh": "阿米内·古伊里",
+   "source": "mymemory"
+  },
+  "Abdallah Sima": {
+   "zh": "阿卜杜拉·西马",
+   "source": "mymemory"
+  },
+  "Boulaye Dia": {
+   "zh": "布拉耶·迪亚",
+   "source": "mymemory"
+  },
+  "Cameron Archer": {
+   "zh": "卡梅伦·阿彻",
+   "source": "mymemory"
+  },
+  "Casper Tengstedt": {
+   "zh": "卡斯珀·滕施泰特",
+   "source": "mymemory"
+  },
+  "Louis Mafouta": {
+   "zh": "路易斯·马富塔",
+   "source": "mymemory"
+  },
+  "Ludovic Ajorque": {
+   "zh": "吕多维克·阿约克",
+   "source": "mymemory"
+  },
+  "Florian Thauvin": {
+   "zh": "弗洛里安·托万",
+   "source": "mymemory"
+  },
+  "Cristian Cásseres Jr.": {
+   "zh": "克里斯蒂安·卡塞雷斯二世",
+   "source": "mymemory"
+  },
+  "Gessime Yassine": {
+   "zh": "杰西姆·亚西内",
+   "source": "mymemory"
+  },
+  "Jonathan Clauss": {
+   "zh": "乔纳森·克劳斯",
+   "source": "mymemory"
+  },
+  "Corentin Tolisso": {
+   "zh": "科朗坦-托利索",
+   "source": "mymemory"
+  },
+  "Pablo Pagis": {
+   "zh": "帕布洛·帕吉斯",
+   "source": "mymemory"
+  },
+  "Romain Faivre": {
+   "zh": "罗曼·法伊夫尔",
+   "source": "mymemory"
+  },
+  "Zachary Athekame": {
+   "zh": "扎卡里·阿特卡梅",
+   "source": "mymemory"
+  },
+  "Antoine Semenyo": {
+   "zh": "安托万·塞梅尼奥",
+   "source": "mymemory"
+  },
+  "Martín Zubimendi": {
+   "zh": "马丁·苏维门迪",
+   "source": "mymemory"
+  },
+  "Bukayo Saka": {
+   "zh": "布卡约·萨卡",
+   "source": "mymemory"
+  },
+  "Luka Vušković": {
+   "zh": "卢卡·武什科维奇",
+   "source": "mymemory"
+  },
+  "Zadok Yohanna": {
+   "zh": "扎多克·约汉纳",
+   "source": "mymemory"
+  },
+  "Xavi Simons": {
+   "zh": "哈维·西蒙斯",
+   "source": "mymemory"
+  },
+  "Lucas Bergvall": {
+   "zh": "卢卡斯·贝格瓦尔",
+   "source": "mymemory"
+  },
+  "Sávio": {
+   "zh": "萨维奥",
+   "source": "mymemory"
+  },
+  "Yehor Yarmoliuk": {
+   "zh": "叶霍尔·亚尔莫柳克",
+   "source": "mymemory"
+  },
+  "Matias Fernandez-Pardo": {
+   "zh": "马蒂亚斯·费尔南德斯-帕尔多",
+   "source": "mymemory"
+  },
+  "Maxence Lacroix": {
+   "zh": "马克斯·拉克鲁瓦",
+   "source": "mymemory"
+  },
+  "Jorrel Hato": {
+   "zh": "约雷尔·哈托",
+   "source": "mymemory"
+  },
+  "Reece James": {
+   "zh": "里斯·詹姆斯",
+   "source": "mymemory"
+  },
+  "João Pedro": {
+   "zh": "若昂·佩德罗",
+   "source": "mymemory"
+  },
+  "Jamie Gittens": {
+   "zh": "杰米·吉滕斯",
+   "source": "mymemory"
+  },
+  "Caleb Yirenkyi": {
+   "zh": "卡勒布·伊伦基",
+   "source": "mymemory"
+  },
+  "Oscar Bobb": {
+   "zh": "奥斯卡·博布",
+   "source": "mymemory"
+  },
+  "Carlos Baleba": {
+   "zh": "卡洛斯·巴莱巴",
+   "source": "mymemory"
+  },
+  "Marcus Rashford": {
+   "zh": "马库斯·拉什福德",
+   "source": "mymemory"
+  },
+  "Benjamin Šeško": {
+   "zh": "本雅明·舍什科",
+   "source": "mymemory"
+  },
+  "Habib Diarra": {
+   "zh": "哈比卜·迪亚拉",
+   "source": "mymemory"
+  },
+  "Enzo Le Fée": {
+   "zh": "恩佐·勒费",
+   "source": "mymemory"
+  },
+  "Brian Brobbey": {
+   "zh": "布莱恩·布罗贝伊",
+   "source": "mymemory"
+  },
+  "Ismaïla Sarr": {
+   "zh": "伊斯梅拉·萨尔",
+   "source": "mymemory"
+  },
+  "Xavi Espart": {
+   "zh": "哈维·埃斯帕特",
+   "source": "mymemory"
+  },
+  "Marc Bernal": {
+   "zh": "马克·贝纳尔",
+   "source": "mymemory"
+  },
+  "Trent Alexander-Arnold": {
+   "zh": "特伦特·亚历山大-阿诺德",
+   "source": "mymemory"
+  },
+  "Rodrygo": {
+   "zh": "罗德里戈",
+   "source": "mymemory"
+  },
+  "Endrick": {
+   "zh": "恩德里克",
+   "source": "mymemory"
+  },
+  "Renato Veiga": {
+   "zh": "雷纳托·维加",
+   "source": "mymemory"
+  },
+  "Christantus Uche": {
+   "zh": "克里斯坦图斯·乌切",
+   "source": "mymemory"
+  },
+  "Petar Ratkov": {
+   "zh": "佩塔尔·拉特科夫",
+   "source": "mymemory"
+  },
+  "Kenneth Taylor": {
+   "zh": "肯尼思·泰勒",
+   "source": "mymemory"
+  },
+  "Strahinja Pavlović": {
+   "zh": "斯特拉希尼亚·帕夫洛维奇",
+   "source": "mymemory"
+  },
+  "Alessandro Bastoni": {
+   "zh": "亚历山德罗·巴斯托尼",
+   "source": "mymemory"
+  },
+  "Ange-Yoan Bonny": {
+   "zh": "安热-约安·博尼",
+   "source": "mymemory"
+  },
+  "Jesús Rodríguez": {
+   "zh": "赫苏斯·罗德里格斯",
+   "source": "mymemory"
+  },
+  "Moise Kean": {
+   "zh": "莫伊斯·基恩",
+   "source": "mymemory"
+  },
+  "Giovanni Leoni": {
+   "zh": "乔瓦尼·莱奥尼",
+   "source": "mymemory"
+  },
+  "Ryan Gravenberch": {
+   "zh": "瑞恩·赫拉芬贝赫",
+   "source": "mymemory"
+  },
+  "Cody Gakpo": {
+   "zh": "科迪·加克波",
+   "source": "mymemory"
+  },
+  "Hugo Ekitiké": {
+   "zh": "雨果·埃基蒂克",
+   "source": "mymemory"
+  },
+  "Khéphren Thuram-Ulien": {
+   "zh": "凯弗伦·图拉姆-尤利安",
+   "source": "mymemory"
+  },
+  "Kenan Yıldız": {
+   "zh": "肯南·耶尔德兹",
+   "source": "mymemory"
+  },
+  "Alisson Santos": {
+   "zh": "阿利松·桑托斯",
+   "source": "mymemory"
+  },
+  "Matteo Ruggeri": {
+   "zh": "马泰奥·鲁杰里",
+   "source": "mymemory"
+  },
+  "Amadou Onana": {
+   "zh": "阿马杜·奥纳纳",
+   "source": "mymemory"
+  },
+  "Leo Østigård": {
+   "zh": "莱奥·厄斯蒂高德",
+   "source": "mymemory"
+  },
+  "Morten Frendrup": {
+   "zh": "莫滕·弗伦德鲁普",
+   "source": "mymemory"
+  },
+  "Alessio Cacciamani": {
+   "zh": "阿莱西奥·卡恰马尼",
+   "source": "mymemory"
+  },
+  "Ivan Ilić": {
+   "zh": "伊万·伊利奇",
+   "source": "mymemory"
+  },
+  "Ismaël Koné": {
+   "zh": "伊斯梅尔·科内",
+   "source": "mymemory"
+  },
+  "Konstantinos Karetsas": {
+   "zh": "康斯坦蒂诺斯·卡雷察斯",
+   "source": "mymemory"
+  },
+  "Pablo Barrios": {
+   "zh": "巴勃罗·巴里奥斯",
+   "source": "mymemory"
+  },
+  "Ademola Lookman": {
+   "zh": "阿德莫拉·卢克曼",
+   "source": "mymemory"
+  },
+  "Castello Lukeba": {
+   "zh": "卡斯特洛·卢克巴",
+   "source": "mymemory"
+  },
+  "Assan Ouédraogo": {
+   "zh": "阿桑·韦德拉戈",
+   "source": "mymemory"
+  },
+  "Kacper Potulski": {
+   "zh": "卡斯佩尔·波图尔斯基",
+   "source": "mymemory"
+  },
+  "Nathan De Cat": {
+   "zh": "纳坦·德卡特",
+   "source": "mymemory"
+  },
+  "Alphonso Davies": {
+   "zh": "阿尔方索·戴维斯",
+   "source": "mymemory"
+  },
+  "Konrad Laimer": {
+   "zh": "孔拉德·莱默",
+   "source": "mymemory"
+  },
+  "Jamal Musiala": {
+   "zh": "贾马尔·穆西亚拉",
+   "source": "mymemory"
+  },
+  "Ismael Saibari": {
+   "zh": "伊斯梅尔·赛巴里",
+   "source": "mymemory"
+  },
+  "Tyler Morton": {
+   "zh": "泰勒·莫顿",
+   "source": "mymemory"
+  },
+  "Pavel Šulc": {
+   "zh": "帕维尔·舒尔茨",
+   "source": "mymemory"
+  },
+  "Nuno Mendes": {
+   "zh": "努诺·门德斯",
+   "source": "mymemory"
+  },
+  "Khvicha Kvaratskhelia": {
+   "zh": "赫维察·克瓦拉茨赫利亚",
+   "source": "mymemory"
+  },
+  "Désiré Doué": {
+   "zh": "德西雷·杜埃",
+   "source": "mymemory"
+  },
+  "Joaquín Panichelli": {
+   "zh": "华金·帕尼切利",
+   "source": "mymemory"
+  },
+  "Can Uzun": {
+   "zh": "詹·乌尊",
+   "source": "mymemory"
+  },
+  "Lewis Dunk": {
+   "zh": "刘易斯·邓克",
+   "source": "mymemory"
+  },
+  "Mats Wieffer": {
+   "zh": "马茨·维费尔",
+   "source": "mymemory"
+  },
+  "Matthew O'Riley": {
+   "zh": "马修·奥莱利",
+   "source": "mymemory"
+  },
+  "Malick Junior Yalcouyé": {
+   "zh": "马利克·尤尼奥尔·亚尔库耶",
+   "source": "mymemory"
+  },
+  "Stefanos Tzimas": {
+   "zh": "斯特凡诺斯·齐马斯",
+   "source": "mymemory"
+  },
+  "Kaoru Mitoma": {
+   "zh": "三笘薫",
+   "source": "mymemory"
+  },
+  "Evan Ferguson": {
+   "zh": "埃文·弗格森",
+   "source": "mymemory"
+  },
+  "Julián Araujo": {
+   "zh": "胡利安·阿拉乌霍",
+   "source": "mymemory"
+  },
+  "Juanlu Sánchez": {
+   "zh": "胡安卢·桑切斯",
+   "source": "mymemory"
+  },
+  "Ben Gannon-Doak": {
+   "zh": "本·甘农-多克",
+   "source": "mymemory"
+  },
+  "Alex Tóth": {
+   "zh": "亚历克斯·托特",
+   "source": "mymemory"
+  },
+  "Mateo Joseph": {
+   "zh": "马特奥·约瑟夫",
+   "source": "mymemory"
+  },
+  "Tosin Adarabioyo": {
+   "zh": "托辛·阿达拉比奥约",
+   "source": "mymemory"
+  },
+  "Mathys Tel": {
+   "zh": "马蒂斯·特尔",
+   "source": "mymemory"
+  },
+  "Mykhaylo Mudryk": {
+   "zh": "米哈伊洛·穆德里克",
+   "source": "mymemory"
+  },
+  "Wilson Odobert": {
+   "zh": "威尔逊·奥多贝特",
+   "source": "mymemory"
+  },
+  "Aaron Hickey": {
+   "zh": "阿伦·希基",
+   "source": "mymemory"
+  },
+  "Rico Henry": {
+   "zh": "里科·亨利",
+   "source": "mymemory"
+  },
+  "Antoni Milambo": {
+   "zh": "安东尼·米兰博",
+   "source": "mymemory"
+  },
+  "Callum Wilson": {
+   "zh": "卡勒姆·威尔逊",
+   "source": "mymemory"
+  },
+  "Lewie Coyle": {
+   "zh": "刘易斯·科伊尔",
+   "source": "mymemory"
+  },
+  "Charlie Hughes": {
+   "zh": "查理·休斯",
+   "source": "mymemory"
+  },
+  "Matt Targett": {
+   "zh": "马特·塔格特",
+   "source": "mymemory"
+  },
+  "Hidemasa Morita": {
+   "zh": "森田英正",
+   "source": "mymemory"
+  },
+  "Eliot Matazo": {
+   "zh": "埃利奥特·马塔佐",
+   "source": "mymemory"
+  },
+  "Joe Gelhardt": {
+   "zh": "乔·格尔哈特",
+   "source": "mymemory"
+  },
+  "Ilyas Ansah": {
+   "zh": "伊利亚斯·安萨",
+   "source": "mymemory"
+  },
+  "Tim Iroegbunam": {
+   "zh": "蒂姆·伊罗格布纳姆",
+   "source": "mymemory"
+  },
+  "Ewen Jaouen": {
+   "zh": "埃文·雅翁",
+   "source": "mymemory"
+  },
+  "Joelinton": {
+   "zh": "若埃林顿",
+   "source": "mymemory"
+  },
+  "Sean Steur": {
+   "zh": "肖恩·斯蒂尔",
+   "source": "mymemory"
+  },
+  "Nicolò Savona": {
+   "zh": "尼科洛·萨沃纳",
+   "source": "mymemory"
+  },
+  "Nicolás Domínguez": {
+   "zh": "尼古拉斯·多明格斯",
+   "source": "mymemory"
+  },
+  "Aurèle Amenda": {
+   "zh": "奥雷尔·阿门达",
+   "source": "mymemory"
+  },
+  "Luke Woolfenden": {
+   "zh": "卢克·伍尔芬登",
+   "source": "mymemory"
+  },
+  "Josh Eccles": {
+   "zh": "乔什·埃克尔斯",
+   "source": "mymemory"
+  },
+  "Haji Wright": {
+   "zh": "哈吉·赖特",
+   "source": "mymemory"
+  },
+  "Taiwo Awoniyi": {
+   "zh": "泰沃·阿沃尼伊",
+   "source": "mymemory"
+  },
+  "Benjamin Lecomte": {
+   "zh": "本雅明-勒孔特",
+   "source": "mymemory"
+  },
+  "Joachim Andersen": {
+   "zh": "约阿希姆·安德森",
+   "source": "mymemory"
+  },
+  "Emile Smith Rowe": {
+   "zh": "埃米尔·史密斯-罗",
+   "source": "mymemory"
+  },
+  "Noussair Mazraoui": {
+   "zh": "努赛尔·马兹拉维",
+   "source": "mymemory"
+  },
+  "Manuel Ugarte": {
+   "zh": "曼努埃尔·乌加特",
+   "source": "mymemory"
+  },
+  "Daniel Ballard": {
+   "zh": "丹尼尔·巴拉德",
+   "source": "mymemory"
+  },
+  "Omar Alderete": {
+   "zh": "奥马尔·阿尔德雷特",
+   "source": "mymemory"
+  },
+  "Granit Xhaka": {
+   "zh": "格拉尼特·扎卡",
+   "source": "mymemory"
+  },
+  "Romaine Mundle": {
+   "zh": "罗曼·蒙德尔",
+   "source": "mymemory"
+  },
+  "Chadi Riad": {
+   "zh": "查迪·里亚德",
+   "source": "mymemory"
+  },
+  "Takehiro Tomiyasu": {
+   "zh": "富安健洋",
+   "source": "mymemory"
+  },
+  "Andreas Christensen": {
+   "zh": "安德烈亚斯·克里斯滕森",
+   "source": "mymemory"
+  },
+  "Frenkie de Jong": {
+   "zh": "弗伦基·德容",
+   "source": "mymemory"
+  },
+  "Roony Bardghji": {
+   "zh": "鲁尼·巴尔吉",
+   "source": "mymemory"
+  },
+  "Hamza Abdelkarim": {
+   "zh": "哈姆扎·阿卜杜勒卡里姆",
+   "source": "mymemory"
+  },
+  "Raúl Asencio": {
+   "zh": "劳尔·阿森西奥",
+   "source": "mymemory"
+  },
+  "Giovani Lo Celso": {
+   "zh": "乔瓦尼·洛塞尔索",
+   "source": "mymemory"
+  },
+  "José Ángel Carmona": {
+   "zh": "何塞·安赫尔·卡莫纳",
+   "source": "mymemory"
+  },
+  "Marcão": {
+   "zh": "马尔康",
+   "source": "mymemory"
+  },
+  "Alfon González": {
+   "zh": "阿尔丰·冈萨雷斯",
+   "source": "mymemory"
+  },
+  "Igor Zubeldia": {
+   "zh": "伊戈尔·苏维尔迪亚",
+   "source": "mymemory"
+  },
+  "Álvaro Odriozola": {
+   "zh": "阿尔瓦罗·奥德里奥索拉",
+   "source": "mymemory"
+  },
+  "Yangel Herrera": {
+   "zh": "扬赫尔·埃雷拉",
+   "source": "mymemory"
+  },
+  "Ander Barrenetxea": {
+   "zh": "安德尔·巴雷内切亚",
+   "source": "mymemory"
+  },
+  "Álvaro Mantilla": {
+   "zh": "阿尔瓦罗·曼蒂利亚",
+   "source": "mymemory"
+  },
+  "Maguette Gueye": {
+   "zh": "马盖特·盖耶",
+   "source": "mymemory"
+  },
+  "Andrés Martín": {
+   "zh": "安德烈斯·马丁",
+   "source": "mymemory"
+  },
+  "Daniel Vivian": {
+   "zh": "丹尼尔·维维安",
+   "source": "mymemory"
+  },
+  "Unai Eguiluz": {
+   "zh": "乌奈·埃吉卢斯",
+   "source": "mymemory"
+  },
+  "Yuri Berchiche": {
+   "zh": "尤里·贝奇切",
+   "source": "mymemory"
+  },
+  "Gorka Guruzeta": {
+   "zh": "戈尔卡·古鲁塞塔",
+   "source": "mymemory"
+  },
+  "Maroan Sannadi": {
+   "zh": "马罗安·桑纳迪",
+   "source": "mymemory"
+  },
+  "Facundo Garcés": {
+   "zh": "法昆多·加尔塞斯",
+   "source": "mymemory"
+  },
+  "Hugo Novoa": {
+   "zh": "雨果·诺沃亚",
+   "source": "mymemory"
+  },
+  "Carlos Protesoni": {
+   "zh": "卡洛斯·普罗特索尼",
+   "source": "mymemory"
+  },
+  "Mikel Rodríguez": {
+   "zh": "米克尔·罗德里格斯",
+   "source": "mymemory"
+  },
+  "Lucas Boyé": {
+   "zh": "卢卡斯·博耶",
+   "source": "mymemory"
+  },
+  "Urko González": {
+   "zh": "乌尔科·冈萨雷斯",
+   "source": "mymemory"
+  },
+  "Álex Calatrava": {
+   "zh": "亚历克斯·卡拉特拉瓦",
+   "source": "mymemory"
+  },
+  "Juan Foyth": {
+   "zh": "胡安·福伊特",
+   "source": "mymemory"
+  },
+  "Alassane Diatta": {
+   "zh": "阿拉桑·迪亚塔",
+   "source": "mymemory"
+  },
+  "Nathan Saliba": {
+   "zh": "纳坦·萨利巴",
+   "source": "mymemory"
+  },
+  "Ilias Akhomach": {
+   "zh": "伊利亚斯·阿霍马赫",
+   "source": "mymemory"
+  },
+  "Aitor Fernández": {
+   "zh": "艾托尔·费尔南德斯",
+   "source": "mymemory"
+  },
+  "Abel Bretones": {
+   "zh": "阿韦尔·布雷托内斯",
+   "source": "mymemory"
+  },
+  "Rockson Yeboah": {
+   "zh": "罗克森·耶博阿",
+   "source": "mymemory"
+  },
+  "Bright Ede": {
+   "zh": "布莱特·埃德",
+   "source": "mymemory"
+  },
+  "Augusto Batalla": {
+   "zh": "奥古斯托·巴塔利亚",
+   "source": "mymemory"
+  },
+  "Luiz Felipe": {
+   "zh": "路易斯·费利佩",
+   "source": "mymemory"
+  },
+  "Abdoulaye Faye": {
+   "zh": "阿卜杜拉耶·法耶",
+   "source": "mymemory"
+  },
+  "Miguel Román": {
+   "zh": "米格尔·罗曼",
+   "source": "mymemory"
+  },
+  "Hugo González": {
+   "zh": "雨果·冈萨雷斯",
+   "source": "mymemory"
+  },
+  "Dimitri Foulquier": {
+   "zh": "迪米特里·富尔基耶",
+   "source": "mymemory"
+  },
+  "Jesús Vázquez": {
+   "zh": "赫苏斯·巴斯克斯",
+   "source": "mymemory"
+  },
+  "Diego López": {
+   "zh": "迭戈·洛佩斯",
+   "source": "mymemory"
+  },
+  "Sergi Canós": {
+   "zh": "塞尔吉·卡诺斯",
+   "source": "mymemory"
+  },
+  "Daniel Carvajal": {
+   "zh": "丹尼尔·卡瓦哈尔",
+   "source": "mymemory"
+  },
+  "Juanmi": {
+   "zh": "胡安米",
+   "source": "mymemory"
+  },
+  "Thomas Lemar": {
+   "zh": "托马斯·勒马尔",
+   "source": "mymemory"
+  },
+  "Yago Santiago": {
+   "zh": "亚戈·桑蒂亚戈",
+   "source": "mymemory"
+  },
+  "Jeremy Toljan": {
+   "zh": "耶雷米·托利扬",
+   "source": "mymemory"
+  },
+  "Manuel Sánchez": {
+   "zh": "曼努埃尔·桑切斯",
+   "source": "mymemory"
+  },
+  "Oriol Rey": {
+   "zh": "奥里奥尔·雷伊",
+   "source": "mymemory"
+  },
+  "Iván Romero": {
+   "zh": "伊万·罗梅罗",
+   "source": "mymemory"
+  },
+  "Joaquín Muñoz": {
+   "zh": "华金·穆尼奥斯",
+   "source": "mymemory"
+  },
+  "Julen Lobete": {
+   "zh": "胡伦·洛贝特",
+   "source": "mymemory"
+  },
+  "Aarón Ochoa": {
+   "zh": "阿隆·奥乔亚",
+   "source": "mymemory"
+  },
+  "Nuno Tavares": {
+   "zh": "努诺·塔瓦雷斯",
+   "source": "mymemory"
+  },
+  "Josip Šutalo": {
+   "zh": "约西普·舒塔洛",
+   "source": "mymemory"
+  },
+  "Adam Marušić": {
+   "zh": "亚当·马鲁希奇",
+   "source": "mymemory"
+  },
+  "Devyne Rensch": {
+   "zh": "德文·伦施",
+   "source": "mymemory"
+  },
+  "Lorenzo Pellegrini": {
+   "zh": "洛伦佐·佩莱格里尼",
+   "source": "mymemory"
+  },
+  "Pietro Terracciano": {
+   "zh": "皮耶特罗·泰拉恰诺",
+   "source": "mymemory"
+  },
+  "Matteo Gabbia": {
+   "zh": "马泰奥·加比亚",
+   "source": "mymemory"
+  },
+  "Ruben Loftus-Cheek": {
+   "zh": "鲁本·洛夫图斯-奇克",
+   "source": "mymemory"
+  },
+  "Luka Modrić": {
+   "zh": "卢卡·莫德里奇",
+   "source": "mymemory"
+  },
+  "Samuel Chukwueze": {
+   "zh": "萨穆埃尔·丘克维泽",
+   "source": "mymemory"
+  },
+  "Davide Bartesaghi": {
+   "zh": "达维德·巴尔特萨吉",
+   "source": "mymemory"
+  },
+  "Alexis Saelemaekers": {
+   "zh": "亚历克西斯·萨勒马科尔斯",
+   "source": "mymemory"
+  },
+  "Josep Martínez": {
+   "zh": "何塞普·马丁内斯",
+   "source": "mymemory"
+  },
+  "Hakan Çalhanoğlu": {
+   "zh": "哈坎·恰尔汉奥卢",
+   "source": "mymemory"
+  },
+  "Álex Valle": {
+   "zh": "亚历克斯·巴列",
+   "source": "mymemory"
+  },
+  "Willy Kambwala": {
+   "zh": "威利·坎布瓦拉",
+   "source": "mymemory"
+  },
+  "Luis Milla": {
+   "zh": "路易斯·米利亚",
+   "source": "mymemory"
+  },
+  "Daniel Bîrligea": {
+   "zh": "丹尼尔·比尔利加",
+   "source": "mymemory"
+  },
+  "Conor Bradley": {
+   "zh": "科诺尔·布拉德利",
+   "source": "mymemory"
+  },
+  "Kamil Grabara": {
+   "zh": "卡米尔·格拉巴拉",
+   "source": "mymemory"
+  },
+  "Manuel Locatelli": {
+   "zh": "曼努埃尔·洛卡特利",
+   "source": "mymemory"
+  },
+  "Nicolás González": {
+   "zh": "尼古拉斯·冈萨雷斯",
+   "source": "mymemory"
+  },
+  "Ukko Happonen": {
+   "zh": "乌科·哈波宁",
+   "source": "mymemory"
+  },
+  "Emil Holm": {
+   "zh": "埃米尔·霍尔姆",
+   "source": "mymemory"
+  },
+  "Lorenzo De Silvestri": {
+   "zh": "洛伦佐·德西尔维斯特里",
+   "source": "mymemory"
+  },
+  "Oussama El Azzouzi": {
+   "zh": "乌萨马·埃尔-阿祖齐",
+   "source": "mymemory"
+  },
+  "Jay Enem": {
+   "zh": "杰伊·埃内姆",
+   "source": "mymemory"
+  },
+  "Alex Meret": {
+   "zh": "亚历克斯·梅雷特",
+   "source": "mymemory"
+  },
+  "Alessandro Buongiorno": {
+   "zh": "亚历山德罗·布翁焦尔诺",
+   "source": "mymemory"
+  },
+  "Benoît Badiashile": {
+   "zh": "贝诺瓦·巴迪亚希勒",
+   "source": "mymemory"
+  },
+  "Giovanni Di Lorenzo": {
+   "zh": "乔瓦尼·迪洛伦佐",
+   "source": "mymemory"
+  },
+  "Kevin De Bruyne": {
+   "zh": "凯文·德布劳内",
+   "source": "mymemory"
+  },
+  "Antonio Vergara": {
+   "zh": "安东尼奥·韦尔加拉",
+   "source": "mymemory"
+  },
+  "Stanislav Lobotka": {
+   "zh": "斯坦尼斯拉夫·洛博特卡",
+   "source": "mymemory"
+  },
+  "Thomas Pompei": {
+   "zh": "托马斯·蓬佩伊",
+   "source": "mymemory"
+  },
+  "Marco Carnesecchi": {
+   "zh": "马尔科·卡尔内塞基",
+   "source": "mymemory"
+  },
+  "Odilon Kossounou": {
+   "zh": "奥迪隆·科苏努",
+   "source": "mymemory"
+  },
+  "Isak Hien": {
+   "zh": "伊萨克·希恩",
+   "source": "mymemory"
+  },
+  "Giacomo Raspadori": {
+   "zh": "贾科莫·拉斯帕多里",
+   "source": "mymemory"
+  },
+  "Tommaso Baldanzi": {
+   "zh": "托马索·巴尔丹齐",
+   "source": "mymemory"
+  },
+  "Lorenzo Colombo": {
+   "zh": "洛伦佐·科隆博",
+   "source": "mymemory"
+  },
+  "Ricardo Rodríguez": {
+   "zh": "里卡多·罗德里格斯",
+   "source": "mymemory"
+  },
+  "Ardian Ismajli": {
+   "zh": "阿尔迪安·伊斯马伊利",
+   "source": "mymemory"
+  },
+  "Rafik Belghali": {
+   "zh": "拉菲克·贝尔加利",
+   "source": "mymemory"
+  },
+  "Mattia Felici": {
+   "zh": "马蒂亚·费利奇",
+   "source": "mymemory"
+  },
+  "Joseph Liteta": {
+   "zh": "约瑟夫·利泰塔",
+   "source": "mymemory"
+  },
+  "Yvan Kouadio Maye": {
+   "zh": "伊万·夸迪奥·马耶",
+   "source": "mymemory"
+  },
+  "Michael Folorunsho": {
+   "zh": "迈克尔·福洛伦肖",
+   "source": "mymemory"
+  },
+  "Cyril Ngonge": {
+   "zh": "西里尔·恩贡格",
+   "source": "mymemory"
+  },
+  "Nicolò Bertola": {
+   "zh": "尼科洛·贝托拉",
+   "source": "mymemory"
+  },
+  "Jakub Piotrowski": {
+   "zh": "雅库布·皮奥特罗夫斯基",
+   "source": "mymemory"
+  },
+  "Idrissa Gueye": {
+   "zh": "伊德里萨·盖耶",
+   "source": "mymemory"
+  },
+  "Keinan Davis": {
+   "zh": "凯南·戴维斯",
+   "source": "mymemory"
+  },
+  "David de Gea": {
+   "zh": "大卫·德赫亚",
+   "source": "mymemory"
+  },
+  "Marin Pongračić": {
+   "zh": "马林·蓬格拉契奇",
+   "source": "mymemory"
+  },
+  "Viery": {
+   "zh": "维埃里",
+   "source": "mymemory"
+  },
+  "Fabiano Parisi": {
+   "zh": "法比亚诺·帕里西",
+   "source": "mymemory"
+  },
+  "Mohamed Kaba": {
+   "zh": "穆罕默德·卡巴",
+   "source": "mymemory"
+  },
+  "Santiago Pierotti": {
+   "zh": "圣地亚哥·皮耶罗蒂",
+   "source": "mymemory"
+  },
+  "Fedde Leysen": {
+   "zh": "费德·莱森",
+   "source": "mymemory"
+  },
+  "Daniel Boloca": {
+   "zh": "丹尼尔·博洛卡",
+   "source": "mymemory"
+  },
+  "Vasilije Adžić": {
+   "zh": "瓦西利耶·阿季奇",
+   "source": "mymemory"
+  },
+  "Bartol Franjić": {
+   "zh": "巴托尔·弗兰伊奇",
+   "source": "mymemory"
+  },
+  "Thierry Correia": {
+   "zh": "蒂埃里·科雷亚",
+   "source": "mymemory"
+  },
+  "Marin Šverko": {
+   "zh": "马林·什韦尔科",
+   "source": "mymemory"
+  },
+  "Dominik Drobnič": {
+   "zh": "多米尼克·德罗布尼奇",
+   "source": "mymemory"
+  },
+  "David Romero": {
+   "zh": "大卫·罗梅罗",
+   "source": "mymemory"
+  },
+  "Emre Can": {
+   "zh": "埃姆雷·詹",
+   "source": "mymemory"
+  },
+  "Samuele Inácio": {
+   "zh": "萨穆埃莱·伊纳西奥",
+   "source": "mymemory"
+  },
+  "Giannis Konstantelias": {
+   "zh": "扬尼斯·康斯坦泰利亚斯",
+   "source": "mymemory"
+  },
+  "Jordy Makengo": {
+   "zh": "乔迪·马肯戈",
+   "source": "mymemory"
+  },
+  "Florent Muslija": {
+   "zh": "弗洛伦特·穆斯利亚",
+   "source": "mymemory"
+  },
+  "Alexander Sørloth": {
+   "zh": "亚历山大·索洛斯",
+   "source": "mymemory"
+  },
+  "Marc Guiu": {
+   "zh": "马克·吉乌",
+   "source": "mymemory"
+  },
+  "Robert Andrich": {
+   "zh": "罗伯特·安德里希",
+   "source": "mymemory"
+  },
+  "Martin Terrier": {
+   "zh": "马丁·特里耶",
+   "source": "mymemory"
+  },
+  "Lucas Vázquez": {
+   "zh": "卢卡斯·巴斯克斯",
+   "source": "mymemory"
+  },
+  "Kennet Eichhorn": {
+   "zh": "肯内特·艾希霍恩",
+   "source": "mymemory"
+  },
+  "Moussa N'Diaye": {
+   "zh": "穆萨·恩迪亚耶",
+   "source": "mymemory"
+  },
+  "Jens Stage": {
+   "zh": "延斯·斯塔格",
+   "source": "mymemory"
+  },
+  "Felix Agu": {
+   "zh": "费利克斯·阿古",
+   "source": "mymemory"
+  },
+  "Keke Topp": {
+   "zh": "凯凯·托普",
+   "source": "mymemory"
+  },
+  "Justin Njinmah": {
+   "zh": "贾斯汀·恩金马",
+   "source": "mymemory"
+  },
+  "Salim Musah": {
+   "zh": "萨利姆·穆萨",
+   "source": "mymemory"
+  },
+  "Jeffrey Gouweleeuw": {
+   "zh": "杰弗里·古维利乌",
+   "source": "mymemory"
+  },
+  "Han-Noah Massengo": {
+   "zh": "汉-诺亚·马森戈",
+   "source": "mymemory"
+  },
+  "Steve Mounié": {
+   "zh": "史蒂夫·穆尼耶",
+   "source": "mymemory"
+  },
+  "Marcel Hoffmeier": {
+   "zh": "马塞尔·霍夫迈尔",
+   "source": "mymemory"
+  },
+  "Sebastian Klaas": {
+   "zh": "塞巴斯蒂安·克拉斯",
+   "source": "mymemory"
+  },
+  "Timur Gayret": {
+   "zh": "蒂穆尔·盖雷特",
+   "source": "mymemory"
+  },
+  "Oliver Batista Meier": {
+   "zh": "奥利弗·巴蒂斯塔·迈尔",
+   "source": "mymemory"
+  },
+  "Dominik Kohr": {
+   "zh": "多米尼克·科尔",
+   "source": "mymemory"
+  },
+  "Phillipp Mwene": {
+   "zh": "菲利普·姆韦内",
+   "source": "mymemory"
+  },
+  "Otto Ruoppi": {
+   "zh": "奥托·鲁奥皮",
+   "source": "mymemory"
+  },
+  "Silas Katompa Mvumpa": {
+   "zh": "西拉斯·卡汤帕·姆武帕",
+   "source": "mymemory"
+  },
+  "Bilal Nadir": {
+   "zh": "比拉尔·纳迪尔",
+   "source": "mymemory"
+  },
+  "Albert Sambi Lokonga": {
+   "zh": "阿尔伯特·桑比·洛孔加",
+   "source": "mymemory"
+  },
+  "Nicolai Remberg": {
+   "zh": "尼古莱·雷姆贝格",
+   "source": "mymemory"
+  },
+  "Miro Muheim": {
+   "zh": "米罗·穆海姆",
+   "source": "mymemory"
+  },
+  "Yussuf Poulsen": {
+   "zh": "尤素夫·鲍尔森",
+   "source": "mymemory"
+  },
+  "Nicholas Mickelson": {
+   "zh": "尼古拉斯·米克尔森",
+   "source": "mymemory"
+  },
+  "Noah Darvich": {
+   "zh": "诺亚·达尔维奇",
+   "source": "mymemory"
+  },
+  "Timo Becker": {
+   "zh": "蒂莫·贝克尔",
+   "source": "mymemory"
+  },
+  "Maximilian Wöber": {
+   "zh": "马克西米利安·沃贝尔",
+   "source": "mymemory"
+  },
+  "Ron Schallenberg": {
+   "zh": "罗恩·沙伦贝格",
+   "source": "mymemory"
+  },
+  "Bryan Lasme": {
+   "zh": "布莱恩·拉斯梅",
+   "source": "mymemory"
+  },
+  "Junior Dina Ebimbe": {
+   "zh": "朱尼奥尔·迪纳·埃比姆贝",
+   "source": "mymemory"
+  },
+  "Robin Hranác": {
+   "zh": "罗宾·赫拉纳克",
+   "source": "mymemory"
+  },
+  "Valentin Gendrey": {
+   "zh": "瓦朗坦·让德雷",
+   "source": "mymemory"
+  },
+  "Albian Hajdari": {
+   "zh": "阿尔比安·哈伊达里",
+   "source": "mymemory"
+  },
+  "Wouter Burger": {
+   "zh": "沃特·伯格",
+   "source": "mymemory"
+  },
+  "Jan Leszczyński": {
+   "zh": "扬·莱什琴斯基",
+   "source": "mymemory"
+  },
+  "Daiki Hashioka": {
+   "zh": "桥冈大树",
+   "source": "mymemory"
+  },
+  "Lukas Ullrich": {
+   "zh": "卢卡斯·乌尔里希",
+   "source": "mymemory"
+  },
+  "Enzo Leopold": {
+   "zh": "恩佐·莱奥波德",
+   "source": "mymemory"
+  },
+  "Robin Hack": {
+   "zh": "罗宾·哈克",
+   "source": "mymemory"
+  },
+  "Felix Uduokhai": {
+   "zh": "菲利克斯·乌杜奥凯",
+   "source": "mymemory"
+  },
+  "Andrik Markgraf": {
+   "zh": "安德里克·马尔克格拉夫",
+   "source": "mymemory"
+  },
+  "Josip Juranović": {
+   "zh": "约西普·尤拉诺维奇",
+   "source": "mymemory"
+  },
+  "Stanley N'Soki": {
+   "zh": "斯坦利·恩索基",
+   "source": "mymemory"
+  },
+  "Rani Khedira": {
+   "zh": "拉尼·赫迪拉",
+   "source": "mymemory"
+  },
+  "Robert Skov": {
+   "zh": "罗伯特·斯科夫",
+   "source": "mymemory"
+  },
+  "Livan Burcu": {
+   "zh": "利万·布尔库",
+   "source": "mymemory"
+  },
+  "Nhoa Sangui": {
+   "zh": "诺阿·桑吉",
+   "source": "mymemory"
+  },
+  "Derek Cornelius": {
+   "zh": "德里克·科尼利厄斯",
+   "source": "mymemory"
+  },
+  "Emerson": {
+   "zh": "埃默森",
+   "source": "mymemory"
+  },
+  "Geoffrey Kondogbia": {
+   "zh": "热弗里-孔多比亚",
+   "source": "mymemory"
+  },
+  "Brendan Chardonnet": {
+   "zh": "布伦丹·沙多内",
+   "source": "mymemory"
+  },
+  "Tiago Santos": {
+   "zh": "蒂亚戈·桑托斯",
+   "source": "mymemory"
+  },
+  "Tanguy Nianzou": {
+   "zh": "坦吉·尼安祖",
+   "source": "mymemory"
+  },
+  "Hamza Igamane": {
+   "zh": "哈姆扎·伊加马内",
+   "source": "mymemory"
+  },
+  "Manuel Neuer": {
+   "zh": "曼努埃尔·诺伊尔",
+   "source": "mymemory"
+  },
+  "Serge Gnabry": {
+   "zh": "塞尔吉·格纳布里",
+   "source": "mymemory"
+  },
+  "Clinton Mata": {
+   "zh": "克林顿·马塔",
+   "source": "mymemory"
+  },
+  "Mads Bidstrup": {
+   "zh": "马兹·比德斯特鲁普",
+   "source": "mymemory"
+  },
+  "Mohamed Ouédraogo": {
+   "zh": "穆罕默德·韦德拉戈",
+   "source": "mymemory"
+  },
+  "Julien Duranville": {
+   "zh": "朱利安·杜兰维尔",
+   "source": "mymemory"
+  },
+  "Marvin Schwäbe": {
+   "zh": "马文·施韦贝",
+   "source": "mymemory"
+  },
+  "Timo Hübers": {
+   "zh": "蒂莫·休伯斯",
+   "source": "mymemory"
+  },
+  "Alessio Castro-Montes": {
+   "zh": "阿莱西奥·卡斯特罗-蒙特斯",
+   "source": "mymemory"
+  },
+  "Rav van den Berg": {
+   "zh": "拉夫·范登贝格",
+   "source": "mymemory"
+  },
+  "Ellyes Skhiri": {
+   "zh": "埃利耶斯·斯希里",
+   "source": "mymemory"
+  },
+  "Imad Rondić": {
+   "zh": "伊马德·隆迪奇",
+   "source": "mymemory"
+  },
+  "Thijs Dallinga": {
+   "zh": "蒂斯·达林加",
+   "source": "mymemory"
+  },
+  "Maik Nawrocki": {
+   "zh": "迈克·纳夫罗茨基",
+   "source": "mymemory"
+  },
+  "Ruben Aguilar": {
+   "zh": "鲁本·阿吉拉尔",
+   "source": "mymemory"
+  },
+  "Odsonne Édouard": {
+   "zh": "奥德松内·爱德华",
+   "source": "mymemory"
+  },
+  "Philipp Köhn": {
+   "zh": "菲利普·肯",
+   "source": "mymemory"
+  },
+  "Mohammed Salisu": {
+   "zh": "穆罕默德·萨利苏",
+   "source": "mymemory"
+  },
+  "Aleksandr Golovin": {
+   "zh": "亚历山大·戈洛文",
+   "source": "mymemory"
+  },
+  "Stanis Idumbo": {
+   "zh": "斯塔尼斯·伊杜姆博",
+   "source": "mymemory"
+  },
+  "Paris Brunner": {
+   "zh": "帕里斯·布伦纳",
+   "source": "mymemory"
+  },
+  "Ansu Fati": {
+   "zh": "安苏·法蒂",
+   "source": "mymemory"
+  },
+  "Rasmus Nicolaisen": {
+   "zh": "拉斯穆斯·尼古拉森",
+   "source": "mymemory"
+  },
+  "Bandiougou Fadiga": {
+   "zh": "班迪乌古·法迪加",
+   "source": "mymemory"
+  },
+  "Mohamed Bamba": {
+   "zh": "莫哈梅德·班巴",
+   "source": "mymemory"
+  },
+  "Théo Eyoum": {
+   "zh": "特奥·埃尤姆",
+   "source": "mymemory"
+  },
+  "Adil Bourabaa": {
+   "zh": "阿迪尔·布拉巴",
+   "source": "mymemory"
+  },
+  "Djibril Sidibé": {
+   "zh": "吉布里尔·西迪贝",
+   "source": "mymemory"
+  },
+  "Martin Rossignol": {
+   "zh": "马丁·罗西尼奥尔",
+   "source": "mymemory"
+  },
+  "Ismaël Doukouré": {
+   "zh": "伊斯梅尔·杜库雷",
+   "source": "mymemory"
+  },
+  "Oso": {
+   "zh": "奥索",
+   "source": "mymemory"
+  },
+  "Dário Essugo": {
+   "zh": "达里奥·埃苏戈",
+   "source": "mymemory"
+  },
+  "Fabio Baldé": {
+   "zh": "法比奥·巴尔德",
+   "source": "mymemory"
+  },
+  "Paolo Gozzi": {
+   "zh": "保罗·戈齐",
+   "source": "mymemory"
+  },
+  "Bané Diatta": {
+   "zh": "巴内·迪亚塔",
+   "source": "mymemory"
+  },
+  "Bryan Okoh": {
+   "zh": "布莱恩·奥科",
+   "source": "mymemory"
+  },
+  "Lamine Sy": {
+   "zh": "拉明·西",
+   "source": "mymemory"
+  },
+  "Sékou Fofana": {
+   "zh": "塞库·福法纳",
+   "source": "mymemory"
+  },
+  "Assane Dioussé": {
+   "zh": "阿桑内·迪乌塞",
+   "source": "mymemory"
+  },
+  "Danny Namaso": {
+   "zh": "丹尼·纳马索",
+   "source": "mymemory"
+  },
+  "Lionel Mpasi-Nzau": {
+   "zh": "利奥内尔·姆帕西-恩扎乌",
+   "source": "mymemory"
+  },
+  "Stephan Zagadou": {
+   "zh": "斯蒂芬·扎加杜",
+   "source": "mymemory"
+  },
+  "Felix Mambimbi": {
+   "zh": "费利克斯·曼比姆比",
+   "source": "mymemory"
+  },
+  "Timothée Pembélé": {
+   "zh": "蒂莫泰·彭贝莱",
+   "source": "mymemory"
+  },
+  "Antoine Mendy": {
+   "zh": "安托万·门迪",
+   "source": "mymemory"
+  },
+  "Moïse Bombito": {
+   "zh": "莫伊塞·邦比托",
+   "source": "mymemory"
+  },
+  "Laurent Abergel": {
+   "zh": "洛朗·阿贝尔热尔",
+   "source": "mymemory"
+  },
+  "Jessic Ngankam": {
+   "zh": "杰西克·恩甘卡姆",
+   "source": "mymemory"
+  },
+  "Brice Samba": {
+   "zh": "布里斯·桑巴",
+   "source": "mymemory"
+  },
+  "Mahdi Camara": {
+   "zh": "马赫迪·卡马拉",
+   "source": "mymemory"
+  },
+  "Gianluigi Donnarumma": {
+   "zh": "詹卢伊吉·多纳鲁马",
+   "source": "mymemory"
+  },
+  "Rúben Dias": {
+   "zh": "鲁本·迪亚斯",
+   "source": "mymemory"
+  },
+  "Marc Guéhi": {
+   "zh": "马克·格伊",
+   "source": "mymemory"
+  },
+  "Rayan Aït-Nouri": {
+   "zh": "拉扬·艾特-努里",
+   "source": "mymemory"
+  },
+  "Vitor Reis": {
+   "zh": "维托尔·雷斯",
+   "source": "mymemory"
+  },
+  "Joško Gvardiol": {
+   "zh": "约什科·格瓦迪奥尔",
+   "source": "mymemory"
+  },
+  "Matheus Nunes": {
+   "zh": "马修斯·努涅斯",
+   "source": "mymemory"
+  },
+  "Nico O'Reilly": {
+   "zh": "尼科·奥莱利",
+   "source": "mymemory"
+  },
+  "Abdukodir Khusanov": {
+   "zh": "阿卜杜科迪尔·胡萨诺夫",
+   "source": "mymemory"
+  },
+  "Rico Lewis": {
+   "zh": "里科·刘易斯",
+   "source": "mymemory"
+  },
+  "Elliot Anderson": {
+   "zh": "埃利奥特·安德森",
+   "source": "mymemory"
+  },
+  "Enzo Fernández": {
+   "zh": "恩佐·费尔南德斯",
+   "source": "mymemory"
+  },
+  "Ayyoub Bouaddi": {
+   "zh": "阿尤布·布阿迪",
+   "source": "mymemory"
+  },
+  "Iliman Ndiaye": {
+   "zh": "伊利曼·恩迪亚耶",
+   "source": "mymemory"
+  },
+  "Jérémy Doku": {
+   "zh": "热雷米·多库",
+   "source": "mymemory"
+  },
+  "Allan": {
+   "zh": "阿兰",
+   "source": "mymemory"
+  },
+  "Phil Foden": {
+   "zh": "菲尔·福登",
+   "source": "mymemory"
+  },
+  "William Saliba": {
+   "zh": "威廉·萨利巴",
+   "source": "mymemory"
+  },
+  "Cristhian Mosquera": {
+   "zh": "克里斯蒂安·莫斯奎拉",
+   "source": "mymemory"
+  },
+  "Ben White": {
+   "zh": "本·怀特",
+   "source": "mymemory"
+  },
+  "Piero Hincapié": {
+   "zh": "皮耶罗·因卡皮耶",
+   "source": "mymemory"
+  },
+  "Gabriel": {
+   "zh": "加布里埃尔",
+   "source": "mymemory"
+  },
+  "Jurriën Timber": {
+   "zh": "尤里恩·廷伯",
+   "source": "mymemory"
+  },
+  "Ezri Konsa": {
+   "zh": "埃兹里·孔萨",
+   "source": "mymemory"
+  },
+  "Riccardo Calafiori": {
+   "zh": "里卡多·卡拉菲奥里",
+   "source": "mymemory"
+  },
+  "Martin Ødegaard": {
+   "zh": "马丁·厄德高",
+   "source": "mymemory"
+  },
+  "Eberechi Eze": {
+   "zh": "埃贝雷奇·埃泽",
+   "source": "mymemory"
+  },
+  "Bruno Guimarães": {
+   "zh": "布鲁诺·吉马良斯",
+   "source": "mymemory"
+  },
+  "Myles Lewis-Skelly": {
+   "zh": "迈尔斯·刘易斯-斯凯利",
+   "source": "mymemory"
+  },
+  "Viktor Gyökeres": {
+   "zh": "维克托·久克雷斯",
+   "source": "mymemory"
+  },
+  "Christos Tzolis": {
+   "zh": "克里斯托斯·佐利斯",
+   "source": "mymemory"
+  },
+  "Noni Madueke": {
+   "zh": "诺尼·马杜埃克",
+   "source": "mymemory"
+  },
+  "Kai Havertz": {
+   "zh": "凯·哈弗茨",
+   "source": "mymemory"
+  },
+  "Max Dowman": {
+   "zh": "马克斯·多曼",
+   "source": "mymemory"
+  },
+  "Bart Verbruggen": {
+   "zh": "巴特·韦布鲁根",
+   "source": "mymemory"
+  },
+  "Ferdi Kadıoğlu": {
+   "zh": "费尔迪·卡迪奥卢",
+   "source": "mymemory"
+  },
+  "Jack Hinshelwood": {
+   "zh": "杰克·欣谢尔伍德",
+   "source": "mymemory"
+  },
+  "Yasin Ayari": {
+   "zh": "亚辛·阿亚里",
+   "source": "mymemory"
+  },
+  "Georginio Rutter": {
+   "zh": "乔吉尼奥·鲁特尔",
+   "source": "mymemory"
+  },
+  "Yankuba Minteh": {
+   "zh": "扬库巴·明特",
+   "source": "mymemory"
+  },
+  "Charalampos Kostoulas": {
+   "zh": "哈拉兰波斯·科斯图拉斯",
+   "source": "mymemory"
+  },
+  "Diego Gómez": {
+   "zh": "迭戈·戈麦斯",
+   "source": "mymemory"
+  },
+  "Maxim De Cuyper": {
+   "zh": "马克西姆·德·奎珀",
+   "source": "mymemory"
+  },
+  "Djordje Petrović": {
+   "zh": "乔尔杰·佩特罗维奇",
+   "source": "mymemory"
+  },
+  "Adrien Truffert": {
+   "zh": "阿德里安·特鲁费尔",
+   "source": "mymemory"
+  },
+  "James Hill": {
+   "zh": "詹姆斯·希尔",
+   "source": "mymemory"
+  },
+  "Junior Kroupi": {
+   "zh": "朱尼奥尔·克鲁皮",
+   "source": "mymemory"
+  },
+  "Rayan": {
+   "zh": "拉扬·艾特-努里",
+   "source": "mymemory"
+  },
+  "James Trafford": {
+   "zh": "詹姆斯·特拉福德",
+   "source": "mymemory"
+  },
+  "Tarik Muharemović": {
+   "zh": "塔里克·穆哈雷莫维奇",
+   "source": "mymemory"
+  },
+  "Ethan Ampadu": {
+   "zh": "埃坦·安帕杜",
+   "source": "mymemory"
+  },
+  "Anton Stach": {
+   "zh": "安东·施塔赫",
+   "source": "mymemory"
+  },
+  "Noah Okafor": {
+   "zh": "诺阿·奥卡福尔",
+   "source": "mymemory"
+  },
+  "Jan Paul van Hecke": {
+   "zh": "扬·保罗·范赫克",
+   "source": "mymemory"
+  },
+  "Pedro Porro": {
+   "zh": "佩德罗·波罗",
+   "source": "mymemory"
+  },
+  "Micky van de Ven": {
+   "zh": "米基·范德文",
+   "source": "mymemory"
+  },
+  "Conor Gallagher": {
+   "zh": "康诺尔·加拉格尔",
+   "source": "mymemory"
+  },
+  "Archie Gray": {
+   "zh": "阿奇·格雷",
+   "source": "mymemory"
+  },
+  "Sandro Tonali": {
+   "zh": "桑德罗·托纳利",
+   "source": "mymemory"
+  },
+  "Mateus Fernandes": {
+   "zh": "马特乌斯·费尔南德斯",
+   "source": "mymemory"
+  },
+  "Mohammed Kudus": {
+   "zh": "穆罕默德·库杜斯",
+   "source": "mymemory"
+  },
+  "Omar Marmoush": {
+   "zh": "奥马尔·马尔穆什",
+   "source": "mymemory"
+  },
+  "Caoimhín Kelleher": {
+   "zh": "卡奥伊姆欣·凯莱赫",
+   "source": "mymemory"
+  },
+  "Sepp van den Berg": {
+   "zh": "塞普·范登贝格",
+   "source": "mymemory"
+  },
+  "Keane Lewis-Potter": {
+   "zh": "基恩·刘易斯-波特",
+   "source": "mymemory"
+  },
+  "Malick Diouf": {
+   "zh": "马利克·迪乌夫",
+   "source": "mymemory"
+  },
+  "Michael Kayode": {
+   "zh": "迈克尔·卡约德",
+   "source": "mymemory"
+  },
+  "Mamadou Sangaré": {
+   "zh": "马马杜·桑加雷",
+   "source": "mymemory"
+  },
+  "Mikkel Damsgaard": {
+   "zh": "米克尔·达姆斯高",
+   "source": "mymemory"
+  },
+  "Kevin Schade": {
+   "zh": "凯文·沙德",
+   "source": "mymemory"
+  },
+  "Igor Thiago": {
+   "zh": "伊戈尔·蒂亚戈",
+   "source": "mymemory"
+  },
+  "Dango Ouattara": {
+   "zh": "丹戈·瓦塔拉",
+   "source": "mymemory"
+  },
+  "Konstantinos Tzolakis": {
+   "zh": "康斯坦蒂诺斯·佐拉基斯",
+   "source": "mymemory"
+  },
+  "Christos Mouzakitis": {
+   "zh": "克里斯托斯·穆扎基蒂斯",
+   "source": "mymemory"
+  },
+  "Robinio Vaz": {
+   "zh": "罗比尼奥·瓦斯",
+   "source": "mymemory"
+  },
+  "Jarrad Branthwaite": {
+   "zh": "贾拉德·布兰斯韦特",
+   "source": "mymemory"
+  },
+  "Kiernan Dewsbury-Hall": {
+   "zh": "基尔南·杜斯伯里-霍尔",
+   "source": "mymemory"
+  },
+  "Hayden Hackney": {
+   "zh": "海登·哈克尼",
+   "source": "mymemory"
+  },
+  "James Garner": {
+   "zh": "詹姆斯·加纳",
+   "source": "mymemory"
+  },
+  "Harrison Armstrong": {
+   "zh": "哈里森·阿姆斯特朗",
+   "source": "mymemory"
+  },
+  "Valentino Livramento": {
+   "zh": "瓦伦蒂诺·利夫拉门托",
+   "source": "mymemory"
+  },
+  "Lewis Hall": {
+   "zh": "刘易斯·霍尔",
+   "source": "mymemory"
+  },
+  "Sven Botman": {
+   "zh": "斯文·博特曼",
+   "source": "mymemory"
+  },
+  "Malick Thiaw": {
+   "zh": "马利克·蒂亚乌",
+   "source": "mymemory"
+  },
+  "Amar Dedić": {
+   "zh": "阿马尔·德迪奇",
+   "source": "mymemory"
+  },
+  "Nico González": {
+   "zh": "尼科·冈萨雷斯",
+   "source": "mymemory"
+  },
+  "Aladji Bamba": {
+   "zh": "阿拉吉·班巴",
+   "source": "mymemory"
+  },
+  "Jacob Ramsey": {
+   "zh": "雅各布·拉姆塞",
+   "source": "mymemory"
+  },
+  "Lewis Miley": {
+   "zh": "刘易斯·米利",
+   "source": "mymemory"
+  },
+  "William Osula": {
+   "zh": "威廉·奥苏拉",
+   "source": "mymemory"
+  },
+  "Bazoumana Touré": {
+   "zh": "巴祖马纳·图雷",
+   "source": "mymemory"
+  },
+  "Anthony Elanga": {
+   "zh": "安东尼·埃兰加",
+   "source": "mymemory"
+  },
+  "Mike Penders": {
+   "zh": "迈克·彭德斯",
+   "source": "mymemory"
+  },
+  "Wesley Fofana": {
+   "zh": "韦斯利·福法纳",
+   "source": "mymemory"
+  },
+  "Levi Colwill": {
+   "zh": "利维·科尔威尔",
+   "source": "mymemory"
+  },
+  "Malo Gusto": {
+   "zh": "马洛·古斯托",
+   "source": "mymemory"
+  },
+  "Marco Palestra": {
+   "zh": "马尔科·帕莱斯特拉",
+   "source": "mymemory"
+  },
+  "Valentín Barco": {
+   "zh": "巴伦丁·巴尔科",
+   "source": "mymemory"
+  },
+  "Cole Palmer": {
+   "zh": "科尔·帕尔默",
+   "source": "mymemory"
+  },
+  "Moisés Caicedo": {
+   "zh": "莫伊塞斯·凯塞多",
+   "source": "mymemory"
+  },
+  "Pedro Neto": {
+   "zh": "佩德罗·内托",
+   "source": "mymemory"
+  },
+  "Geovany Quenda": {
+   "zh": "乔瓦尼·昆达",
+   "source": "mymemory"
+  },
+  "Estêvão": {
+   "zh": "埃斯特旺",
+   "source": "mymemory"
+  },
+  "Ousmane Diomande": {
+   "zh": "乌斯曼·迪奥曼德",
+   "source": "mymemory"
+  },
+  "Neco Williams": {
+   "zh": "内科·威廉姆斯",
+   "source": "mymemory"
+  },
+  "Murillo": {
+   "zh": "穆里略",
+   "source": "mymemory"
+  },
+  "Nikola Milenković": {
+   "zh": "尼科拉·米伦科维奇",
+   "source": "mymemory"
+  },
+  "Morgan Gibbs-White": {
+   "zh": "摩根·吉布斯-怀特",
+   "source": "mymemory"
+  },
+  "Dan Ndoye": {
+   "zh": "丹·恩多耶",
+   "source": "mymemory"
+  },
+  "Liam Delap": {
+   "zh": "利亚姆·德拉普",
+   "source": "mymemory"
+  },
+  "Leif Davis": {
+   "zh": "莱夫·戴维斯",
+   "source": "mymemory"
+  },
+  "Julio Enciso": {
+   "zh": "胡利奥·恩西索",
+   "source": "mymemory"
+  },
+  "Emersonn": {
+   "zh": "埃默森",
+   "source": "mymemory"
+  },
+  "Bobby Thomas": {
+   "zh": "鲍比·托马斯",
+   "source": "mymemory"
+  },
+  "Loum Tchaouna": {
+   "zh": "卢姆·查乌纳",
+   "source": "mymemory"
+  },
+  "Joshua King": {
+   "zh": "约书亚·金",
+   "source": "mymemory"
+  },
+  "Gonzalo García": {
+   "zh": "贡萨洛·加西亚",
+   "source": "mymemory"
+  },
+  "Senne Lammens": {
+   "zh": "森内·拉门斯",
+   "source": "mymemory"
+  },
+  "Diogo Dalot": {
+   "zh": "迪奥戈·达洛特",
+   "source": "mymemory"
+  },
+  "Lisandro Martínez": {
+   "zh": "利桑德罗·马丁内斯",
+   "source": "mymemory"
+  },
+  "Leny Yoro": {
+   "zh": "莱尼·约罗",
+   "source": "mymemory"
+  },
+  "Ayden Heaven": {
+   "zh": "艾登·海文",
+   "source": "mymemory"
+  },
+  "Andrey Santos": {
+   "zh": "安德雷·桑托斯",
+   "source": "mymemory"
+  },
+  "Youri Tielemans": {
+   "zh": "尤里·蒂勒曼斯",
+   "source": "mymemory"
+  },
+  "Kobbie Mainoo": {
+   "zh": "科比·马伊努",
+   "source": "mymemory"
+  },
+  "Matheus Cunha": {
+   "zh": "马修斯·库尼亚",
+   "source": "mymemory"
+  },
+  "Patrick Dorgu": {
+   "zh": "帕特里克·多尔古",
+   "source": "mymemory"
+  },
+  "Amad Diallo": {
+   "zh": "阿马德·迪亚洛",
+   "source": "mymemory"
+  },
+  "Bryan Mbeumo": {
+   "zh": "布莱恩·姆贝莫",
+   "source": "mymemory"
+  },
+  "Robin Roefs": {
+   "zh": "罗宾·鲁夫斯",
+   "source": "mymemory"
+  },
+  "Dayann Méthalie": {
+   "zh": "达扬·梅塔利",
+   "source": "mymemory"
+  },
+  "Noah Sadiki": {
+   "zh": "诺亚·萨迪基",
+   "source": "mymemory"
+  },
+  "Malick Fofana": {
+   "zh": "马利克·福法纳",
+   "source": "mymemory"
+  },
+  "Dean Henderson": {
+   "zh": "迪恩·亨德森",
+   "source": "mymemory"
+  },
+  "Jaydee Canvot": {
+   "zh": "杰迪·坎沃特",
+   "source": "mymemory"
+  },
+  "Honest Ahanor": {
+   "zh": "奥内斯特·阿哈诺尔",
+   "source": "mymemory"
+  },
+  "Yéremi Pino": {
+   "zh": "耶雷米·皮诺",
+   "source": "mymemory"
+  },
+  "Adam Wharton": {
+   "zh": "亚当·沃顿",
+   "source": "mymemory"
+  },
+  "Jørgen Strand Larsen": {
+   "zh": "约根·斯特兰德·拉森",
+   "source": "mymemory"
+  },
+  "Joan García": {
+   "zh": "琼·加西亚",
+   "source": "mymemory"
+  },
+  "Alejandro Balde": {
+   "zh": "亚历杭德罗·巴尔德",
+   "source": "mymemory"
+  },
+  "Pau Cubarsí": {
+   "zh": "保·库巴尔西",
+   "source": "mymemory"
+  },
+  "Gerard Martín": {
+   "zh": "热拉尔德·马丁",
+   "source": "mymemory"
+  },
+  "Jules Koundé": {
+   "zh": "儒勒·孔德",
+   "source": "mymemory"
+  },
+  "Mario Martín": {
+   "zh": "马里奥·马丁",
+   "source": "mymemory"
+  },
+  "Martín Satriano": {
+   "zh": "马丁·萨特里亚诺",
+   "source": "mymemory"
+  },
+  "Roy Revivo": {
+   "zh": "罗伊·勒维沃",
+   "source": "mymemory"
+  },
+  "Kevin Lomónaco": {
+   "zh": "凯文·洛莫纳科",
+   "source": "mymemory"
+  },
+  "Facundo Buonanotte": {
+   "zh": "法昆多·布瓦诺特",
+   "source": "mymemory"
+  },
+  "Axel Tape": {
+   "zh": "阿克塞尔·塔佩",
+   "source": "mymemory"
+  },
+  "Etta Eyong": {
+   "zh": "埃塔·埃永",
+   "source": "mymemory"
+  },
+  "David Larrubia": {
+   "zh": "大卫·拉鲁比亚",
+   "source": "mymemory"
+  },
+  "Izan Merino": {
+   "zh": "伊桑·梅里诺",
+   "source": "mymemory"
+  },
+  "Chupe": {
+   "zh": "丘佩",
+   "source": "mymemory"
+  },
+  "Oliver Provstgaard": {
+   "zh": "奥利弗·普罗斯特加德",
+   "source": "mymemory"
+  },
+  "Nicolò Rovella": {
+   "zh": "尼科洛·罗维拉",
+   "source": "mymemory"
+  },
+  "Mile Svilar": {
+   "zh": "米莱·斯维拉尔",
+   "source": "mymemory"
+  },
+  "Evan N'Dicka": {
+   "zh": "埃文·恩迪卡",
+   "source": "mymemory"
+  },
+  "Manu Koné": {
+   "zh": "马努·科内",
+   "source": "mymemory"
+  },
+  "Matías Soulé": {
+   "zh": "马蒂亚斯·索莱",
+   "source": "mymemory"
+  },
+  "Niccolò Pisilli": {
+   "zh": "尼科洛·皮西利",
+   "source": "mymemory"
+  },
+  "Rodrigo Mora": {
+   "zh": "罗德里戈·莫拉",
+   "source": "mymemory"
+  },
+  "Santiago Castro": {
+   "zh": "圣地亚哥·卡斯特罗",
+   "source": "mymemory"
+  },
+  "Mario Gila": {
+   "zh": "马里奥·吉拉",
+   "source": "mymemory"
+  },
+  "Gonçalo Ramos": {
+   "zh": "贡萨洛·拉莫斯",
+   "source": "mymemory"
+  },
+  "Omari Hutchinson": {
+   "zh": "奥马里·哈钦森",
+   "source": "mymemory"
+  },
+  "Diego Moreira": {
+   "zh": "迭戈·莫雷拉",
+   "source": "mymemory"
+  },
+  "Yann Aurel Bisseck": {
+   "zh": "扬·奥雷尔·比塞克",
+   "source": "mymemory"
+  },
+  "Djed Spence": {
+   "zh": "杰德·斯彭斯",
+   "source": "mymemory"
+  },
+  "Aleksandar Stanković": {
+   "zh": "亚历山大·斯坦科维奇 (Aleksandar Stanković)",
+   "source": "mymemory"
+  },
+  "Petar Sučić": {
+   "zh": "佩塔尔·苏契奇",
+   "source": "mymemory"
+  },
+  "Andy Diouf": {
+   "zh": "安迪·迪乌夫",
+   "source": "mymemory"
+  },
+  "Curtis Jones": {
+   "zh": "柯蒂斯·琼斯",
+   "source": "mymemory"
+  },
+  "Nicolò Barella": {
+   "zh": "尼科洛·巴雷拉",
+   "source": "mymemory"
+  },
+  "Federico Dimarco": {
+   "zh": "费德里科·迪马尔科",
+   "source": "mymemory"
+  },
+  "Lautaro Martínez": {
+   "zh": "劳塔罗·马丁内斯",
+   "source": "mymemory"
+  },
+  "Francesco Pio Esposito": {
+   "zh": "弗朗切斯科·皮奥·埃斯波西托",
+   "source": "mymemory"
+  },
+  "Jacobo Ramón": {
+   "zh": "雅各博·拉蒙",
+   "source": "mymemory"
+  },
+  "Trevoh Chalobah": {
+   "zh": "特雷沃·查洛巴",
+   "source": "mymemory"
+  },
+  "Máximo Perrone": {
+   "zh": "马克西莫·佩罗内",
+   "source": "mymemory"
+  },
+  "Lucas Da Cunha": {
+   "zh": "卢卡斯·达库尼亚",
+   "source": "mymemory"
+  },
+  "Assane Diao": {
+   "zh": "阿萨内·迪奥",
+   "source": "mymemory"
+  },
+  "Martin Baturina": {
+   "zh": "马丁·巴图里纳",
+   "source": "mymemory"
+  },
+  "Farès Ghedjemis": {
+   "zh": "法雷斯·格德杰米斯",
+   "source": "mymemory"
+  },
+  "Tomás Bobček": {
+   "zh": "托马斯·博布切克",
+   "source": "mymemory"
+  },
+  "Giorgi Mamardashvili": {
+   "zh": "乔治·马马尔达什维利",
+   "source": "mymemory"
+  },
+  "Jérémy Jacquet": {
+   "zh": "热雷米·雅凯",
+   "source": "mymemory"
+  },
+  "Miloš Kerkez": {
+   "zh": "米洛什·凯尔凯兹",
+   "source": "mymemory"
+  },
+  "Jeremie Frimpong": {
+   "zh": "杰雷米·弗里蓬",
+   "source": "mymemory"
+  },
+  "Dominik Szoboszlai": {
+   "zh": "多米尼克·索博斯洛伊",
+   "source": "mymemory"
+  },
+  "Alexis Mac Allister": {
+   "zh": "阿莱克西斯·麦卡利斯特",
+   "source": "mymemory"
+  },
+  "Víctor Muñoz": {
+   "zh": "维克托·穆尼奥斯",
+   "source": "mymemory"
+  },
+  "Rio Ngumoha": {
+   "zh": "里奥·恩古莫哈",
+   "source": "mymemory"
+  },
+  "Gleison Bremer": {
+   "zh": "格莱森·布雷默",
+   "source": "mymemory"
+  },
+  "Pierre Kalulu": {
+   "zh": "皮埃尔·卡卢卢",
+   "source": "mymemory"
+  },
+  "Kerim Alajbegović": {
+   "zh": "克里姆·阿拉杰贝戈维奇",
+   "source": "mymemory"
+  },
+  "Weston McKennie": {
+   "zh": "韦斯顿·麦肯尼",
+   "source": "mymemory"
+  },
+  "Pape Sarr": {
+   "zh": "帕普·萨尔",
+   "source": "mymemory"
+  },
+  "Francisco Conceição": {
+   "zh": "弗朗西斯科·孔塞桑",
+   "source": "mymemory"
+  },
+  "Randal Kolo Muani": {
+   "zh": "兰达尔·科洛·穆阿尼",
+   "source": "mymemory"
+  },
+  "Nick Woltemade": {
+   "zh": "尼克·沃尔特马德",
+   "source": "mymemory"
+  },
+  "Arthur Theate": {
+   "zh": "亚瑟·特亚特",
+   "source": "mymemory"
+  },
+  "Martin Vitík": {
+   "zh": "马丁·维蒂克",
+   "source": "mymemory"
+  },
+  "Roberto Piccoli": {
+   "zh": "罗伯托·皮科利",
+   "source": "mymemory"
+  },
+  "Scott McTominay": {
+   "zh": "斯科特·麦克托米奈",
+   "source": "mymemory"
+  },
+  "Rasmus Højlund": {
+   "zh": "拉斯穆斯·霍伊伦",
+   "source": "mymemory"
+  },
+  "Zion Suzuki": {
+   "zh": "铃木唯人",
+   "source": "mymemory"
+  },
+  "Ian Maatsen": {
+   "zh": "伊恩·马特森",
+   "source": "mymemory"
+  },
+  "Boubacar Kamara": {
+   "zh": "布巴卡尔·卡马拉",
+   "source": "mymemory"
+  },
+  "João Gomes": {
+   "zh": "若昂·戈麦斯",
+   "source": "mymemory"
+  },
+  "Ibrahim Mbaye": {
+   "zh": "易卜拉欣·姆巴耶",
+   "source": "mymemory"
+  },
+  "Brian Madjo": {
+   "zh": "布莱恩·马乔",
+   "source": "mymemory"
+  },
+  "Giorgio Scalvini": {
+   "zh": "乔治·斯卡尔维尼",
+   "source": "mymemory"
+  },
+  "Éderson": {
+   "zh": "埃德森",
+   "source": "mymemory"
+  },
+  "Charles De Ketelaere": {
+   "zh": "查尔斯·德凯特拉雷",
+   "source": "mymemory"
+  },
+  "Jonathan Rowe": {
+   "zh": "乔纳森·罗",
+   "source": "mymemory"
+  },
+  "Nikola Krstović": {
+   "zh": "尼古拉·克尔斯托维奇",
+   "source": "mymemory"
+  },
+  "Alessandro Marcandalli": {
+   "zh": "亚历山德罗·马尔坎达利",
+   "source": "mymemory"
+  },
+  "Vítinha": {
+   "zh": "维蒂尼亚",
+   "source": "mymemory"
+  },
+  "Pietro Comuzzo": {
+   "zh": "皮耶特罗·科穆佐",
+   "source": "mymemory"
+  },
+  "Cesare Casadei": {
+   "zh": "切萨雷·卡萨德伊",
+   "source": "mymemory"
+  },
+  "Elia Caprile": {
+   "zh": "埃利亚·卡普里莱",
+   "source": "mymemory"
+  },
+  "Juan Rodríguez": {
+   "zh": "胡安·罗德里格斯",
+   "source": "mymemory"
+  },
+  "Alessandro Romano": {
+   "zh": "亚历山德罗·罗马诺",
+   "source": "mymemory"
+  },
+  "Jan Ziólkowski": {
+   "zh": "扬·齐奥尔科夫斯基",
+   "source": "mymemory"
+  },
+  "Eddy Kouadio": {
+   "zh": "埃迪·夸迪奥",
+   "source": "mymemory"
+  },
+  "Jay Robinson": {
+   "zh": "杰伊·罗宾逊",
+   "source": "mymemory"
+  },
+  "Oumar Solet": {
+   "zh": "乌马尔·索莱",
+   "source": "mymemory"
+  },
+  "Jurgen Ekkelenkamp": {
+   "zh": "尤尔根·埃克伦坎普",
+   "source": "mymemory"
+  },
+  "Nicolò Zaniolo": {
+   "zh": "尼科洛·扎尼奥洛",
+   "source": "mymemory"
+  },
+  "Arthur Atta": {
+   "zh": "亚瑟·阿塔",
+   "source": "mymemory"
+  },
+  "Christ Inao Oulaï": {
+   "zh": "克里斯·伊纳奥·乌莱",
+   "source": "mymemory"
+  },
+  "Franco Mastantuono": {
+   "zh": "弗朗哥·马斯坦图诺",
+   "source": "mymemory"
+  },
+  "Tiago Gabriel": {
+   "zh": "蒂亚戈·加布里埃尔",
+   "source": "mymemory"
+  },
+  "Willem Geubbels": {
+   "zh": "威廉·格布尔斯",
+   "source": "mymemory"
+  },
+  "Darryl Bakola": {
+   "zh": "达里尔·巴科拉",
+   "source": "mymemory"
+  },
+  "Armand Laurienté": {
+   "zh": "阿曼德·洛里昂特",
+   "source": "mymemory"
+  },
+  "Matías Moreno": {
+   "zh": "马蒂亚斯·莫雷诺",
+   "source": "mymemory"
+  },
+  "Gianluca Busio": {
+   "zh": "詹卢卡·布西奥",
+   "source": "mymemory"
+  },
+  "Akor Adams": {
+   "zh": "阿科尔·亚当斯",
+   "source": "mymemory"
+  },
+  "Adrián Bernabé": {
+   "zh": "阿德里安·贝纳贝",
+   "source": "mymemory"
+  },
+  "Mandela Keita": {
+   "zh": "曼德拉·凯塔",
+   "source": "mymemory"
+  },
+  "Sascha Britschgi": {
+   "zh": "萨沙·布里奇吉",
+   "source": "mymemory"
+  },
+  "Gregor Kobel": {
+   "zh": "格雷戈尔·科贝尔",
+   "source": "mymemory"
+  },
+  "Nico Schlotterbeck": {
+   "zh": "尼科·施洛特贝克",
+   "source": "mymemory"
+  },
+  "Joane Gadou": {
+   "zh": "乔恩·加杜",
+   "source": "mymemory"
+  },
+  "Jobe Bellingham": {
+   "zh": "乔贝·贝林厄姆",
+   "source": "mymemory"
+  },
+  "Maximilian Beier": {
+   "zh": "马克西米利安·拜尔",
+   "source": "mymemory"
+  },
+  "Ethan Nwaneri": {
+   "zh": "伊桑·恩瓦内里",
+   "source": "mymemory"
+  },
+  "Yuito Suzuki": {
+   "zh": "铃木唯人",
+   "source": "mymemory"
+  },
+  "Igor Matanović": {
+   "zh": "伊戈尔·马塔诺维奇",
+   "source": "mymemory"
+  },
+  "Dávid Hancko": {
+   "zh": "达维德·汉茨科",
+   "source": "mymemory"
+  },
+  "Marc Pubill": {
+   "zh": "马克·普比尔",
+   "source": "mymemory"
+  },
+  "Cristian Romero": {
+   "zh": "克里斯蒂安·罗梅罗",
+   "source": "mymemory"
+  },
+  "Álex Baena": {
+   "zh": "亚历克斯·巴埃纳",
+   "source": "mymemory"
+  },
+  "Giuliano Simeone": {
+   "zh": "朱利亚诺·西蒙尼",
+   "source": "mymemory"
+  },
+  "Morten Hjulmand": {
+   "zh": "莫滕·尤尔曼德",
+   "source": "mymemory"
+  },
+  "Lee Kang-In": {
+   "zh": "李康仁",
+   "source": "mymemory"
+  },
+  "Jonathan David": {
+   "zh": "乔纳森·戴维",
+   "source": "mymemory"
+  },
+  "Julián Álvarez": {
+   "zh": "胡利安·阿尔瓦雷斯",
+   "source": "mymemory"
+  },
+  "Maxime Estève": {
+   "zh": "马克西姆·埃斯特夫",
+   "source": "mymemory"
+  },
+  "Christoph Baumgartner": {
+   "zh": "克里斯托夫·鲍姆加特纳",
+   "source": "mymemory"
+  },
+  "Neil El Aynaoui": {
+   "zh": "尼尔·埃尔-艾瑙伊",
+   "source": "mymemory"
+  },
+  "Jarell Quansah": {
+   "zh": "贾雷尔·夸萨",
+   "source": "mymemory"
+  },
+  "Edmond Tapsoba": {
+   "zh": "埃德蒙·塔普索巴",
+   "source": "mymemory"
+  },
+  "Guéla Doué": {
+   "zh": "盖拉·杜埃",
+   "source": "mymemory"
+  },
+  "Malik Tillman": {
+   "zh": "马利克·蒂尔曼",
+   "source": "mymemory"
+  },
+  "Ibrahim Maza": {
+   "zh": "易卜拉欣·马扎",
+   "source": "mymemory"
+  },
+  "Afonso Moreira": {
+   "zh": "阿丰索·莫雷拉",
+   "source": "mymemory"
+  },
+  "Christian Kofane": {
+   "zh": "克里斯蒂安·科法内",
+   "source": "mymemory"
+  },
+  "Marco Friedl": {
+   "zh": "马尔科·弗里德尔",
+   "source": "mymemory"
+  },
+  "Arthur": {
+   "zh": "阿图尔",
+   "source": "mymemory"
+  },
+  "Chuki": {
+   "zh": "楚基",
+   "source": "mymemory"
+  },
+  "Anton Kade": {
+   "zh": "安东·卡德",
+   "source": "mymemory"
+  },
+  "Finn Jeltsch": {
+   "zh": "芬恩·耶尔奇",
+   "source": "mymemory"
+  },
+  "Angelo Stiller": {
+   "zh": "安杰洛·施蒂勒",
+   "source": "mymemory"
+  },
+  "Bilal El Khannouss": {
+   "zh": "比拉勒·埃尔-汉努斯",
+   "source": "mymemory"
+  },
+  "Jamie Leweling": {
+   "zh": "杰米·勒韦林",
+   "source": "mymemory"
+  },
+  "Santiago Castañeda": {
+   "zh": "圣地亚哥·卡斯塔涅达",
+   "source": "mymemory"
+  },
+  "Deniz Zeitler": {
+   "zh": "德尼兹·蔡特勒",
+   "source": "mymemory"
+  },
+  "Kaishu Sano": {
+   "zh": "佐野楷秀",
+   "source": "mymemory"
+  },
+  "Paul Nebel": {
+   "zh": "保罗·内贝尔",
+   "source": "mymemory"
+  },
+  "Zakaria El Ouahdi": {
+   "zh": "扎卡里亚·埃尔·瓦赫迪",
+   "source": "mymemory"
+  },
+  "David Møller Wolfe": {
+   "zh": "大卫·莫勒·沃尔夫",
+   "source": "mymemory"
+  },
+  "Fábio Vieira": {
+   "zh": "法比奥·维埃拉",
+   "source": "mymemory"
+  },
+  "Francis Onyeka": {
+   "zh": "弗朗西斯·奥涅卡",
+   "source": "mymemory"
+  },
+  "Cole Campbell": {
+   "zh": "科尔·坎贝尔",
+   "source": "mymemory"
+  },
+  "David Mokwa": {
+   "zh": "大卫·莫克瓦",
+   "source": "mymemory"
+  },
+  "Mertcan Ayhan": {
+   "zh": "梅尔特詹·艾汉",
+   "source": "mymemory"
+  },
+  "Soufian El-Faouzi": {
+   "zh": "苏菲安·埃尔-法乌齐",
+   "source": "mymemory"
+  },
+  "Adil Aouchiche": {
+   "zh": "阿迪勒·奥希什",
+   "source": "mymemory"
+  },
+  "Leon Avdullahu": {
+   "zh": "莱昂·阿夫杜拉胡",
+   "source": "mymemory"
+  },
+  "Fisnik Asllani": {
+   "zh": "菲斯尼克·阿斯拉尼",
+   "source": "mymemory"
+  },
+  "Jens Castrop": {
+   "zh": "延斯·卡斯特罗普",
+   "source": "mymemory"
+  },
+  "Samson Baidoo": {
+   "zh": "桑松·拜杜",
+   "source": "mymemory"
+  },
+  "Ismaëlo Ganiou": {
+   "zh": "伊斯马埃洛·加尼乌",
+   "source": "mymemory"
+  },
+  "Lamine Camara": {
+   "zh": "拉明·卡马拉",
+   "source": "mymemory"
+  },
+  "Folarin Balogun": {
+   "zh": "福拉林·巴洛贡",
+   "source": "mymemory"
+  },
+  "Matthis Abline": {
+   "zh": "马蒂斯·阿布利内",
+   "source": "mymemory"
+  },
+  "Guillaume Restes": {
+   "zh": "吉约姆·雷斯特斯",
+   "source": "mymemory"
+  },
+  "Alexis Vossah": {
+   "zh": "亚历克西斯·沃萨",
+   "source": "mymemory"
+  },
+  "Cristian Cásseres": {
+   "zh": "克里斯蒂安·卡塞雷斯",
+   "source": "mymemory"
+  },
+  "Arsène Kouassi": {
+   "zh": "阿尔森·夸西",
+   "source": "mymemory"
+  },
+  "Arthur Avom": {
+   "zh": "亚瑟·阿沃姆",
+   "source": "mymemory"
+  },
+  "Isak Steiner Jensen": {
+   "zh": "伊萨克·施泰纳·延森",
+   "source": "mymemory"
+  },
+  "Noa Boissé": {
+   "zh": "诺阿·布瓦塞",
+   "source": "mymemory"
+  },
+  "Habibou Mouhamadou Diallo": {
+   "zh": "哈比布·穆罕默杜·迪亚洛",
+   "source": "mymemory"
+  },
+  "Lucas Calodat": {
+   "zh": "卢卡斯·卡洛达特",
+   "source": "mymemory"
+  },
+  "Matvey Safonov": {
+   "zh": "马特韦·萨福诺夫",
+   "source": "mymemory"
+  },
+  "Achraf Hakimi": {
+   "zh": "阿什拉夫·哈基米",
+   "source": "mymemory"
+  },
+  "Ilya Zabarnyi": {
+   "zh": "伊利亚·扎巴尔内",
+   "source": "mymemory"
+  },
+  "Willian Pacho": {
+   "zh": "威廉·帕乔",
+   "source": "mymemory"
+  },
+  "Senny Mayulu": {
+   "zh": "森尼·马尤卢",
+   "source": "mymemory"
+  },
+  "Warren Zaïre-Emery": {
+   "zh": "沃伦·扎伊尔-埃梅里",
+   "source": "mymemory"
+  },
+  "João Neves": {
+   "zh": "若昂·内维斯",
+   "source": "mymemory"
+  },
+  "Ferrán Torres": {
+   "zh": "费兰·托雷斯",
+   "source": "mymemory"
+  },
+  "Ousmane Dembélé": {
+   "zh": "奥斯曼·登贝莱",
+   "source": "mymemory"
+  },
+  "Maghnes Akliouche": {
+   "zh": "马格内斯·阿克柳什",
+   "source": "mymemory"
+  },
+  "Mika Godts": {
+   "zh": "米卡·戈茨",
+   "source": "mymemory"
+  },
+  "Karim Coulibaly": {
+   "zh": "卡里姆·库利巴利",
+   "source": "mymemory"
+  },
+  "Samir El Mourabet": {
+   "zh": "萨米尔·埃尔-穆拉贝特",
+   "source": "mymemory"
+  },
+  "Michel Diaz": {
+   "zh": "米歇尔·迪亚斯",
+   "source": "mymemory"
+  },
+  "Yvann Titi": {
+   "zh": "伊万·蒂蒂",
+   "source": "mymemory"
+  },
+  "Hugo Picard": {
+   "zh": "雨果·皮卡尔",
+   "source": "mymemory"
+  },
+  "Prosper Peter": {
+   "zh": "普罗斯佩尔·彼得",
+   "source": "mymemory"
+  },
+  "Clément Akpa": {
+   "zh": "克莱门特·阿克帕",
+   "source": "mymemory"
+  },
+  "Kévin Danois": {
+   "zh": "凯文·达努瓦",
+   "source": "mymemory"
+  },
+  "Junior Mwanga": {
+   "zh": "朱尼奥尔·姆旺加",
+   "source": "mymemory"
+  },
+  "Rassoul Ndiaye": {
+   "zh": "拉苏尔·恩迪亚耶",
+   "source": "mymemory"
+  },
+  "Rayan Fofana": {
+   "zh": "拉扬·福法纳",
+   "source": "mymemory"
+  },
+  "Sofiane Diop": {
+   "zh": "索菲亚内·迪奥普",
+   "source": "mymemory"
+  },
+  "Mohamed Amoura": {
+   "zh": "穆罕默德·阿穆拉",
+   "source": "mymemory"
+  },
+  "Nnamdi Collins": {
+   "zh": "恩南迪·柯林斯",
+   "source": "mymemory"
+  },
+  "Charlie Cresswell": {
+   "zh": "查理·克雷斯韦尔",
+   "source": "mymemory"
+  },
+  "Abdelhamid Aït Boudlal": {
+   "zh": "阿卜杜勒哈米德·艾特·布德拉尔",
+   "source": "mymemory"
+  },
+  "Estéban Lepaul": {
+   "zh": "埃斯特班·勒波尔",
+   "source": "mymemory"
+  },
+  "Ryan McAidoo": {
+   "zh": "瑞安·麦卡杜",
+   "source": "mymemory"
+  },
+  "Mateo Kovačić": {
+   "zh": "马特奥·科瓦契奇",
+   "source": "mymemory"
+  },
+  "Gerónimo Rulli": {
+   "zh": "热罗尼莫·鲁利",
+   "source": "mymemory"
+  },
+  "Josh Wilson-Esbrand": {
+   "zh": "乔什·威尔逊-埃斯布兰德",
+   "source": "mymemory"
+  },
+  "Marcus Bettinelli": {
+   "zh": "马库斯·贝蒂内利",
+   "source": "mymemory"
+  },
+  "David Raya": {
+   "zh": "大卫·拉亚",
+   "source": "mymemory"
+  },
+  "Mikel Merino": {
+   "zh": "米克尔·梅里诺",
+   "source": "mymemory"
+  },
+  "Illan Meslier": {
+   "zh": "伊兰·梅斯利耶",
+   "source": "mymemory"
+  },
+  "Kepa Arrizabalaga": {
+   "zh": "凯帕·阿里萨瓦拉加",
+   "source": "mymemory"
+  },
+  "Chema Andrés": {
+   "zh": "切马·安德烈斯",
+   "source": "mymemory"
+  },
+  "Pascal Struijk": {
+   "zh": "帕斯卡尔·斯特鲁伊克",
+   "source": "mymemory"
+  },
+  "Promise David": {
+   "zh": "普罗米斯·大卫",
+   "source": "mymemory"
+  },
+  "Olivier Boscagli": {
+   "zh": "奥利维耶·博斯卡利",
+   "source": "mymemory"
+  },
+  "Femi Azeez": {
+   "zh": "费米·阿齐兹",
+   "source": "mymemory"
+  },
+  "Jaouen Hadjam": {
+   "zh": "雅温·哈贾姆",
+   "source": "mymemory"
+  },
+  "Costinha": {
+   "zh": "科斯蒂尼亚",
+   "source": "mymemory"
+  },
+  "Ibrahim Osman": {
+   "zh": "易卜拉欣·奥斯曼",
+   "source": "mymemory"
+  },
+  "Michael Svoboda": {
+   "zh": "米夏埃尔·斯沃博达",
+   "source": "mymemory"
+  },
+  "Pascal Groß": {
+   "zh": "帕斯卡尔·格罗斯",
+   "source": "mymemory"
+  },
+  "Jason Steele": {
+   "zh": "杰森·斯蒂尔",
+   "source": "mymemory"
+  },
+  "Tyler Adams": {
+   "zh": "泰勒·亚当斯",
+   "source": "mymemory"
+  },
+  "Veljko Milosavljević": {
+   "zh": "韦利科·米洛萨夫列维奇",
+   "source": "mymemory"
+  },
+  "Álvaro Rodríguez": {
+   "zh": "阿尔瓦罗·罗德里格斯",
+   "source": "mymemory"
+  },
+  "Bafodé Diakité": {
+   "zh": "巴福德·迪亚基特",
+   "source": "mymemory"
+  },
+  "Amine Adli": {
+   "zh": "阿米内·阿德利",
+   "source": "mymemory"
+  },
+  "Justin Kluivert": {
+   "zh": "贾斯汀·克鲁伊维特",
+   "source": "mymemory"
+  },
+  "David Brooks": {
+   "zh": "大卫·布鲁克斯",
+   "source": "mymemory"
+  },
+  "Lewis Cook": {
+   "zh": "刘易斯·库克",
+   "source": "mymemory"
+  },
+  "Michele Di Gregorio": {
+   "zh": "米歇尔·迪·格雷戈里奥",
+   "source": "mymemory"
+  },
+  "Julio Soler": {
+   "zh": "胡利奥·索莱尔",
+   "source": "mymemory"
+  },
+  "Ryan Christie": {
+   "zh": "瑞安·克里斯蒂",
+   "source": "mymemory"
+  },
+  "Max Aarons": {
+   "zh": "马克斯·阿伦斯",
+   "source": "mymemory"
+  },
+  "Adam Smith": {
+   "zh": "亚当·史密斯",
+   "source": "mymemory"
+  },
+  "Ben Winterburn": {
+   "zh": "本·温特伯恩",
+   "source": "mymemory"
+  },
+  "Fraser Forster": {
+   "zh": "弗雷泽·福斯特",
+   "source": "mymemory"
+  },
+  "Mack Allan": {
+   "zh": "马克·艾伦",
+   "source": "mymemory"
+  },
+  "Jean-Mattéo Bahoya": {
+   "zh": "让-马泰奥·巴霍亚",
+   "source": "mymemory"
+  },
+  "Gabriel Gudmundsson": {
+   "zh": "加布里埃尔·古德蒙松",
+   "source": "mymemory"
+  },
+  "Brenden Aaronson": {
+   "zh": "布伦登·阿伦森",
+   "source": "mymemory"
+  },
+  "Jaka Bijol": {
+   "zh": "亚卡·比约尔",
+   "source": "mymemory"
+  },
+  "Harry Wilson": {
+   "zh": "哈里·威尔逊",
+   "source": "mymemory"
+  },
+  "Jayden Bogle": {
+   "zh": "杰登·博格尔",
+   "source": "mymemory"
+  },
+  "Joe Rodon": {
+   "zh": "乔·罗登",
+   "source": "mymemory"
+  },
+  "James Justin": {
+   "zh": "詹姆斯·贾斯廷",
+   "source": "mymemory"
+  },
+  "Ao Tanaka": {
+   "zh": "田中碧",
+   "source": "mymemory"
+  },
+  "Nico Elvedi": {
+   "zh": "尼科·埃尔维迪",
+   "source": "mymemory"
+  },
+  "Sean Longstaff": {
+   "zh": "肖恩·朗斯塔夫",
+   "source": "mymemory"
+  },
+  "Ilia Gruev": {
+   "zh": "伊利亚·格鲁耶夫",
+   "source": "mymemory"
+  },
+  "Melvin Bard": {
+   "zh": "梅尔文·巴尔德",
+   "source": "mymemory"
+  },
+  "Daniel James": {
+   "zh": "丹尼尔·詹姆斯",
+   "source": "mymemory"
+  },
+  "Lukas Nmecha": {
+   "zh": "卢卡斯·恩梅查",
+   "source": "mymemory"
+  },
+  "Michael Zetterer": {
+   "zh": "米夏埃尔·泽特勒尔",
+   "source": "mymemory"
+  },
+  "Alex Cairns": {
+   "zh": "亚历克斯·凯恩斯",
+   "source": "mymemory"
+  },
+  "Destiny Udogie": {
+   "zh": "德斯蒂尼·乌多吉",
+   "source": "mymemory"
+  },
+  "Dominic Solanke": {
+   "zh": "多米尼克·索兰克",
+   "source": "mymemory"
+  },
+  "Marcos Senesi": {
+   "zh": "马科斯·塞内西",
+   "source": "mymemory"
+  },
+  "Antonín Kinský": {
+   "zh": "安东宁·金斯基",
+   "source": "mymemory"
+  },
+  "Rodrigo Bentancur": {
+   "zh": "罗德里戈·本坦库尔",
+   "source": "mymemory"
+  },
+  "Dejan Kulusevski": {
+   "zh": "德扬·库卢塞夫斯基",
+   "source": "mymemory"
+  },
+  "Richarlison": {
+   "zh": "理查利森",
+   "source": "mymemory"
+  },
+  "James Maddison": {
+   "zh": "詹姆斯·麦迪逊",
+   "source": "mymemory"
+  },
+  "Andrew Robertson": {
+   "zh": "安德鲁·罗伯逊",
+   "source": "mymemory"
+  },
+  "Ben Davies": {
+   "zh": "本·戴维斯",
+   "source": "mymemory"
+  },
+  "Martin Dúbravka": {
+   "zh": "马丁·杜布拉夫卡",
+   "source": "mymemory"
+  },
+  "Brandon Austin": {
+   "zh": "布兰登·奥斯汀",
+   "source": "mymemory"
+  },
+  "Lucá Williams-Barnett": {
+   "zh": "卢卡·威廉姆斯-巴尼特",
+   "source": "mymemory"
+  },
+  "Jannik Schuster": {
+   "zh": "扬尼克·舒斯特尔",
+   "source": "mymemory"
+  },
+  "Kristoffer Ajer": {
+   "zh": "克里斯托弗·阿耶尔",
+   "source": "mymemory"
+  },
+  "Vitaly Janelt": {
+   "zh": "维塔利·雅内尔特",
+   "source": "mymemory"
+  },
+  "Gustavo Nunes": {
+   "zh": "古斯塔沃·努涅斯",
+   "source": "mymemory"
+  },
+  "Fábio Carvalho": {
+   "zh": "法比奥·卡瓦略",
+   "source": "mymemory"
+  },
+  "Mathias Jensen": {
+   "zh": "马蒂亚斯·延森",
+   "source": "mymemory"
+  },
+  "Hákon Rafn Valdimarsson": {
+   "zh": "哈孔·拉夫恩·瓦尔迪马松",
+   "source": "mymemory"
+  },
+  "Ji-Soo Kim": {
+   "zh": "金知秀",
+   "source": "mymemory"
+  },
+  "Joshua Dasilva": {
+   "zh": "约书亚·达席尔瓦",
+   "source": "mymemory"
+  },
+  "Benjamin Fredrick": {
+   "zh": "本杰明·弗雷德里克",
+   "source": "mymemory"
+  },
+  "Ellery Balcombe": {
+   "zh": "埃勒里·巴尔科姆",
+   "source": "mymemory"
+  },
+  "Merlin Röhl": {
+   "zh": "梅林·罗尔",
+   "source": "mymemory"
+  },
+  "Tyler Dibling": {
+   "zh": "泰勒·迪布林",
+   "source": "mymemory"
+  },
+  "Jake O'Brien": {
+   "zh": "杰克·奥布莱恩",
+   "source": "mymemory"
+  },
+  "Jordan Pickford": {
+   "zh": "乔丹·皮克福德",
+   "source": "mymemory"
+  },
+  "Charly Alcaraz": {
+   "zh": "查理·阿尔卡拉斯",
+   "source": "mymemory"
+  },
+  "Jack Grealish": {
+   "zh": "杰克·格拉利什",
+   "source": "mymemory"
+  },
+  "Ainsley Maitland-Niles": {
+   "zh": "埃恩斯利-梅特兰-奈尔斯",
+   "source": "mymemory"
+  },
+  "James Tarkowski": {
+   "zh": "詹姆斯·塔尔科夫斯基",
+   "source": "mymemory"
+  },
+  "Mark Travers": {
+   "zh": "马克·特拉弗斯",
+   "source": "mymemory"
+  },
+  "Christian Nørgaard": {
+   "zh": "克里斯蒂安·诺尔加德",
+   "source": "mymemory"
+  },
+  "Michael Keane": {
+   "zh": "迈克尔·基恩",
+   "source": "mymemory"
+  },
+  "Tom King": {
+   "zh": "汤姆·金",
+   "source": "mymemory"
+  },
+  "Lukás Hornícek": {
+   "zh": "卢卡斯·霍尔尼切克",
+   "source": "mymemory"
+  },
+  "Yoane Wissa": {
+   "zh": "约安·维萨",
+   "source": "mymemory"
+  },
+  "Harvey Barnes": {
+   "zh": "哈维·巴恩斯",
+   "source": "mymemory"
+  },
+  "Joseph Willock": {
+   "zh": "约瑟夫·威洛克",
+   "source": "mymemory"
+  },
+  "Jacob Murphy": {
+   "zh": "雅各布·墨菲",
+   "source": "mymemory"
+  },
+  "Daniel Burn": {
+   "zh": "丹尼尔·伯恩",
+   "source": "mymemory"
+  },
+  "Fabian Schär": {
+   "zh": "法比安·沙尔",
+   "source": "mymemory"
+  },
+  "Nick Pope": {
+   "zh": "尼克·波普",
+   "source": "mymemory"
+  },
+  "Mark Gillespie": {
+   "zh": "马克·吉莱斯皮",
+   "source": "mymemory"
+  },
+  "Roméo Lavia": {
+   "zh": "罗梅奥·拉维亚",
+   "source": "mymemory"
+  },
+  "Emanuel Emegha": {
+   "zh": "埃马纽埃尔·埃梅加",
+   "source": "mymemory"
+  },
+  "Josh Acheampong": {
+   "zh": "乔什·阿彻蓬",
+   "source": "mymemory"
+  },
+  "Pep Chavarría": {
+   "zh": "佩普·查瓦里亚",
+   "source": "mymemory"
+  },
+  "Aaron Anselmino": {
+   "zh": "阿隆·安塞尔米诺",
+   "source": "mymemory"
+  },
+  "Emiliano Martínez": {
+   "zh": "埃米利亚诺·马丁内斯",
+   "source": "mymemory"
+  },
+  "Gabriel Słonina": {
+   "zh": "加布里埃尔·斯洛尼纳",
+   "source": "mymemory"
+  },
+  "Danny Welbeck": {
+   "zh": "丹尼·韦尔贝克",
+   "source": "mymemory"
+  },
+  "Jordan Henderson": {
+   "zh": "乔丹·亨德森",
+   "source": "mymemory"
+  },
+  "Teddy Sharman-Lowe": {
+   "zh": "泰迪·沙曼-洛",
+   "source": "mymemory"
+  },
+  "Jair Cunha": {
+   "zh": "雅伊尔·库尼亚",
+   "source": "mymemory"
+  },
+  "Igor Jesus": {
+   "zh": "伊戈尔·热苏斯",
+   "source": "mymemory"
+  },
+  "James McAtee": {
+   "zh": "詹姆斯·麦卡蒂",
+   "source": "mymemory"
+  },
+  "Arnaud Kalimuendo-Muinga": {
+   "zh": "阿尔诺·卡利穆恩多-穆因加",
+   "source": "mymemory"
+  },
+  "Ibrahim Sangaré": {
+   "zh": "易卜拉欣·桑加雷",
+   "source": "mymemory"
+  },
+  "Callum Hudson-Odoi": {
+   "zh": "卡勒姆·哈德森-奥多伊",
+   "source": "mymemory"
+  },
+  "Daniel Muñoz": {
+   "zh": "丹尼尔·穆尼奥斯",
+   "source": "mymemory"
+  },
+  "Ola Aina": {
+   "zh": "奥拉·艾纳",
+   "source": "mymemory"
+  },
+  "Xaver Schlager": {
+   "zh": "哈维尔·施拉格尔",
+   "source": "mymemory"
+  },
+  "Luca Netz": {
+   "zh": "卢卡·内茨",
+   "source": "mymemory"
+  },
+  "Ryan Yates": {
+   "zh": "瑞安·耶茨",
+   "source": "mymemory"
+  },
+  "Matz Sels": {
+   "zh": "马茨·塞尔斯",
+   "source": "mymemory"
+  },
+  "John Victor": {
+   "zh": "约翰·维克托",
+   "source": "mymemory"
+  },
+  "Chris Wood": {
+   "zh": "克里斯·伍德",
+   "source": "mymemory"
+  },
+  "Steven Benda": {
+   "zh": "史蒂文·本达",
+   "source": "mymemory"
+  },
+  "Exequiel Palacios": {
+   "zh": "埃克塞基耶尔·帕拉西奥斯",
+   "source": "mymemory"
+  },
+  "Abdul Fatawu": {
+   "zh": "阿卜杜勒·法塔武",
+   "source": "mymemory"
+  },
+  "Jack Clarke": {
+   "zh": "杰克·克拉克",
+   "source": "mymemory"
+  },
+  "Jaden Philogene-Bidace": {
+   "zh": "贾登·菲洛吉尼-比达斯",
+   "source": "mymemory"
+  },
+  "Nathan Collins": {
+   "zh": "内森·柯林斯",
+   "source": "subagent"
+  },
+  "Chrislain Matsima": {
+   "zh": "克里斯兰·马齐马",
+   "source": "subagent"
+  },
+  "Noahkai Banks": {
+   "zh": "诺阿凯·班克斯",
+   "source": "subagent"
+  },
+  "Laurin Ulrich": {
+   "zh": "劳林·乌尔里希",
+   "source": "subagent"
+  },
+  "Rafik Messali": {
+   "zh": "拉菲克·梅萨利",
+   "source": "subagent"
+  },
+  "Panos Katseris": {
+   "zh": "帕诺斯·卡采里斯",
+   "source": "subagent"
+  },
+  "Alex Scott": {
+   "zh": "亚历克斯·斯科特",
+   "source": "subagent"
+  },
+  "António Silva": {
+   "zh": "安东尼奥·席尔瓦",
+   "source": "subagent"
+  },
+  "Daniel Jebbison": {
+   "zh": "丹尼尔·杰比森",
+   "source": "subagent"
+  },
+  "Nobel Mendy": {
+   "zh": "诺贝尔·门迪",
+   "source": "subagent"
+  },
+  "Lucas Herrington": {
+   "zh": "卢卡斯·赫林顿",
+   "source": "subagent"
+  },
+  "Mohamed Belloumi": {
+   "zh": "穆罕默德·贝卢米",
+   "source": "subagent"
+  },
+  "Brooke Norton-Cuffy": {
+   "zh": "布鲁克·诺顿-卡菲",
+   "source": "subagent"
+  },
+  "Mohamed-Ali Cho": {
+   "zh": "穆罕默德-阿里·乔",
+   "source": "subagent"
+  },
+  "Sorba Thomas": {
+   "zh": "索尔巴·托马斯",
+   "source": "subagent"
+  },
+  "Jens Hjertø-Dahl": {
+   "zh": "延斯·耶尔托-达尔",
+   "source": "subagent"
+  },
+  "Ryan Giles": {
+   "zh": "瑞安·贾尔斯",
+   "source": "subagent"
+  },
+  "Regan Slater": {
+   "zh": "里根·斯莱特",
+   "source": "subagent"
+  },
+  "Lucas Gourna-Douath": {
+   "zh": "卢卡斯·古尔纳-杜阿特",
+   "source": "subagent"
+  },
+  "Elliot Stroud": {
+   "zh": "埃利奥特·斯特劳德",
+   "source": "subagent"
+  },
+  "Oli McBurnie": {
+   "zh": "奥利·麦克伯尼",
+   "source": "subagent"
+  },
+  "Darko Gyabi": {
+   "zh": "达尔科·贾比",
+   "source": "subagent"
+  },
+  "Óscar Zambrano": {
+   "zh": "奥斯卡·桑布拉诺",
+   "source": "subagent"
+  },
+  "John Egan": {
+   "zh": "约翰·伊根",
+   "source": "subagent"
+  },
+  "Jack Butland": {
+   "zh": "杰克·巴特兰",
+   "source": "subagent"
+  },
+  "Matt Crooks": {
+   "zh": "马特·克鲁克斯",
+   "source": "subagent"
+  },
+  "Abdülkadir Ömür": {
+   "zh": "阿卜杜勒卡迪尔·厄米尔",
+   "source": "subagent"
+  },
+  "Paddy McNair": {
+   "zh": "帕迪·麦克奈尔",
+   "source": "subagent"
+  },
+  "Semi Ajayi": {
+   "zh": "塞米·阿贾伊",
+   "source": "subagent"
+  },
+  "Kieran Dowell": {
+   "zh": "基兰·道尔",
+   "source": "subagent"
+  },
+  "Dillon Phillips": {
+   "zh": "迪伦·菲利普斯",
+   "source": "subagent"
+  },
+  "Tyrique George": {
+   "zh": "泰里克·乔治",
+   "source": "subagent"
+  },
+  "Brennan Johnson": {
+   "zh": "布伦南·约翰逊",
+   "source": "subagent"
+  },
+  "Vitaliy Mykolenko": {
+   "zh": "维塔利·米科连科",
+   "source": "subagent"
+  },
+  "Dara O'Shea": {
+   "zh": "达拉·奥谢",
+   "source": "subagent"
+  },
+  "Zian Flemming": {
+   "zh": "齐安·弗莱明",
+   "source": "subagent"
+  },
+  "Jacob Greaves": {
+   "zh": "雅各布·格里夫斯",
+   "source": "subagent"
+  },
+  "Florentino": {
+   "zh": "弗洛伦蒂诺",
+   "source": "subagent"
+  },
+  "Anis Mehmeti": {
+   "zh": "阿尼斯·梅赫梅蒂",
+   "source": "subagent"
+  },
+  "Marcelino Núñez": {
+   "zh": "马塞利诺·努涅斯",
+   "source": "subagent"
+  },
+  "Sindre Walle Egeli": {
+   "zh": "辛德雷·瓦勒·埃格利",
+   "source": "subagent"
+  },
+  "Daizen Maeda": {
+   "zh": "前田大然",
+   "source": "subagent"
+  },
+  "Kjell Scherpen": {
+   "zh": "凯尔·斯赫彭",
+   "source": "subagent"
+  },
+  "Azor Matusiwa": {
+   "zh": "阿佐尔·马图西瓦",
+   "source": "subagent"
+  },
+  "Kasey McAteer": {
+   "zh": "凯西·麦卡蒂尔",
+   "source": "subagent"
+  },
+  "Issa Diop": {
+   "zh": "伊萨·迪奥普",
+   "source": "subagent"
+  },
+  "Saša Lukić": {
+   "zh": "萨沙·卢基奇",
+   "source": "subagent"
+  },
+  "Chuba Akpom": {
+   "zh": "丘巴·阿克蓬",
+   "source": "subagent"
+  },
+  "Cédric Kipré": {
+   "zh": "塞德里克·基普雷",
+   "source": "subagent"
+  },
+  "Darnell Furlong": {
+   "zh": "达内尔·弗隆",
+   "source": "subagent"
+  },
+  "Christian Walton": {
+   "zh": "克里斯蒂安·沃尔顿",
+   "source": "subagent"
+  },
+  "Jack Taylor": {
+   "zh": "杰克·泰勒",
+   "source": "subagent"
+  },
+  "Alex Palmer": {
+   "zh": "亚历克斯·帕尔默",
+   "source": "subagent"
+  },
+  "David Button": {
+   "zh": "大卫·巴顿",
+   "source": "subagent"
+  },
+  "Abdoul Ouattara": {
+   "zh": "阿卜杜勒·瓦塔拉",
+   "source": "subagent"
+  },
+  "Sidiki Cherif": {
+   "zh": "西迪基·谢里夫",
+   "source": "subagent"
+  },
+  "Jack Rudoni": {
+   "zh": "杰克·鲁多尼",
+   "source": "subagent"
+  },
+  "Carl Rushworth": {
+   "zh": "卡尔·拉什沃思",
+   "source": "subagent"
+  },
+  "Milan van Ewijk": {
+   "zh": "米兰·范埃韦克",
+   "source": "subagent"
+  },
+  "Ephron Mason-Clark": {
+   "zh": "伊弗龙·梅森-克拉克",
+   "source": "subagent"
+  },
+  "Yann Gboho": {
+   "zh": "扬·格博霍",
+   "source": "subagent"
+  },
+  "Brandon Thomas-Asante": {
+   "zh": "布兰登·托马斯-阿桑特",
+   "source": "subagent"
+  },
+  "Victor Torp": {
+   "zh": "维克托·托普",
+   "source": "subagent"
+  },
+  "Ellis Simms": {
+   "zh": "埃利斯·西姆斯",
+   "source": "subagent"
+  },
+  "Jay Dasilva": {
+   "zh": "杰伊·达席尔瓦",
+   "source": "subagent"
+  },
+  "Frank Onyeka": {
+   "zh": "弗兰克·奥涅卡",
+   "source": "subagent"
+  },
+  "Stephen Mfuni": {
+   "zh": "斯蒂芬·姆富尼",
+   "source": "subagent"
+  },
+  "Gustavo Hamer": {
+   "zh": "古斯塔沃·哈默",
+   "source": "subagent"
+  },
+  "Matt Grimes": {
+   "zh": "马特·格莱姆斯",
+   "source": "subagent"
+  },
+  "Kaine Kesler-Hayden": {
+   "zh": "凯恩·凯斯勒-海登",
+   "source": "subagent"
+  },
+  "Joël Latibeaudiere": {
+   "zh": "乔尔·拉蒂博迪埃",
+   "source": "subagent"
+  },
+  "Tatsuhiro Sakamoto": {
+   "zh": "坂本达裕",
+   "source": "subagent"
+  },
+  "Ethan Pinnock": {
+   "zh": "伊桑·平诺克",
+   "source": "subagent"
+  },
+  "Daniel Bentley": {
+   "zh": "丹尼尔·本特利",
+   "source": "subagent"
+  },
+  "Jake Bidwell": {
+   "zh": "杰克·比德韦尔",
+   "source": "subagent"
+  },
+  "Ben Wilson": {
+   "zh": "本·威尔逊",
+   "source": "subagent"
+  },
+  "Hugo Larsson": {
+   "zh": "雨果·拉尔松",
+   "source": "subagent"
+  },
+  "Kevin": {
+   "zh": "凯文",
+   "source": "subagent"
+  },
+  "Shea Charles": {
+   "zh": "谢伊·查尔斯",
+   "source": "subagent"
+  },
+  "Calvin Bassey": {
+   "zh": "卡尔文·巴西",
+   "source": "subagent"
+  },
+  "Sander Berge": {
+   "zh": "桑德·贝格",
+   "source": "subagent"
+  },
+  "David Affengruber": {
+   "zh": "大卫·阿芬格鲁伯",
+   "source": "subagent"
+  },
+  "Rodrigo Muniz": {
+   "zh": "罗德里戈·穆尼兹",
+   "source": "subagent"
+  },
+  "César Palacios": {
+   "zh": "塞萨尔·帕拉西奥斯",
+   "source": "subagent"
+  },
+  "Ryan Sessegnon": {
+   "zh": "瑞安·塞塞尼翁",
+   "source": "subagent"
+  },
+  "Antonee Robinson": {
+   "zh": "安东内·罗宾逊",
+   "source": "subagent"
+  },
+  "Alex Iwobi": {
+   "zh": "亚历克斯·伊沃比",
+   "source": "subagent"
+  },
+  "Jonah Kusi-Asare": {
+   "zh": "约纳·库西-阿萨雷",
+   "source": "subagent"
+  },
+  "Jorge Cuenca": {
+   "zh": "豪尔赫·昆卡",
+   "source": "subagent"
+  },
+  "Timothy Castagne": {
+   "zh": "蒂莫西·卡斯塔涅",
+   "source": "subagent"
+  },
+  "Kenny Tete": {
+   "zh": "肯尼·特特",
+   "source": "subagent"
+  },
+  "Bernd Leno": {
+   "zh": "贝恩德·莱诺",
+   "source": "subagent"
+  },
+  "Harrison Reed": {
+   "zh": "哈里森·里德",
+   "source": "subagent"
+  },
+  "Tom Cairney": {
+   "zh": "汤姆·凯尔尼",
+   "source": "subagent"
+  },
+  "Manuel Ángel": {
+   "zh": "曼努埃尔·安赫尔",
+   "source": "subagent"
+  },
+  "Matthijs de Ligt": {
+   "zh": "马泰斯·德利赫特",
+   "source": "subagent"
+  },
+  "Joshua Zirkzee": {
+   "zh": "约书亚·齐尔克泽",
+   "source": "subagent"
+  },
+  "Bruno Fernandes": {
+   "zh": "布鲁诺·费尔南德斯",
+   "source": "subagent"
+  },
+  "Mason Mount": {
+   "zh": "梅森·芒特",
+   "source": "subagent"
+  },
+  "Shea Lacey": {
+   "zh": "谢伊·莱西",
+   "source": "subagent"
+  },
+  "Harry Amass": {
+   "zh": "哈里·阿马斯",
+   "source": "subagent"
+  },
+  "Luke Shaw": {
+   "zh": "卢克·肖",
+   "source": "subagent"
+  },
+  "Harry Maguire": {
+   "zh": "哈里·马奎尔",
+   "source": "subagent"
+  },
+  "Tyler Fletcher": {
+   "zh": "泰勒·弗莱彻",
+   "source": "subagent"
+  },
+  "Jack Fletcher": {
+   "zh": "杰克·弗莱彻",
+   "source": "subagent"
+  },
+  "Karl Darlow": {
+   "zh": "卡尔·达洛",
+   "source": "subagent"
+  },
+  "Dermot Mee": {
+   "zh": "德莫特·米",
+   "source": "subagent"
+  },
+  "Tom Heaton": {
+   "zh": "汤姆·希顿",
+   "source": "subagent"
+  },
+  "Chemsdine Talbi": {
+   "zh": "谢姆斯丁·塔尔比",
+   "source": "subagent"
+  },
+  "Nilson Angulo": {
+   "zh": "尼尔松·安古洛",
+   "source": "subagent"
+  },
+  "Trai Hume": {
+   "zh": "特雷·休姆",
+   "source": "subagent"
+  },
+  "Kevin Danso": {
+   "zh": "凯文·丹索",
+   "source": "subagent"
+  },
+  "Wilson Isidor": {
+   "zh": "威尔逊·伊西多尔",
+   "source": "subagent"
+  },
+  "Nordi Mukiele": {
+   "zh": "诺尔迪·穆基埃莱",
+   "source": "subagent"
+  },
+  "Melker Ellborg": {
+   "zh": "梅尔克·埃尔博里",
+   "source": "subagent"
+  },
+  "Jocelin Ta Bi": {
+   "zh": "若斯兰·塔比",
+   "source": "subagent"
+  },
+  "Reinildo": {
+   "zh": "雷尼尔多",
+   "source": "subagent"
+  },
+  "Thomas Meunier": {
+   "zh": "托马斯·默尼耶",
+   "source": "subagent"
+  },
+  "Abdoullah Ba": {
+   "zh": "阿卜杜拉·巴",
+   "source": "subagent"
+  },
+  "Juan Riquelme Angulo": {
+   "zh": "胡安·里克尔梅·安古洛",
+   "source": "subagent"
+  },
+  "Alan Browne": {
+   "zh": "艾伦·布朗",
+   "source": "subagent"
+  },
+  "Luke O'Nien": {
+   "zh": "卢克·奥尼恩",
+   "source": "subagent"
+  },
+  "Ajibola Alese": {
+   "zh": "阿吉博拉·阿莱塞",
+   "source": "subagent"
+  },
+  "Timur Tuterov": {
+   "zh": "蒂穆尔·图捷罗夫",
+   "source": "subagent"
+  },
+  "Simon Moore": {
+   "zh": "西蒙·摩尔",
+   "source": "subagent"
+  },
+  "Jules Ahoka": {
+   "zh": "朱尔·阿霍卡",
+   "source": "subagent"
+  },
+  "Chris Rigg": {
+   "zh": "克里斯·里格",
+   "source": "subagent"
+  },
+  "Chris Richards": {
+   "zh": "克里斯·理查兹",
+   "source": "subagent"
+  },
+  "Quinten Timber": {
+   "zh": "昆滕·蒂姆伯",
+   "source": "subagent"
+  },
+  "Anan Khalaili": {
+   "zh": "阿南·哈莱利",
+   "source": "subagent"
+  },
+  "Jean-Philippe Mateta": {
+   "zh": "让-菲利普·马特塔",
+   "source": "subagent"
+  },
+  "Darío Osorio": {
+   "zh": "达里奥·奥索里奥",
+   "source": "subagent"
+  },
+  "Dwight McNeil": {
+   "zh": "德怀特·麦克尼尔",
+   "source": "subagent"
+  },
+  "Evann Guessand": {
+   "zh": "埃万·盖桑",
+   "source": "subagent"
+  },
+  "Óscar Mingueza": {
+   "zh": "奥斯卡·明格萨",
+   "source": "subagent"
+  },
+  "Tyrick Mitchell": {
+   "zh": "泰里克·米切尔",
+   "source": "subagent"
+  },
+  "Axel Disasi": {
+   "zh": "阿克塞尔·迪萨西",
+   "source": "subagent"
+  },
+  "Edward Nketiah": {
+   "zh": "爱德华·恩凯蒂亚",
+   "source": "subagent"
+  },
+  "Zavier Gozo": {
+   "zh": "扎维尔·戈佐",
+   "source": "subagent"
+  },
+  "Cheick Oumar Doucouré": {
+   "zh": "谢克·乌马尔·杜库雷",
+   "source": "subagent"
+  },
+  "Daichi Kamada": {
+   "zh": "镰田大地",
+   "source": "subagent"
+  },
+  "Ben Chilwell": {
+   "zh": "本·奇尔韦尔",
+   "source": "subagent"
+  },
+  "Jefferson Lerma": {
+   "zh": "杰弗森·莱尔马",
+   "source": "subagent"
+  },
+  "Will Hughes": {
+   "zh": "威尔·休斯",
+   "source": "subagent"
+  },
+  "Walter Benítez": {
+   "zh": "瓦尔特·贝尼特斯",
+   "source": "subagent"
+  },
+  "Remi Matthews": {
+   "zh": "雷米·马修斯",
+   "source": "subagent"
+  },
+  "Dani Olmo": {
+   "zh": "达尼·奥尔莫",
+   "source": "subagent"
+  },
+  "Rodri": {
+   "zh": "罗德里",
+   "source": "subagent"
+  },
+  "Eric García": {
+   "zh": "埃里克·加西亚",
+   "source": "subagent"
+  },
+  "Karim Adeyemi": {
+   "zh": "卡里姆·阿德耶米",
+   "source": "subagent"
+  },
+  "Gavi": {
+   "zh": "加维",
+   "source": "subagent"
+  },
+  "Gabriel Jesus": {
+   "zh": "加布里埃尔·热苏斯",
+   "source": "subagent"
+  },
+  "João Cancelo": {
+   "zh": "若昂·坎塞洛",
+   "source": "subagent"
+  },
+  "Dominik Livaković": {
+   "zh": "多米尼克·利瓦科维奇",
+   "source": "subagent"
+  },
+  "Wojciech Szczęsny": {
+   "zh": "沃伊切赫·什琴斯尼",
+   "source": "subagent"
+  },
+  "Brian Fariñas": {
+   "zh": "布赖恩·法里尼亚斯",
+   "source": "subagent"
+  },
+  "Yan Diomande": {
+   "zh": "扬·迪奥曼德",
+   "source": "subagent"
+  },
+  "Vinícius Júnior": {
+   "zh": "维尼修斯·儒尼奥尔",
+   "source": "subagent"
+  },
+  "Federico Valverde": {
+   "zh": "费德里科·巴尔韦德",
+   "source": "subagent"
+  },
+  "Arda Güler": {
+   "zh": "阿尔达·居莱尔",
+   "source": "subagent"
+  },
+  "Dean Huijsen": {
+   "zh": "迪恩·赫伊森",
+   "source": "subagent"
+  },
+  "Aurélien Tchouaméni": {
+   "zh": "奥雷利安·楚阿梅尼",
+   "source": "subagent"
+  },
+  "Eduardo Camavinga": {
+   "zh": "爱德华多·卡马文加",
+   "source": "subagent"
+  },
+  "Álvaro Carreras": {
+   "zh": "阿尔瓦罗·卡雷拉斯",
+   "source": "subagent"
+  },
+  "Marc Cucurella": {
+   "zh": "马克·库库雷利亚",
+   "source": "subagent"
+  },
+  "Ibrahima Konaté": {
+   "zh": "易卜拉希马·科纳特",
+   "source": "subagent"
+  },
+  "Carlos Espí": {
+   "zh": "卡洛斯·埃斯皮",
+   "source": "subagent"
+  },
+  "Brahim Díaz": {
+   "zh": "卜拉欣·迪亚斯",
+   "source": "subagent"
+  },
+  "Denzel Dumfries": {
+   "zh": "邓泽尔·邓弗里斯",
+   "source": "subagent"
+  },
+  "Éder Militão": {
+   "zh": "埃德尔·米利唐",
+   "source": "subagent"
+  },
+  "Bernardo Silva": {
+   "zh": "贝尔纳多·席尔瓦",
+   "source": "subagent"
+  },
+  "Andriy Lunin": {
+   "zh": "安德里·卢宁",
+   "source": "subagent"
+  },
+  "Thibaut Courtois": {
+   "zh": "蒂博·库尔图瓦",
+   "source": "subagent"
+  },
+  "Ferland Mendy": {
+   "zh": "费兰·门迪",
+   "source": "subagent"
+  },
+  "Antonio Rüdiger": {
+   "zh": "安东尼奥·吕迪格",
+   "source": "subagent"
+  },
+  "Antony": {
+   "zh": "安东尼",
+   "source": "subagent"
+  },
+  "Abdessamad Ezzalzouli": {
+   "zh": "阿卜杜萨马德·埃扎尔祖利",
+   "source": "subagent"
+  },
+  "Natan": {
+   "zh": "纳坦",
+   "source": "subagent"
+  },
+  "Troy Parrott": {
+   "zh": "特洛伊·帕罗特",
+   "source": "subagent"
+  },
+  "Juan Hernández": {
+   "zh": "胡安·埃尔南德斯",
+   "source": "subagent"
+  },
+  "Valentín Gómez": {
+   "zh": "瓦伦丁·戈麦斯",
+   "source": "subagent"
+  },
+  "Facundo Bernal": {
+   "zh": "法昆多·贝尔纳尔",
+   "source": "subagent"
+  },
+  "Álvaro Vallés": {
+   "zh": "阿尔瓦罗·巴列斯",
+   "source": "subagent"
+  },
+  "Nelson Deossa": {
+   "zh": "内尔松·德奥萨",
+   "source": "subagent"
+  },
+  "Fran García": {
+   "zh": "弗兰·加西亚",
+   "source": "subagent"
+  },
+  "Ángel Ortiz": {
+   "zh": "安赫尔·奥尔蒂斯",
+   "source": "subagent"
+  },
+  "Pablo Fornals": {
+   "zh": "巴勃罗·福纳尔斯",
+   "source": "subagent"
+  },
+  "Dani Ceballos": {
+   "zh": "达尼·塞瓦略斯",
+   "source": "subagent"
+  },
+  "Álvaro Fidalgo": {
+   "zh": "阿尔瓦罗·菲达尔戈",
+   "source": "subagent"
+  },
+  "Rodrigo Riquelme": {
+   "zh": "罗德里戈·里克尔梅",
+   "source": "subagent"
+  },
+  "Marc Roca": {
+   "zh": "马克·罗卡",
+   "source": "subagent"
+  },
+  "Aitor Ruibal": {
+   "zh": "艾托尔·鲁伊瓦尔",
+   "source": "subagent"
+  },
+  "Júnior Firpo": {
+   "zh": "儒尼奥尔·菲尔波",
+   "source": "subagent"
+  },
+  "Isco": {
+   "zh": "伊斯科",
+   "source": "subagent"
+  },
+  "Diego Conde": {
+   "zh": "迭戈·孔德",
+   "source": "subagent"
+  },
+  "Héctor Bellerín": {
+   "zh": "埃克托·贝莱林",
+   "source": "subagent"
+  },
+  "Diego Llorente": {
+   "zh": "迭戈·略伦特",
+   "source": "subagent"
+  },
+  "Iker Losada": {
+   "zh": "伊克尔·洛萨达",
+   "source": "subagent"
+  },
+  "Marc Bartra": {
+   "zh": "马克·巴尔特拉",
+   "source": "subagent"
+  },
+  "Lucien Agoumé": {
+   "zh": "吕西安·阿古梅",
+   "source": "subagent"
+  },
+  "Kike Salas": {
+   "zh": "基克·萨拉斯",
+   "source": "subagent"
+  },
+  "Lucas Stassin": {
+   "zh": "卢卡斯·斯塔辛",
+   "source": "subagent"
+  },
+  "Rubén Vargas": {
+   "zh": "鲁本·巴尔加斯",
+   "source": "subagent"
+  },
+  "Youssouf Fofana": {
+   "zh": "优素福·福法纳",
+   "source": "subagent"
+  },
+  "Félix Correia": {
+   "zh": "费利克斯·科雷亚",
+   "source": "subagent"
+  },
+  "Robbie Ure": {
+   "zh": "罗比·乌雷",
+   "source": "subagent"
+  },
+  "Arouna Sangante": {
+   "zh": "阿鲁纳·桑甘特",
+   "source": "subagent"
+  },
+  "Juan Iglesias": {
+   "zh": "胡安·伊格莱西亚斯",
+   "source": "subagent"
+  },
+  "Gabriel Suazo": {
+   "zh": "加布里埃尔·苏亚索",
+   "source": "subagent"
+  },
+  "Isaac Romero": {
+   "zh": "伊萨克·罗梅罗",
+   "source": "subagent"
+  },
+  "Fran González": {
+   "zh": "弗兰·冈萨雷斯",
+   "source": "subagent"
+  },
+  "Giorgi Kochorashvili": {
+   "zh": "乔治·科乔拉什维利",
+   "source": "subagent"
+  },
+  "Peque Fernández": {
+   "zh": "佩克·费尔南德斯",
+   "source": "subagent"
+  },
+  "Odysseas Vlachodimos": {
+   "zh": "奥季塞亚斯·弗拉霍迪莫斯",
+   "source": "subagent"
+  },
+  "Chidera Ejuke": {
+   "zh": "奇德拉·埃朱克",
+   "source": "subagent"
+  },
+  "Jon Guridi": {
+   "zh": "琼·古里迪",
+   "source": "subagent"
+  },
+  "Fábio Cardoso": {
+   "zh": "法比奥·卡多佐",
+   "source": "subagent"
+  },
+  "Julio Díaz": {
+   "zh": "胡利奥·迪亚斯",
+   "source": "subagent"
+  },
+  "Andrés López": {
+   "zh": "安德烈斯·洛佩斯",
+   "source": "subagent"
+  },
+  "Manu Bueno": {
+   "zh": "马努·布埃诺",
+   "source": "subagent"
+  },
+  "Jon Martín": {
+   "zh": "琼·马丁",
+   "source": "subagent"
+  },
+  "Mamadou Sarr": {
+   "zh": "马马杜·萨尔",
+   "source": "subagent"
+  },
+  "Jon Gorrotxategi": {
+   "zh": "琼·戈罗特萨特吉",
+   "source": "subagent"
+  },
+  "Orri Óskarsson": {
+   "zh": "奥里·奥斯卡松",
+   "source": "subagent"
+  },
+  "Takefusa Kubo": {
+   "zh": "久保建英",
+   "source": "subagent"
+  },
+  "Héctor Fort": {
+   "zh": "埃克托·福特",
+   "source": "subagent"
+  },
+  "Mikel Oyarzabal": {
+   "zh": "米克尔·奥亚萨瓦尔",
+   "source": "subagent"
+  },
+  "Luka Sučić": {
+   "zh": "卢卡·苏契奇",
+   "source": "subagent"
+  },
+  "Jon Aramburu": {
+   "zh": "琼·阿兰布鲁",
+   "source": "subagent"
+  },
+  "Sergio Gómez": {
+   "zh": "塞尔吉奥·戈麦斯",
+   "source": "subagent"
+  },
+  "Beñat Turrientes": {
+   "zh": "贝尼亚特·图连特斯",
+   "source": "subagent"
+  },
+  "Arsen Zakharyan": {
+   "zh": "阿尔森·扎哈良",
+   "source": "subagent"
+  },
+  "Pablo Marín": {
+   "zh": "巴勃罗·马林",
+   "source": "subagent"
+  },
+  "Carlos Soler": {
+   "zh": "卡洛斯·索莱尔",
+   "source": "subagent"
+  },
+  "Jon Pacheco": {
+   "zh": "琼·帕切科",
+   "source": "subagent"
+  },
+  "Gonçalo Guedes": {
+   "zh": "贡萨洛·格德斯",
+   "source": "subagent"
+  },
+  "Alex Remiro": {
+   "zh": "亚历克斯·雷米罗",
+   "source": "subagent"
+  },
+  "Job Ochieng": {
+   "zh": "乔布·奥钦",
+   "source": "subagent"
+  },
+  "Aihen Muñoz": {
+   "zh": "艾恩·穆尼奥斯",
+   "source": "subagent"
+  },
+  "Unai Marrero": {
+   "zh": "乌奈·马雷罗",
+   "source": "subagent"
+  },
+  "Jorge Salinas": {
+   "zh": "豪尔赫·萨利纳斯",
+   "source": "subagent"
+  },
+  "Jeanuël Belocian": {
+   "zh": "让努埃尔·贝洛西安",
+   "source": "subagent"
+  },
+  "Pablo García": {
+   "zh": "巴勃罗·加西亚",
+   "source": "subagent"
+  },
+  "Julen Agirrezabala": {
+   "zh": "胡伦·阿吉雷萨巴拉",
+   "source": "subagent"
+  },
+  "Matteo Prati": {
+   "zh": "马泰奥·普拉蒂",
+   "source": "subagent"
+  },
+  "André Almeida": {
+   "zh": "安德烈·阿尔梅达",
+   "source": "subagent"
+  },
+  "Giorgi Guliashvili": {
+   "zh": "乔治·古利亚什维利",
+   "source": "subagent"
+  },
+  "Facundo González": {
+   "zh": "法昆多·冈萨雷斯",
+   "source": "subagent"
+  },
+  "Iván Martín": {
+   "zh": "伊万·马丁",
+   "source": "subagent"
+  },
+  "Simon Eriksson": {
+   "zh": "西蒙·埃里克松",
+   "source": "subagent"
+  },
+  "Iker Luque": {
+   "zh": "伊克尔·卢克",
+   "source": "subagent"
+  },
+  "Sergio Canales": {
+   "zh": "塞尔吉奥·卡纳莱斯",
+   "source": "subagent"
+  },
+  "Aarón Martín": {
+   "zh": "阿龙·马丁",
+   "source": "subagent"
+  },
+  "Pedro Felipe": {
+   "zh": "佩德罗·费利佩",
+   "source": "subagent"
+  },
+  "Pablo Ramón": {
+   "zh": "巴勃罗·拉蒙",
+   "source": "subagent"
+  },
+  "Asier Villalibre": {
+   "zh": "阿西尔·比利亚利布雷",
+   "source": "subagent"
+  },
+  "Manu": {
+   "zh": "马努",
+   "source": "subagent"
+  },
+  "Juan Carlos Arana": {
+   "zh": "胡安·卡洛斯·阿拉纳",
+   "source": "subagent"
+  },
+  "Íñigo Sainz-Maza": {
+   "zh": "伊尼戈·赛恩斯-马萨",
+   "source": "subagent"
+  },
+  "Nico Williams": {
+   "zh": "尼科·威廉姆斯",
+   "source": "subagent"
+  },
+  "Mikel Jauregizar": {
+   "zh": "米克尔·豪雷吉萨尔",
+   "source": "subagent"
+  },
+  "Oihan Sancet": {
+   "zh": "奥伊汉·桑塞特",
+   "source": "subagent"
+  },
+  "Unai Simón": {
+   "zh": "乌奈·西蒙",
+   "source": "subagent"
+  },
+  "Beñat Prados": {
+   "zh": "贝尼亚特·普拉多斯",
+   "source": "subagent"
+  },
+  "Peio Canales": {
+   "zh": "佩奥·卡纳莱斯",
+   "source": "subagent"
+  },
+  "Aitor Paredes": {
+   "zh": "艾托尔·帕雷德斯",
+   "source": "subagent"
+  },
+  "Robert Navarro": {
+   "zh": "罗伯特·纳瓦罗",
+   "source": "subagent"
+  },
+  "Alejandro Rego": {
+   "zh": "亚历杭德罗·雷戈",
+   "source": "subagent"
+  },
+  "Beñat Gerenabarrena": {
+   "zh": "贝尼亚特·赫雷纳巴雷纳",
+   "source": "subagent"
+  },
+  "Iñaki Williams": {
+   "zh": "伊尼亚基·威廉姆斯",
+   "source": "subagent"
+  },
+  "Aymeric Laporte": {
+   "zh": "艾梅里克·拉波尔特",
+   "source": "subagent"
+  },
+  "Jesús Areso": {
+   "zh": "赫苏斯·阿雷索",
+   "source": "subagent"
+  },
+  "Hugo Rincón": {
+   "zh": "雨果·林孔",
+   "source": "subagent"
+  },
+  "Álvaro Djaló": {
+   "zh": "阿尔瓦罗·贾洛",
+   "source": "subagent"
+  },
+  "Alex Berenguer": {
+   "zh": "亚历克斯·贝伦格尔",
+   "source": "subagent"
+  },
+  "Nico Serrano": {
+   "zh": "尼科·塞拉诺",
+   "source": "subagent"
+  },
+  "Iñigo Ruiz de Galarreta": {
+   "zh": "伊尼戈·鲁伊斯·德加拉雷塔",
+   "source": "subagent"
+  },
+  "Yeray Álvarez": {
+   "zh": "耶赖·阿尔瓦雷斯",
+   "source": "subagent"
+  },
+  "Álex Padilla": {
+   "zh": "亚历克斯·帕迪利亚",
+   "source": "subagent"
+  },
+  "Toni Martínez": {
+   "zh": "托尼·马丁内斯",
+   "source": "subagent"
+  },
+  "Antonio Blanco": {
+   "zh": "安东尼奥·布兰科",
+   "source": "subagent"
+  },
+  "Ángel Pérez": {
+   "zh": "安赫尔·佩雷斯",
+   "source": "subagent"
+  },
+  "Miguel Rodríguez": {
+   "zh": "米格尔·罗德里格斯",
+   "source": "subagent"
+  },
+  "Antonio Sivera": {
+   "zh": "安东尼奥·西韦拉",
+   "source": "subagent"
+  },
+  "Ville Koski": {
+   "zh": "维莱·科斯基",
+   "source": "subagent"
+  },
+  "Pablo Ibáñez": {
+   "zh": "巴勃罗·伊巴涅斯",
+   "source": "subagent"
+  },
+  "Nicolás Valentini": {
+   "zh": "尼古拉斯·瓦伦蒂尼",
+   "source": "subagent"
+  },
+  "Nahuel Tenaglia": {
+   "zh": "纳韦尔·特纳利亚",
+   "source": "subagent"
+  },
+  "Abderrahman Rebbach": {
+   "zh": "阿卜杜拉赫曼·雷巴赫",
+   "source": "subagent"
+  },
+  "Carles Aleñá": {
+   "zh": "卡莱斯·阿莱尼亚",
+   "source": "subagent"
+  },
+  "Ander Guevara": {
+   "zh": "安德尔·格瓦拉",
+   "source": "subagent"
+  },
+  "Jonny Otto": {
+   "zh": "乔尼·奥托",
+   "source": "subagent"
+  },
+  "Selu Diallo": {
+   "zh": "塞卢·迪亚洛",
+   "source": "subagent"
+  },
+  "Denis Suárez": {
+   "zh": "德尼斯·苏亚雷斯",
+   "source": "subagent"
+  },
+  "Adrián Rodríguez": {
+   "zh": "阿德里安·罗德里格斯",
+   "source": "subagent"
+  },
+  "Youssef Enríquez": {
+   "zh": "优素福·恩里克斯",
+   "source": "subagent"
+  },
+  "Aitor Mañas": {
+   "zh": "艾托尔·马尼亚斯",
+   "source": "subagent"
+  },
+  "Omar El Hilali": {
+   "zh": "奥马尔·埃尔希拉利",
+   "source": "subagent"
+  },
+  "Quilindschy Hartman": {
+   "zh": "基林德希·哈特曼",
+   "source": "subagent"
+  },
+  "Tyrhys Dolan": {
+   "zh": "泰里斯·多兰",
+   "source": "subagent"
+  },
+  "Gabriel Moscardo": {
+   "zh": "加布里埃尔·莫斯科多",
+   "source": "subagent"
+  },
+  "Bryan Zaragoza": {
+   "zh": "布赖恩·萨拉戈萨",
+   "source": "subagent"
+  },
+  "Javi Hernández": {
+   "zh": "哈维·埃尔南德斯",
+   "source": "subagent"
+  },
+  "Javi Puado": {
+   "zh": "哈维·普阿多",
+   "source": "subagent"
+  },
+  "Clemens Riedel": {
+   "zh": "克莱门斯·里德尔",
+   "source": "subagent"
+  },
+  "Roger Hinojo": {
+   "zh": "罗杰·伊诺霍",
+   "source": "subagent"
+  },
+  "Vanja Drkušić": {
+   "zh": "瓦尼亚·德尔库希奇",
+   "source": "subagent"
+  },
+  "Unai Núñez": {
+   "zh": "乌奈·努涅斯",
+   "source": "subagent"
+  },
+  "Jofre Carreras": {
+   "zh": "若弗雷·卡雷拉斯",
+   "source": "subagent"
+  },
+  "Pol Lozano": {
+   "zh": "波尔·洛萨诺",
+   "source": "subagent"
+  },
+  "Andoni Gorosabel": {
+   "zh": "安多尼·戈罗萨韦尔",
+   "source": "subagent"
+  },
+  "Edu Expósito": {
+   "zh": "埃杜·埃斯波西托",
+   "source": "subagent"
+  },
+  "Rafel Bauzà": {
+   "zh": "拉费尔·包萨",
+   "source": "subagent"
+  },
+  "Marko Dmitrović": {
+   "zh": "马尔科·德米特罗维奇",
+   "source": "subagent"
+  },
+  "Leandro Cabrera": {
+   "zh": "莱安德罗·卡布雷拉",
+   "source": "subagent"
+  },
+  "Ángel Fortuño": {
+   "zh": "安赫尔·福尔图尼奥",
+   "source": "subagent"
+  },
+  "Pere Milla": {
+   "zh": "佩雷·米利亚",
+   "source": "subagent"
+  },
+  "Kike García": {
+   "zh": "基克·加西亚",
+   "source": "subagent"
+  },
+  "Marcos Fernández": {
+   "zh": "马科斯·费尔南德斯",
+   "source": "subagent"
+  },
+  "Georges Mikautadze": {
+   "zh": "乔治·米考塔泽",
+   "source": "subagent"
+  },
+  "Pape Gueye": {
+   "zh": "帕佩·盖耶",
+   "source": "subagent"
+  },
+  "Carlos Romero": {
+   "zh": "卡洛斯·罗梅罗",
+   "source": "subagent"
+  },
+  "Santiago Mouriño": {
+   "zh": "圣地亚哥·穆里尼奥",
+   "source": "subagent"
+  },
+  "Pau Navarro": {
+   "zh": "保罗·纳瓦罗",
+   "source": "subagent"
+  },
+  "Alex Freeman": {
+   "zh": "亚历克斯·弗里曼",
+   "source": "subagent"
+  },
+  "Logan Costa": {
+   "zh": "洛根·科斯塔",
+   "source": "subagent"
+  },
+  "Luíz Júnior": {
+   "zh": "路易斯·儒尼奥尔",
+   "source": "subagent"
+  },
+  "Tajon Buchanan": {
+   "zh": "塔琼·布坎南",
+   "source": "subagent"
+  },
+  "Tani Oluwaseyi": {
+   "zh": "塔尼·奥卢瓦塞伊",
+   "source": "subagent"
+  },
+  "Sergi Cardona": {
+   "zh": "塞尔吉·卡尔多纳",
+   "source": "subagent"
+  },
+  "Santi Comesaña": {
+   "zh": "桑蒂·科梅萨尼亚",
+   "source": "subagent"
+  },
+  "Carlos Maciá": {
+   "zh": "卡洛斯·马西亚",
+   "source": "subagent"
+  },
+  "Nicolas Pépé": {
+   "zh": "尼古拉·佩佩",
+   "source": "subagent"
+  },
+  "Ayoze Pérez": {
+   "zh": "阿约塞·佩雷斯",
+   "source": "subagent"
+  },
+  "Gerard Moreno": {
+   "zh": "赫拉德·莫雷诺",
+   "source": "subagent"
+  },
+  "Péter Gulácsi": {
+   "zh": "彼得·古拉奇",
+   "source": "subagent"
+  },
+  "Rubén Gómez": {
+   "zh": "鲁本·戈麦斯",
+   "source": "subagent"
+  },
+  "Flavien Boyomo": {
+   "zh": "弗拉维安·博约莫",
+   "source": "subagent"
+  },
+  "Aimar Oroz": {
+   "zh": "艾马尔·奥罗斯",
+   "source": "subagent"
+  },
+  "Jon Moncayola": {
+   "zh": "乔恩·蒙卡约拉",
+   "source": "subagent"
+  },
+  "Raúl Moro": {
+   "zh": "劳尔·莫罗",
+   "source": "subagent"
+  },
+  "Jorge Herrando": {
+   "zh": "豪尔赫·埃兰多",
+   "source": "subagent"
+  },
+  "Romain Del Castillo": {
+   "zh": "罗曼·德尔卡斯蒂略",
+   "source": "subagent"
+  },
+  "Raúl García": {
+   "zh": "劳尔·加西亚",
+   "source": "subagent"
+  },
+  "Jonathan Dubasin": {
+   "zh": "乔纳森·杜巴辛",
+   "source": "subagent"
+  },
+  "Valentin Rosier": {
+   "zh": "瓦朗坦·罗西耶",
+   "source": "subagent"
+  },
+  "Iker Muñoz": {
+   "zh": "伊克尔·穆尼奥斯",
+   "source": "subagent"
+  },
+  "Alejandro Catena": {
+   "zh": "亚历杭德罗·卡特纳",
+   "source": "subagent"
+  },
+  "Sergio Herrera": {
+   "zh": "塞尔吉奥·埃雷拉",
+   "source": "subagent"
+  },
+  "Lucas Torró": {
+   "zh": "卢卡斯·托罗",
+   "source": "subagent"
+  },
+  "Enrique Barja": {
+   "zh": "恩里克·巴尔哈",
+   "source": "subagent"
+  },
+  "Rubén García": {
+   "zh": "鲁本·加西亚",
+   "source": "subagent"
+  },
+  "Iñigo Arguibide": {
+   "zh": "伊尼戈·阿吉维德",
+   "source": "subagent"
+  },
+  "Moi Gómez": {
+   "zh": "莫伊·戈麦斯",
+   "source": "subagent"
+  },
+  "Diego Rico": {
+   "zh": "迭戈·里科",
+   "source": "subagent"
+  },
+  "Asier Osambela": {
+   "zh": "阿西尔·奥桑贝拉",
+   "source": "subagent"
+  },
+  "Yeremay Hernández": {
+   "zh": "耶雷迈·埃尔南德斯",
+   "source": "subagent"
+  },
+  "Marc Casadó": {
+   "zh": "马克·卡萨多",
+   "source": "subagent"
+  },
+  "Lorenzo Amatucci": {
+   "zh": "洛伦佐·阿马图奇",
+   "source": "subagent"
+  },
+  "Leo Román": {
+   "zh": "莱奥·罗曼",
+   "source": "subagent"
+  },
+  "Jonathan Asp": {
+   "zh": "约纳坦·阿斯普",
+   "source": "subagent"
+  },
+  "Bil Nsongo": {
+   "zh": "比尔·恩松戈",
+   "source": "subagent"
+  },
+  "David Mella": {
+   "zh": "大卫·梅利亚",
+   "source": "subagent"
+  },
+  "Mario Soriano": {
+   "zh": "马里奥·索里亚诺",
+   "source": "subagent"
+  },
+  "José Giménez": {
+   "zh": "何塞·希门尼斯",
+   "source": "subagent"
+  },
+  "Angeliño": {
+   "zh": "安赫利尼奥",
+   "source": "subagent"
+  },
+  "Giacomo Quagliata": {
+   "zh": "贾科莫·夸利亚塔",
+   "source": "subagent"
+  },
+  "Adama Traoré": {
+   "zh": "阿达马·特拉奥雷",
+   "source": "subagent"
+  },
+  "Zakaria Eddahchouri": {
+   "zh": "扎卡里亚·埃达赫丘里",
+   "source": "subagent"
+  },
+  "Pierre-Emerick Aubameyang": {
+   "zh": "皮埃尔-埃默里克·奥巴梅扬",
+   "source": "subagent"
+  },
+  "Luismi Cruz": {
+   "zh": "路易斯米·克鲁斯",
+   "source": "subagent"
+  },
+  "Lucas Noubi": {
+   "zh": "卢卡斯·努比",
+   "source": "subagent"
+  },
+  "Adrià Altimira": {
+   "zh": "阿德里亚·阿尔蒂米拉",
+   "source": "subagent"
+  },
+  "Dani Barcia": {
+   "zh": "丹尼·巴尔西亚",
+   "source": "subagent"
+  },
+  "Riki Rodríguez": {
+   "zh": "里基·罗德里格斯",
+   "source": "subagent"
+  },
+  "Miguel Loureiro": {
+   "zh": "米格尔·洛雷罗",
+   "source": "subagent"
+  },
+  "Álvaro Fernández": {
+   "zh": "阿尔瓦罗·费尔南德斯",
+   "source": "subagent"
+  },
+  "Diego Villares": {
+   "zh": "迭戈·比利亚雷斯",
+   "source": "subagent"
+  },
+  "Arnau Comas": {
+   "zh": "阿尔瑙·科马斯",
+   "source": "subagent"
+  },
+  "Germán Parreño": {
+   "zh": "赫尔曼·帕雷尼奥",
+   "source": "subagent"
+  },
+  "Ximo Navarro": {
+   "zh": "希莫·纳瓦罗",
+   "source": "subagent"
+  },
+  "Andrei Rațiu": {
+   "zh": "安德烈·拉齐乌",
+   "source": "subagent"
+  },
+  "Jorge de Frutos": {
+   "zh": "豪尔赫·德弗鲁托斯",
+   "source": "subagent"
+  },
+  "Mujaid Sadick": {
+   "zh": "穆贾伊德·萨迪克",
+   "source": "subagent"
+  },
+  "Fran Pérez": {
+   "zh": "弗兰·佩雷斯",
+   "source": "subagent"
+  },
+  "Alemão": {
+   "zh": "阿莱芒",
+   "source": "subagent"
+  },
+  "Marash Kumbulla": {
+   "zh": "马拉什·孔布拉",
+   "source": "subagent"
+  },
+  "Giorgi Tsitaishvili": {
+   "zh": "吉奥尔吉·齐齐什维利",
+   "source": "subagent"
+  },
+  "Jozhua Vertrouwd": {
+   "zh": "约书亚·费尔特鲁德",
+   "source": "subagent"
+  },
+  "Unai López": {
+   "zh": "乌奈·洛佩斯",
+   "source": "subagent"
+  },
+  "Emil Audero": {
+   "zh": "埃米尔·奥代罗",
+   "source": "subagent"
+  },
+  "Adrià Pedrosa": {
+   "zh": "阿德里亚·佩德罗萨",
+   "source": "subagent"
+  },
+  "Isi Palazón": {
+   "zh": "伊西·帕拉松",
+   "source": "subagent"
+  },
+  "Pedro Díaz": {
+   "zh": "佩德罗·迪亚斯",
+   "source": "subagent"
+  },
+  "Florian Lejeune": {
+   "zh": "弗洛里安·勒热纳",
+   "source": "subagent"
+  },
+  "Óscar Valentín": {
+   "zh": "奥斯卡·瓦伦丁",
+   "source": "subagent"
+  },
+  "Álvaro García": {
+   "zh": "阿尔瓦罗·加西亚",
+   "source": "subagent"
+  },
+  "Gnangoro Bouare": {
+   "zh": "恩甘戈罗·布瓦雷",
+   "source": "subagent"
+  },
+  "Pathé Ciss": {
+   "zh": "帕特·西斯",
+   "source": "subagent"
+  },
+  "Rayane Belaid": {
+   "zh": "拉扬·贝莱德",
+   "source": "subagent"
+  },
+  "Randy Nteka": {
+   "zh": "兰迪·恩特卡",
+   "source": "subagent"
+  },
+  "Dani Cárdenas": {
+   "zh": "丹尼·卡德纳斯",
+   "source": "subagent"
+  },
+  "Pelayo Fernández": {
+   "zh": "佩拉约·费尔南德斯",
+   "source": "subagent"
+  },
+  "Iván Balliu": {
+   "zh": "伊万·巴利乌",
+   "source": "subagent"
+  },
+  "Raúl de Tomás": {
+   "zh": "劳尔·德托马斯",
+   "source": "subagent"
+  },
+  "Williot Swedberg": {
+   "zh": "维利奥特·斯韦德贝里",
+   "source": "subagent"
+  },
+  "Javi Rodríguez": {
+   "zh": "哈维·罗德里格斯",
+   "source": "subagent"
+  },
+  "Ilaix Moriba": {
+   "zh": "伊莱克斯·莫里巴",
+   "source": "subagent"
+  },
+  "Sergio Carreira": {
+   "zh": "塞尔吉奥·卡雷拉",
+   "source": "subagent"
+  },
+  "Ionuț Radu": {
+   "zh": "约努茨·拉杜",
+   "source": "subagent"
+  },
+  "Jones El-Abdellaoui": {
+   "zh": "琼斯·埃尔-阿卜杜拉维",
+   "source": "subagent"
+  },
+  "Ferrán Jutglà": {
+   "zh": "费兰·胡特格拉",
+   "source": "subagent"
+  },
+  "Hugo Álvarez": {
+   "zh": "乌戈·阿尔瓦雷斯",
+   "source": "subagent"
+  },
+  "Yoel Lago": {
+   "zh": "约埃尔·拉戈",
+   "source": "subagent"
+  },
+  "Couhaib Driouech": {
+   "zh": "库海布·德里乌埃什",
+   "source": "subagent"
+  },
+  "Javi Rueda": {
+   "zh": "哈维·鲁埃达",
+   "source": "subagent"
+  },
+  "Pablo Durán": {
+   "zh": "巴勃罗·杜兰",
+   "source": "subagent"
+  },
+  "Aleix Febas": {
+   "zh": "阿莱什·费巴斯",
+   "source": "subagent"
+  },
+  "Álvaro Núñez": {
+   "zh": "阿尔瓦罗·努涅斯",
+   "source": "subagent"
+  },
+  "Sebastián Cáceres": {
+   "zh": "塞巴斯蒂安·卡塞雷斯",
+   "source": "subagent"
+  },
+  "Altay Bayındır": {
+   "zh": "阿尔泰·巴因德尔",
+   "source": "subagent"
+  },
+  "Carl Starfelt": {
+   "zh": "卡尔·斯塔费尔特",
+   "source": "subagent"
+  },
+  "Borja Iglesias": {
+   "zh": "博尔哈·伊格莱西亚斯",
+   "source": "subagent"
+  },
+  "Marcos Alonso": {
+   "zh": "马科斯·阿隆索",
+   "source": "subagent"
+  },
+  "Javi Galán": {
+   "zh": "哈维·加兰",
+   "source": "subagent"
+  },
+  "Iago Aspas": {
+   "zh": "亚戈·阿斯帕斯",
+   "source": "subagent"
+  },
+  "Iván Villar": {
+   "zh": "伊万·比利亚尔",
+   "source": "subagent"
+  },
+  "Javier Guerra": {
+   "zh": "哈维尔·格拉",
+   "source": "subagent"
+  },
+  "Harvey Elliott": {
+   "zh": "哈维·埃利奥特",
+   "source": "subagent"
+  },
+  "Arnau Martínez": {
+   "zh": "阿尔瑙·马丁内斯",
+   "source": "subagent"
+  },
+  "César Tárrega": {
+   "zh": "塞萨尔·塔雷加",
+   "source": "subagent"
+  },
+  "Hugo Duro": {
+   "zh": "乌戈·杜罗",
+   "source": "subagent"
+  },
+  "Pepelu": {
+   "zh": "佩佩卢",
+   "source": "subagent"
+  },
+  "Justin De Haas": {
+   "zh": "贾斯汀·德哈斯",
+   "source": "subagent"
+  },
+  "Ryunosuke Sato": {
+   "zh": "佐藤龙之介",
+   "source": "subagent"
+  },
+  "Filip Ugrinic": {
+   "zh": "菲利普·乌格里尼奇",
+   "source": "subagent"
+  },
+  "Kayne van Oevelen": {
+   "zh": "凯恩·范乌弗伦",
+   "source": "subagent"
+  },
+  "José Copete": {
+   "zh": "何塞·科佩特",
+   "source": "subagent"
+  },
+  "Guido Rodríguez": {
+   "zh": "吉多·罗德里格斯",
+   "source": "subagent"
+  },
+  "Umar Sadiq": {
+   "zh": "乌马尔·萨迪克",
+   "source": "subagent"
+  },
+  "José Gayà": {
+   "zh": "何塞·加亚",
+   "source": "subagent"
+  },
+  "Arnaut Danjuma": {
+   "zh": "阿尔诺特·丹朱马",
+   "source": "subagent"
+  },
+  "Pablo Maffeo": {
+   "zh": "巴勃罗·马菲奥",
+   "source": "subagent"
+  },
+  "Aliou Dieng": {
+   "zh": "阿利乌·迪昂",
+   "source": "subagent"
+  },
+  "Stole Dimitrievski": {
+   "zh": "斯托莱·迪米特列夫斯基",
+   "source": "subagent"
+  },
+  "Iker Córdoba": {
+   "zh": "伊克尔·科尔多瓦",
+   "source": "subagent"
+  },
+  "Mouctar Diakhaby": {
+   "zh": "穆克塔尔·迪亚卡比",
+   "source": "subagent"
+  },
+  "Luis Rioja": {
+   "zh": "路易斯·里奥哈",
+   "source": "subagent"
+  },
+  "Dani Raba": {
+   "zh": "丹尼·拉巴",
+   "source": "subagent"
+  },
+  "Cristian Rivero": {
+   "zh": "克里斯蒂安·里韦罗",
+   "source": "subagent"
+  },
+  "Iván Azón": {
+   "zh": "伊万·阿松",
+   "source": "subagent"
+  },
+  "Andrés García": {
+   "zh": "安德烈斯·加西亚",
+   "source": "subagent"
+  },
+  "Orel Mangala": {
+   "zh": "奥雷尔·曼加拉",
+   "source": "subagent"
+  },
+  "Enes Ünal": {
+   "zh": "埃内斯·于纳尔",
+   "source": "subagent"
+  },
+  "Davinchi": {
+   "zh": "达芬奇",
+   "source": "subagent"
+  },
+  "Ramón Terrats": {
+   "zh": "拉蒙·特拉茨",
+   "source": "subagent"
+  },
+  "Abdelkabir Abqar": {
+   "zh": "阿卜杜勒卡比尔·阿布卡尔",
+   "source": "subagent"
+  },
+  "Zaid Abner Romero": {
+   "zh": "扎伊德·阿布纳·罗梅罗",
+   "source": "subagent"
+  },
+  "David Soria": {
+   "zh": "大卫·索里亚",
+   "source": "subagent"
+  },
+  "Francho Serrano": {
+   "zh": "弗兰乔·塞拉诺",
+   "source": "subagent"
+  },
+  "Borja Mayoral": {
+   "zh": "博尔哈·马约拉尔",
+   "source": "subagent"
+  },
+  "Sebastián Boselli": {
+   "zh": "塞巴斯蒂安·博塞利",
+   "source": "subagent"
+  },
+  "Jirí Letácek": {
+   "zh": "伊日·莱塔切克",
+   "source": "subagent"
+  },
+  "Nemanja Gudelj": {
+   "zh": "内马尼亚·古德利",
+   "source": "subagent"
+  },
+  "Djené": {
+   "zh": "杰内",
+   "source": "subagent"
+  },
+  "Jean Ives Valou": {
+   "zh": "让-伊夫·瓦卢",
+   "source": "subagent"
+  },
+  "Johan Mojica": {
+   "zh": "约翰·莫希卡",
+   "source": "subagent"
+  },
+  "Saba Sazonov": {
+   "zh": "萨巴·萨佐诺夫",
+   "source": "subagent"
+  },
+  "Kiko": {
+   "zh": "基科",
+   "source": "subagent"
+  },
+  "Bafode Gassama": {
+   "zh": "巴福代·加萨马",
+   "source": "subagent"
+  },
+  "Martim Neto": {
+   "zh": "马丁·内托",
+   "source": "subagent"
+  },
+  "Germán Valera": {
+   "zh": "赫尔曼·巴莱拉",
+   "source": "subagent"
+  },
+  "Marc Aguado": {
+   "zh": "马克·阿瓜多",
+   "source": "subagent"
+  },
+  "Víctor Chust": {
+   "zh": "维克托·丘斯特",
+   "source": "subagent"
+  },
+  "Federico Redondo": {
+   "zh": "费德里科·雷东多",
+   "source": "subagent"
+  },
+  "Ezequiel Ponce": {
+   "zh": "埃塞基耶尔·庞塞",
+   "source": "subagent"
+  },
+  "Lucas Cepeda": {
+   "zh": "卢卡斯·塞佩达",
+   "source": "subagent"
+  },
+  "Alejandro Iturbe": {
+   "zh": "亚历杭德罗·伊图尔韦",
+   "source": "subagent"
+  },
+  "Abiel Osorio": {
+   "zh": "阿维耶尔·奥索里奥",
+   "source": "subagent"
+  },
+  "Tete Morente": {
+   "zh": "特特·莫伦特",
+   "source": "subagent"
+  },
+  "Gonzalo Villar": {
+   "zh": "贡萨洛·比利亚尔",
+   "source": "subagent"
+  },
+  "Matia Barzić": {
+   "zh": "马蒂亚·巴尔齐奇",
+   "source": "subagent"
+  },
+  "Grady Diangana": {
+   "zh": "格雷迪·迪安加纳",
+   "source": "subagent"
+  },
+  "Ali Houary": {
+   "zh": "阿里·瓦里",
+   "source": "subagent"
+  },
+  "Matías Dituro": {
+   "zh": "马蒂亚斯·迪图罗",
+   "source": "subagent"
+  },
+  "Bambo Diaby": {
+   "zh": "班博·迪亚比",
+   "source": "subagent"
+  },
+  "Josan": {
+   "zh": "霍桑",
+   "source": "subagent"
+  },
+  "Pedro Bigas": {
+   "zh": "佩德罗·比加斯",
+   "source": "subagent"
+  },
+  "Buba Sangaré": {
+   "zh": "布巴·桑加雷",
+   "source": "subagent"
+  },
+  "Javi Morcillo": {
+   "zh": "哈维·莫西略",
+   "source": "subagent"
+  },
+  "Yanis Musuayi": {
+   "zh": "亚尼斯·穆苏阿伊",
+   "source": "subagent"
+  },
+  "Ifeanyi Ndukwe": {
+   "zh": "伊费安伊·恩杜克韦",
+   "source": "subagent"
+  },
+  "Enzo Bardeli": {
+   "zh": "恩佐·巴尔代利",
+   "source": "subagent"
+  },
+  "Thiago Fernández": {
+   "zh": "蒂亚戈·费尔南德斯",
+   "source": "subagent"
+  },
+  "Hugo Sotelo": {
+   "zh": "乌戈·索特洛",
+   "source": "subagent"
+  },
+  "Nacho Pérez": {
+   "zh": "纳乔·佩雷斯",
+   "source": "subagent"
+  },
+  "Paco Cortés": {
+   "zh": "帕科·科尔特斯",
+   "source": "subagent"
+  },
+  "Adrián De La Fuente": {
+   "zh": "阿德里安·德拉富恩特",
+   "source": "subagent"
+  },
+  "Jon Olasagasti": {
+   "zh": "乔恩·奥拉萨加斯蒂",
+   "source": "subagent"
+  },
+  "Roger Brugué": {
+   "zh": "罗杰·布鲁格",
+   "source": "subagent"
+  },
+  "Dani Requena": {
+   "zh": "丹尼·雷克纳",
+   "source": "subagent"
+  },
+  "Aïssa Mandi": {
+   "zh": "艾萨·曼迪",
+   "source": "subagent"
+  },
+  "Jorge Cabello": {
+   "zh": "豪尔赫·卡贝略",
+   "source": "subagent"
+  },
+  "Mathew Ryan": {
+   "zh": "马修·瑞安",
+   "source": "subagent"
+  },
+  "Pablo Campos": {
+   "zh": "巴勃罗·坎波斯",
+   "source": "subagent"
+  },
+  "Víctor García": {
+   "zh": "维克托·加西亚",
+   "source": "subagent"
+  },
+  "Ihor Galdin": {
+   "zh": "伊戈尔·加尔丁",
+   "source": "subagent"
+  },
+  "Marc Santos": {
+   "zh": "马克·桑托斯",
+   "source": "subagent"
+  },
+  "Jens-Lys Cajuste": {
+   "zh": "延斯-利斯·卡尤斯特",
+   "source": "subagent"
+  },
+  "Adam Aznou": {
+   "zh": "亚当·阿兹努",
+   "source": "subagent"
+  },
+  "Dani Lorenzo": {
+   "zh": "丹尼·洛伦索",
+   "source": "subagent"
+  },
+  "Pablo Martínez": {
+   "zh": "巴勃罗·马丁内斯",
+   "source": "subagent"
+  },
+  "José Salinas": {
+   "zh": "何塞·萨利纳斯",
+   "source": "subagent"
+  },
+  "Ángel Recio": {
+   "zh": "安赫尔·雷西奥",
+   "source": "subagent"
+  },
+  "Juan Cruz": {
+   "zh": "胡安·克鲁斯",
+   "source": "subagent"
+  },
+  "Diego Murillo": {
+   "zh": "迭戈·穆里略",
+   "source": "subagent"
+  },
+  "Rafa Rodríguez": {
+   "zh": "拉法·罗德里格斯",
+   "source": "subagent"
+  },
+  "Carlos Dotor": {
+   "zh": "卡洛斯·多托尔",
+   "source": "subagent"
+  },
+  "Fernando Calero": {
+   "zh": "费尔南多·卡莱罗",
+   "source": "subagent"
+  },
+  "Carlos Puga": {
+   "zh": "卡洛斯·普加",
+   "source": "subagent"
+  },
+  "Juan Berrocal": {
+   "zh": "胡安·贝罗卡尔",
+   "source": "subagent"
+  },
+  "Carlos López": {
+   "zh": "卡洛斯·洛佩斯",
+   "source": "subagent"
+  },
+  "Alfonso Herrero": {
+   "zh": "阿方索·埃雷罗",
+   "source": "subagent"
+  },
+  "Álex Pastor": {
+   "zh": "亚历克斯·帕斯托尔",
+   "source": "subagent"
+  },
+  "Ramón Enríquez": {
+   "zh": "拉蒙·恩里克斯",
+   "source": "subagent"
+  },
+  "Haitam Abaida": {
+   "zh": "海塔姆·阿拜达",
+   "source": "subagent"
+  },
+  "Eneko Jauregi": {
+   "zh": "埃内科·豪雷吉",
+   "source": "subagent"
+  },
+  "Einar Galilea": {
+   "zh": "埃纳尔·加利莱亚",
+   "source": "subagent"
+  },
+  "Davide Frattesi": {
+   "zh": "达维德·弗拉泰西",
+   "source": "subagent"
+  },
+  "Andrea Pinamonti": {
+   "zh": "安德烈亚·皮纳蒙蒂",
+   "source": "subagent"
+  },
+  "Danilho Doekhi": {
+   "zh": "达尼洛·杜基",
+   "source": "subagent"
+  },
+  "Gustav Isaksen": {
+   "zh": "古斯塔夫·伊萨克森",
+   "source": "subagent"
+  },
+  "Albert Guðmundsson": {
+   "zh": "阿尔伯特·古德蒙德松",
+   "source": "subagent"
+  },
+  "Christos Mandas": {
+   "zh": "克里斯托斯·曼达斯",
+   "source": "subagent"
+  },
+  "Diogo Leite": {
+   "zh": "迪奥戈·莱特",
+   "source": "subagent"
+  },
+  "Edoardo Motta": {
+   "zh": "爱德华多·莫塔",
+   "source": "subagent"
+  },
+  "Reda Belahyane": {
+   "zh": "雷达·贝拉希亚内",
+   "source": "subagent"
+  },
+  "Adrian Przyborek": {
+   "zh": "阿德里安·普日博雷克",
+   "source": "subagent"
+  },
+  "Romano Floriani": {
+   "zh": "罗马诺·弗洛里亚尼",
+   "source": "subagent"
+  },
+  "Fisayo Dele-Bashiru": {
+   "zh": "菲萨约·德莱-巴希鲁",
+   "source": "subagent"
+  },
+  "Matteo Cancellieri": {
+   "zh": "马泰奥·坎切列里",
+   "source": "subagent"
+  },
+  "Alfonso Pedraza": {
+   "zh": "阿方索·佩德拉萨",
+   "source": "subagent"
+  },
+  "Luca Pellegrini": {
+   "zh": "卢卡·佩莱格里尼",
+   "source": "subagent"
+  },
+  "Danilo Cataldi": {
+   "zh": "达尼洛·卡塔尔迪",
+   "source": "subagent"
+  },
+  "Manuel Lazzari": {
+   "zh": "曼努埃尔·拉扎里",
+   "source": "subagent"
+  },
+  "Filipe Bordon": {
+   "zh": "菲利佩·博尔东",
+   "source": "subagent"
+  },
+  "Davide Renzetti": {
+   "zh": "达维德·伦泽蒂",
+   "source": "subagent"
+  },
+  "Alessio Furlanetto": {
+   "zh": "阿莱西奥·富尔拉内托",
+   "source": "subagent"
+  },
+  "Federico Serra": {
+   "zh": "费德里科·塞拉",
+   "source": "subagent"
+  },
+  "Mohamed Fares": {
+   "zh": "穆罕默德·法雷斯",
+   "source": "subagent"
+  },
+  "Ricardo Bordon": {
+   "zh": "里卡多·博尔东",
+   "source": "subagent"
+  },
+  "Bruno Galassi": {
+   "zh": "布鲁诺·加拉西",
+   "source": "subagent"
+  },
+  "Valerio Farcomeni": {
+   "zh": "瓦莱里奥·法尔科梅尼",
+   "source": "subagent"
+  },
+  "Konstantinos Koulierakis": {
+   "zh": "康斯坦丁诺斯·库利耶拉基斯",
+   "source": "subagent"
+  },
+  "Daniele Ghilardi": {
+   "zh": "达尼埃莱·吉拉尔迪",
+   "source": "subagent"
+  },
+  "Leonardo Balerdi": {
+   "zh": "莱昂纳多·巴莱尔迪",
+   "source": "subagent"
+  },
+  "Nahuel Molina": {
+   "zh": "纳韦尔·莫利纳",
+   "source": "subagent"
+  },
+  "Gianluca Mancini": {
+   "zh": "詹卢卡·曼奇尼",
+   "source": "subagent"
+  },
+  "Bryan Cristante": {
+   "zh": "布赖恩·克里斯坦特",
+   "source": "subagent"
+  },
+  "Mario Hermoso": {
+   "zh": "马里奥·埃尔莫索",
+   "source": "subagent"
+  },
+  "Marten de Roon": {
+   "zh": "马滕·德鲁恩",
+   "source": "subagent"
+  },
+  "Paulo Dybala": {
+   "zh": "保罗·迪巴拉",
+   "source": "subagent"
+  },
+  "Emanuele Lulli": {
+   "zh": "埃马努埃莱·卢利",
+   "source": "subagent"
+  },
+  "Alessandro Di Nunzio": {
+   "zh": "亚历山德罗·迪农齐奥",
+   "source": "subagent"
+  },
+  "Devis Vásquez": {
+   "zh": "德维斯·巴斯克斯",
+   "source": "subagent"
+  },
+  "Pierluigi Gollini": {
+   "zh": "皮耶路易吉·戈利尼",
+   "source": "subagent"
+  },
+  "Levente Kilvinger": {
+   "zh": "莱文特·基尔温格",
+   "source": "subagent"
+  },
+  "Antonio Arena": {
+   "zh": "安东尼奥·阿雷纳",
+   "source": "subagent"
+  },
+  "Koni De Winter": {
+   "zh": "科尼·德温特",
+   "source": "subagent"
+  },
+  "Christian Pulisic": {
+   "zh": "克里斯蒂安·普利西奇",
+   "source": "subagent"
+  },
+  "Alphadjo Cissè": {
+   "zh": "阿尔法乔·西塞",
+   "source": "subagent"
+  },
+  "Ardon Jashari": {
+   "zh": "阿尔东·亚沙里",
+   "source": "subagent"
+  },
+  "Mike Maignan": {
+   "zh": "迈克·迈尼昂",
+   "source": "subagent"
+  },
+  "Francesco Camarda": {
+   "zh": "弗朗切斯科·卡马尔达",
+   "source": "subagent"
+  },
+  "Yunus Musah": {
+   "zh": "尤努斯·穆萨",
+   "source": "subagent"
+  },
+  "Pervis Estupiñán": {
+   "zh": "佩尔维斯·埃斯图皮尼安",
+   "source": "subagent"
+  },
+  "Christian Comotto": {
+   "zh": "克里斯蒂安·科莫托",
+   "source": "subagent"
+  },
+  "Fikayo Tomori": {
+   "zh": "菲卡约·托莫里",
+   "source": "subagent"
+  },
+  "Warren Bondo": {
+   "zh": "沃伦·邦多",
+   "source": "subagent"
+  },
+  "Filippo Terracciano": {
+   "zh": "菲利波·特拉恰诺",
+   "source": "subagent"
+  },
+  "Sankhoun Diawara": {
+   "zh": "桑昆·迪亚瓦拉",
+   "source": "subagent"
+  },
+  "Lorenzo Torriani": {
+   "zh": "洛伦佐·托里亚尼",
+   "source": "subagent"
+  },
+  "Cheveyo Mul-Balentien": {
+   "zh": "切韦约·穆尔-巴伦蒂安",
+   "source": "subagent"
+  },
+  "Leo Paul Bouyer": {
+   "zh": "莱奥·保罗·布耶",
+   "source": "subagent"
+  },
+  "Valeri Vladimirov": {
+   "zh": "瓦列里·弗拉基米罗夫",
+   "source": "subagent"
+  },
+  "El Hadji Cisse": {
+   "zh": "埃尔·哈吉·西塞",
+   "source": "subagent"
+  },
+  "Luca Menon": {
+   "zh": "卢卡·梅农",
+   "source": "subagent"
+  },
+  "Maiga-Hamadoun Cisse": {
+   "zh": "迈加-哈马敦·西塞",
+   "source": "subagent"
+  },
+  "Luis Henrique": {
+   "zh": "路易斯·恩里克",
+   "source": "subagent"
+  },
+  "Carlos Augusto": {
+   "zh": "卡洛斯·奥古斯托",
+   "source": "subagent"
+  },
+  "Manuel Akanji": {
+   "zh": "曼努埃尔·阿坎吉",
+   "source": "subagent"
+  },
+  "Benjamin Pavard": {
+   "zh": "邦雅曼·帕瓦尔",
+   "source": "subagent"
+  },
+  "John Stones": {
+   "zh": "约翰·斯通斯",
+   "source": "subagent"
+  },
+  "Piotr Zieliński": {
+   "zh": "皮奥特尔·杰林斯基",
+   "source": "subagent"
+  },
+  "Ivan Provedel": {
+   "zh": "伊万·普罗维德尔",
+   "source": "subagent"
+  },
+  "Mattia Mosconi": {
+   "zh": "马蒂亚·莫斯科尼",
+   "source": "subagent"
+  },
+  "Henrikh Mkhitaryan": {
+   "zh": "亨里赫·姆希塔良",
+   "source": "subagent"
+  },
+  "Matteo Lavelli": {
+   "zh": "马泰奥·拉韦利",
+   "source": "subagent"
+  },
+  "Raffaele Di Gennaro": {
+   "zh": "拉法埃莱·迪詹纳罗",
+   "source": "subagent"
+  },
+  "Anastasios Douvikas": {
+   "zh": "阿纳斯塔西奥斯·杜维卡斯",
+   "source": "subagent"
+  },
+  "Jayden Addai": {
+   "zh": "杰登·阿代",
+   "source": "subagent"
+  },
+  "Samuele Ricci": {
+   "zh": "萨穆埃莱·里奇",
+   "source": "subagent"
+  },
+  "Adrian Lahdo": {
+   "zh": "阿德里安·拉赫多",
+   "source": "subagent"
+  },
+  "Maxence Caqueret": {
+   "zh": "马克桑斯·卡克雷",
+   "source": "subagent"
+  },
+  "Robert Sánchez": {
+   "zh": "罗伯特·桑切斯",
+   "source": "subagent"
+  },
+  "Kaiki": {
+   "zh": "凯基",
+   "source": "subagent"
+  },
+  "Mattia Liberali": {
+   "zh": "马蒂亚·利贝拉利",
+   "source": "subagent"
+  },
+  "Jean Butez": {
+   "zh": "让·比泰",
+   "source": "subagent"
+  },
+  "Ivan Smolčić": {
+   "zh": "伊万·斯莫尔契奇",
+   "source": "subagent"
+  },
+  "Alberto Dossena": {
+   "zh": "阿尔贝托·多塞纳",
+   "source": "subagent"
+  },
+  "Marc-Oliver Kempf": {
+   "zh": "马克-奥利弗·肯普夫",
+   "source": "subagent"
+  },
+  "Edoardo Goldaniga": {
+   "zh": "爱德华多·戈尔达尼加",
+   "source": "subagent"
+  },
+  "Mauro Vigorito": {
+   "zh": "毛罗·维戈里托",
+   "source": "subagent"
+  },
+  "Lorenzo Luigi Ginelli": {
+   "zh": "洛伦佐·路易吉·吉内利",
+   "source": "subagent"
+  },
+  "Adam Asfour": {
+   "zh": "亚当·阿斯福尔",
+   "source": "subagent"
+  },
+  "Matteo Papaccioli": {
+   "zh": "马泰奥·帕帕乔利",
+   "source": "subagent"
+  },
+  "Kevin Fustini": {
+   "zh": "凯文·富斯蒂尼",
+   "source": "subagent"
+  },
+  "Lorenzo Palmisani": {
+   "zh": "洛伦佐·帕尔米萨尼",
+   "source": "subagent"
+  },
+  "Seydou Fini": {
+   "zh": "塞杜·菲尼",
+   "source": "subagent"
+  },
+  "Gabriele Calvani": {
+   "zh": "加布里埃莱·卡尔瓦尼",
+   "source": "subagent"
+  },
+  "Luis Hasa": {
+   "zh": "路易斯·哈萨",
+   "source": "subagent"
+  },
+  "Gabriele Bracaglia": {
+   "zh": "加布里埃莱·布拉卡利亚",
+   "source": "subagent"
+  },
+  "Matteo Cichella": {
+   "zh": "马泰奥·奇凯拉",
+   "source": "subagent"
+  },
+  "Patrizio Masini": {
+   "zh": "帕特里齐奥·马西尼",
+   "source": "subagent"
+  },
+  "Giacomo Calò": {
+   "zh": "贾科莫·卡洛",
+   "source": "subagent"
+  },
+  "Anthony Oyono": {
+   "zh": "安东尼·奥约诺",
+   "source": "subagent"
+  },
+  "Ilario Monterisi": {
+   "zh": "伊拉里奥·蒙特里西",
+   "source": "subagent"
+  },
+  "Aleksa Terzić": {
+   "zh": "阿莱克萨·特尔齐奇",
+   "source": "subagent"
+  },
+  "Alessio Zerbin": {
+   "zh": "阿莱西奥·泽尔宾",
+   "source": "subagent"
+  },
+  "Enzo Tchato": {
+   "zh": "恩佐·查托",
+   "source": "subagent"
+  },
+  "Giorgio Cittadini": {
+   "zh": "乔治·奇塔迪尼",
+   "source": "subagent"
+  },
+  "Florian Grillitsch": {
+   "zh": "弗洛里安·格里利奇",
+   "source": "subagent"
+  },
+  "Wisdom Amey": {
+   "zh": "威斯多姆·阿梅",
+   "source": "subagent"
+  },
+  "Anouar El Azzouzi": {
+   "zh": "阿努瓦尔·埃尔阿祖齐",
+   "source": "subagent"
+  },
+  "Kevin Akpoguma": {
+   "zh": "凯文·阿克波古马",
+   "source": "subagent"
+  },
+  "Sebastiano Desplanches": {
+   "zh": "塞巴斯蒂亚诺·德斯普朗什",
+   "source": "subagent"
+  },
+  "Eldin Lolić": {
+   "zh": "埃尔丁·洛利奇",
+   "source": "subagent"
+  },
+  "Omar Fayed": {
+   "zh": "奥马尔·法耶德",
+   "source": "subagent"
+  },
+  "Benjamin Lhassine Kone": {
+   "zh": "邦雅曼·拉萨内·科内",
+   "source": "subagent"
+  },
+  "Alejandro Cichero": {
+   "zh": "亚历杭德罗·奇切罗",
+   "source": "subagent"
+  },
+  "Francesco Gelli": {
+   "zh": "弗朗切斯科·杰利",
+   "source": "subagent"
+  },
+  "Matteo Pisseri": {
+   "zh": "马泰奥·皮塞里",
+   "source": "subagent"
+  },
+  "Trey Nyoni": {
+   "zh": "特雷·尼奥尼",
+   "source": "subagent"
+  },
+  "Ronald Araujo": {
+   "zh": "罗纳德·阿劳霍",
+   "source": "subagent"
+  },
+  "Lewis Koumas": {
+   "zh": "刘易斯·库马斯",
+   "source": "subagent"
+  },
+  "Virgil van Dijk": {
+   "zh": "维吉尔·范戴克",
+   "source": "subagent"
+  },
+  "Alisson Becker": {
+   "zh": "阿利松·贝克尔",
+   "source": "subagent"
+  },
+  "Federico Chiesa": {
+   "zh": "费德里科·基耶萨",
+   "source": "subagent"
+  },
+  "Joseph Gomez": {
+   "zh": "约瑟夫·戈麦斯",
+   "source": "subagent"
+  },
+  "Vítezslav Jaroš": {
+   "zh": "维捷斯拉夫·亚罗什",
+   "source": "subagent"
+  },
+  "Konstantinos Tsimikas": {
+   "zh": "康斯坦丁诺斯·齐米卡斯",
+   "source": "subagent"
+  },
+  "Freddie Woodman": {
+   "zh": "弗雷迪·伍德曼",
+   "source": "subagent"
+  },
+  "Wataru Endo": {
+   "zh": "远藤航",
+   "source": "subagent"
+  },
+  "James McConnell": {
+   "zh": "詹姆斯·麦康奈尔",
+   "source": "subagent"
+  },
+  "Harvey Davies": {
+   "zh": "哈维·戴维斯",
+   "source": "subagent"
+  },
+  "Jeff Ekhator": {
+   "zh": "杰夫·埃哈托尔",
+   "source": "subagent"
+  },
+  "Jhon Lucumí": {
+   "zh": "琼·卢库米",
+   "source": "subagent"
+  },
+  "Lloyd Kelly": {
+   "zh": "劳埃德·凯利",
+   "source": "subagent"
+  },
+  "Douglas Luiz": {
+   "zh": "道格拉斯·路易斯",
+   "source": "subagent"
+  },
+  "Andrea Cambiaso": {
+   "zh": "安德烈亚·坎比亚索",
+   "source": "subagent"
+  },
+  "Zeki Çelik": {
+   "zh": "泽基·切利克",
+   "source": "subagent"
+  },
+  "Teun Koopmeiners": {
+   "zh": "特恩·科普迈纳斯",
+   "source": "subagent"
+  },
+  "Federico Gatti": {
+   "zh": "费德里科·加蒂",
+   "source": "subagent"
+  },
+  "Edon Zhegrova": {
+   "zh": "埃东·热格罗瓦",
+   "source": "subagent"
+  },
+  "Guglielmo Vicario": {
+   "zh": "古列尔莫·维卡里奥",
+   "source": "subagent"
+  },
+  "Juan Cabal": {
+   "zh": "胡安·卡瓦尔",
+   "source": "subagent"
+  },
+  "Jérémie Boga": {
+   "zh": "热雷米·博加",
+   "source": "subagent"
+  },
+  "Augusto Owusu": {
+   "zh": "奥古斯托·奥乌苏",
+   "source": "subagent"
+  },
+  "Daniele Rugani": {
+   "zh": "达尼埃莱·鲁加尼",
+   "source": "subagent"
+  },
+  "Arkadiusz Milik": {
+   "zh": "阿尔卡迪乌什·米利克",
+   "source": "subagent"
+  },
+  "Neto": {
+   "zh": "内托",
+   "source": "subagent"
+  },
+  "Carlo Pinsoglio": {
+   "zh": "卡洛·平索利奥",
+   "source": "subagent"
+  },
+  "Artem Dovbyk": {
+   "zh": "阿尔乔姆·多夫比克",
+   "source": "subagent"
+  },
+  "Riccardo Orsolini": {
+   "zh": "里卡多·奥尔索利尼",
+   "source": "subagent"
+  },
+  "Nicolò Cambiaghi": {
+   "zh": "尼科洛·坎比亚吉",
+   "source": "subagent"
+  },
+  "Torbjørn Heggem": {
+   "zh": "托比约恩·赫格姆",
+   "source": "subagent"
+  },
+  "Lewis Ferguson": {
+   "zh": "刘易斯·弗格森",
+   "source": "subagent"
+  },
+  "Jens Odgaard": {
+   "zh": "延斯·奥德高",
+   "source": "subagent"
+  },
+  "Mikel Amondarain": {
+   "zh": "米克尔·阿蒙达赖因",
+   "source": "subagent"
+  },
+  "Eivind Helland": {
+   "zh": "艾温·海兰",
+   "source": "subagent"
+  },
+  "Samuel Mbangula": {
+   "zh": "萨穆埃尔·姆班古拉",
+   "source": "subagent"
+  },
+  "Tommaso Pobega": {
+   "zh": "托马索·波贝加",
+   "source": "subagent"
+  },
+  "Massimo Pessina": {
+   "zh": "马西莫·佩西纳",
+   "source": "subagent"
+  },
+  "Nadir Zortea": {
+   "zh": "纳迪尔·佐尔泰亚",
+   "source": "subagent"
+  },
+  "Rahim Alhassane": {
+   "zh": "拉希姆·阿尔哈萨内",
+   "source": "subagent"
+  },
+  "Nikola Moro": {
+   "zh": "尼古拉·莫罗",
+   "source": "subagent"
+  },
+  "Nicolò Casale": {
+   "zh": "尼科洛·卡萨莱",
+   "source": "subagent"
+  },
+  "Marco Libra": {
+   "zh": "马尔科·利布拉",
+   "source": "subagent"
+  },
+  "Federico Bernardeschi": {
+   "zh": "费德里科·贝尔纳代斯基",
+   "source": "subagent"
+  },
+  "Łukasz Skorupski": {
+   "zh": "武卡什·斯科鲁普斯基",
+   "source": "subagent"
+  },
+  "Matteo Darmian": {
+   "zh": "马泰奥·达米安",
+   "source": "subagent"
+  },
+  "Simone Negri": {
+   "zh": "西莫内·内格里",
+   "source": "subagent"
+  },
+  "Francesco Raffaelli": {
+   "zh": "弗朗切斯科·拉法埃利",
+   "source": "subagent"
+  },
+  "Billy Gilmour": {
+   "zh": "比利·吉尔摩",
+   "source": "subagent"
+  },
+  "Noa Lang": {
+   "zh": "诺阿·朗",
+   "source": "subagent"
+  },
+  "Lorenzo Lucca": {
+   "zh": "洛伦佐·卢卡",
+   "source": "subagent"
+  },
+  "Sam Beukema": {
+   "zh": "萨姆·博伊克马",
+   "source": "subagent"
+  },
+  "Rafa Marín": {
+   "zh": "拉法·马林",
+   "source": "subagent"
+  },
+  "Mathías Olivera": {
+   "zh": "马蒂亚斯·奥利韦拉",
+   "source": "subagent"
+  },
+  "Giovane Nascimento": {
+   "zh": "乔瓦内·纳西门托",
+   "source": "subagent"
+  },
+  "Vanja Milinković-Savić": {
+   "zh": "万尼亚·米林科维奇-萨维奇",
+   "source": "subagent"
+  },
+  "David Neres": {
+   "zh": "大卫·内雷斯",
+   "source": "subagent"
+  },
+  "Frank Anguissa": {
+   "zh": "弗兰克·安古伊萨",
+   "source": "subagent"
+  },
+  "Costantino Favasuli": {
+   "zh": "科斯坦蒂诺·法瓦苏利",
+   "source": "subagent"
+  },
+  "Luca Marianucci": {
+   "zh": "卢卡·马里亚努奇",
+   "source": "subagent"
+  },
+  "Amir Rrahmani": {
+   "zh": "阿米尔·拉赫马尼",
+   "source": "subagent"
+  },
+  "Matteo Politano": {
+   "zh": "马泰奥·波利塔诺",
+   "source": "subagent"
+  },
+  "Leonardo Spinazzola": {
+   "zh": "莱昂纳多·斯皮纳佐拉",
+   "source": "subagent"
+  },
+  "Nikita Contini": {
+   "zh": "尼基塔·孔蒂尼",
+   "source": "subagent"
+  },
+  "Claudio Pugliese": {
+   "zh": "克劳迪奥·普列塞",
+   "source": "subagent"
+  },
+  "Alejandro Garnacho": {
+   "zh": "亚历杭德罗·加纳乔",
+   "source": "subagent"
+  },
+  "Taylor Harwood-Bellis": {
+   "zh": "泰勒·哈伍德-贝利斯",
+   "source": "subagent"
+  },
+  "Matty Cash": {
+   "zh": "马蒂·卡什",
+   "source": "subagent"
+  },
+  "George Hemmings": {
+   "zh": "乔治·亨明斯",
+   "source": "subagent"
+  },
+  "Alysson Edward": {
+   "zh": "阿利松·爱德华",
+   "source": "subagent"
+  },
+  "Tammy Abraham": {
+   "zh": "塔米·亚伯拉罕",
+   "source": "subagent"
+  },
+  "Lamare Bogarde": {
+   "zh": "拉马尔·博加德",
+   "source": "subagent"
+  },
+  "Pau Torres": {
+   "zh": "保·托雷斯",
+   "source": "subagent"
+  },
+  "Aaron Wan-Bissaka": {
+   "zh": "阿伦·万-比萨卡",
+   "source": "subagent"
+  },
+  "Emiliano Buendía": {
+   "zh": "埃米利亚诺·布恩迪亚",
+   "source": "subagent"
+  },
+  "Modou Kéba Cissé": {
+   "zh": "莫杜·凯巴·西塞",
+   "source": "subagent"
+  },
+  "Leon Goretzka": {
+   "zh": "莱昂·戈雷茨卡",
+   "source": "subagent"
+  },
+  "Victor Nilsson Lindelöf": {
+   "zh": "维克托·尼尔松·林德勒夫",
+   "source": "subagent"
+  },
+  "Ross Barkley": {
+   "zh": "罗斯·巴克利",
+   "source": "subagent"
+  },
+  "Tyrone Mings": {
+   "zh": "泰隆·明斯",
+   "source": "subagent"
+  },
+  "Marco Bizot": {
+   "zh": "马尔科·比佐特",
+   "source": "subagent"
+  },
+  "Lorenzo Bernasconi": {
+   "zh": "洛伦佐·贝尔纳斯科尼",
+   "source": "subagent"
+  },
+  "Gianluca Scamacca": {
+   "zh": "詹卢卡·斯卡马卡",
+   "source": "subagent"
+  },
+  "Kamaldeen Sulemana": {
+   "zh": "卡马尔丁·苏莱马纳",
+   "source": "subagent"
+  },
+  "Lazar Samardžić": {
+   "zh": "拉扎尔·萨马尔季奇",
+   "source": "subagent"
+  },
+  "Raoul Bellanova": {
+   "zh": "拉乌尔·贝拉诺瓦",
+   "source": "subagent"
+  },
+  "Thomas Kristensen": {
+   "zh": "托马斯·克里斯滕森",
+   "source": "subagent"
+  },
+  "Gianluca Gaetano": {
+   "zh": "詹卢卡·加埃塔诺",
+   "source": "subagent"
+  },
+  "Franck Kessié": {
+   "zh": "弗兰克·凯西",
+   "source": "subagent"
+  },
+  "Eljif Elmas": {
+   "zh": "埃尔吉夫·埃尔马斯",
+   "source": "subagent"
+  },
+  "Mario Pašalić": {
+   "zh": "马里奥·帕萨利奇",
+   "source": "subagent"
+  },
+  "Davide Zappacosta": {
+   "zh": "达维德·扎帕科斯塔",
+   "source": "subagent"
+  },
+  "Sead Kolašinac": {
+   "zh": "塞亚德·科拉希纳茨",
+   "source": "subagent"
+  },
+  "Relja Obrić": {
+   "zh": "雷利亚·奥布里奇",
+   "source": "subagent"
+  },
+  "Javison Idele": {
+   "zh": "贾维松·伊德莱",
+   "source": "subagent"
+  },
+  "Marco Sportiello": {
+   "zh": "马尔科·斯波尔蒂耶洛",
+   "source": "subagent"
+  },
+  "Mattia Sonzogni": {
+   "zh": "马蒂亚·松佐尼",
+   "source": "subagent"
+  },
+  "Isaac Isoa": {
+   "zh": "艾萨克·伊索阿",
+   "source": "subagent"
+  },
+  "Johan Vásquez": {
+   "zh": "约翰·巴斯克斯",
+   "source": "subagent"
+  },
+  "Hamed Traorè": {
+   "zh": "哈梅德·特拉奥雷",
+   "source": "subagent"
+  },
+  "Amorim": {
+   "zh": "阿莫林",
+   "source": "subagent"
+  },
+  "Franz-Ethan Meichtry": {
+   "zh": "弗朗茨-埃唐·迈希特里",
+   "source": "subagent"
+  },
+  "Lorenzo Venturino": {
+   "zh": "洛伦佐·文图里诺",
+   "source": "subagent"
+  },
+  "Djibril Sow": {
+   "zh": "吉布里尔·索",
+   "source": "subagent"
+  },
+  "Mikael Egill Ellertsson": {
+   "zh": "米卡埃尔·埃吉尔·埃勒特松",
+   "source": "subagent"
+  },
+  "Mario Mitaj": {
+   "zh": "马里奥·米塔伊",
+   "source": "subagent"
+  },
+  "Samuel Wiafe": {
+   "zh": "萨穆埃尔·维亚费",
+   "source": "subagent"
+  },
+  "David Puczka": {
+   "zh": "大卫·普奇卡",
+   "source": "subagent"
+  },
+  "Milutin Osmajić": {
+   "zh": "米卢廷·奥斯马伊奇",
+   "source": "subagent"
+  },
+  "Justin Bijlow": {
+   "zh": "贾斯廷·拜洛",
+   "source": "subagent"
+  },
+  "Cody Drameh": {
+   "zh": "科迪·德拉梅",
+   "source": "subagent"
+  },
+  "Sebastian Otoa": {
+   "zh": "塞巴斯蒂安·奥托阿",
+   "source": "subagent"
+  },
+  "Elias Havel": {
+   "zh": "埃利亚斯·哈维尔",
+   "source": "subagent"
+  },
+  "Stephan El Shaarawy": {
+   "zh": "斯特凡·沙拉维",
+   "source": "subagent"
+  },
+  "Kingsley Ehizibue": {
+   "zh": "金斯利·埃希齐布埃",
+   "source": "subagent"
+  },
+  "Stefano Sabelli": {
+   "zh": "斯特凡诺·萨贝利",
+   "source": "subagent"
+  },
+  "Junior Messias": {
+   "zh": "儒尼奥尔·梅西阿斯",
+   "source": "subagent"
+  },
+  "Mamedi Doucouré": {
+   "zh": "马梅迪·杜库雷",
+   "source": "subagent"
+  },
+  "Franz Stolz": {
+   "zh": "弗朗茨·施托尔茨",
+   "source": "subagent"
+  },
+  "Daniele Sommariva": {
+   "zh": "达尼埃莱·索马里瓦",
+   "source": "subagent"
+  },
+  "Lukas Klisys": {
+   "zh": "卢卡斯·克利西斯",
+   "source": "subagent"
+  },
+  "Marcelo Vaz": {
+   "zh": "马塞洛·瓦斯",
+   "source": "subagent"
+  },
+  "Robinho Júnior": {
+   "zh": "罗比尼奥·儒尼奥尔",
+   "source": "subagent"
+  },
+  "Joi Xheto Nuredini": {
+   "zh": "乔伊·谢托·努雷迪尼",
+   "source": "subagent"
+  },
+  "Niccolò Fortini": {
+   "zh": "尼科洛·福尔蒂尼",
+   "source": "subagent"
+  },
+  "Lucas Perri": {
+   "zh": "卢卡斯·佩里",
+   "source": "subagent"
+  },
+  "Saúl Coco": {
+   "zh": "萨乌尔·科科",
+   "source": "subagent"
+  },
+  "Rolando Mandragora": {
+   "zh": "罗兰多·曼德拉戈拉",
+   "source": "subagent"
+  },
+  "Daniel Bragança": {
+   "zh": "丹尼尔·布拉甘萨",
+   "source": "subagent"
+  },
+  "Gvidas Gineitis": {
+   "zh": "格维达斯·吉内伊蒂斯",
+   "source": "subagent"
+  },
+  "Gaetano Oristanio": {
+   "zh": "加埃塔诺·奥里斯塔尼奥",
+   "source": "subagent"
+  },
+  "Giovanni Simeone": {
+   "zh": "乔瓦尼·西蒙尼",
+   "source": "subagent"
+  },
+  "Nathan Patterson": {
+   "zh": "内森·帕特森",
+   "source": "subagent"
+  },
+  "Nikola Vlašić": {
+   "zh": "尼古拉·弗拉希奇",
+   "source": "subagent"
+  },
+  "Zakaria Aboukhlal": {
+   "zh": "扎卡里亚·阿布赫拉尔",
+   "source": "subagent"
+  },
+  "Kian Fitz-Jim": {
+   "zh": "基安·菲茨-吉姆",
+   "source": "subagent"
+  },
+  "Emirhan İlkhan": {
+   "zh": "埃米尔汗·伊尔汗",
+   "source": "subagent"
+  },
+  "Sandro Kulenović": {
+   "zh": "桑德罗·库莱诺维奇",
+   "source": "subagent"
+  },
+  "Ché Adams": {
+   "zh": "切·亚当斯",
+   "source": "subagent"
+  },
+  "Franco Israel": {
+   "zh": "弗兰科·伊斯拉埃尔",
+   "source": "subagent"
+  },
+  "Eray Cömert": {
+   "zh": "埃拉伊·切梅尔特",
+   "source": "subagent"
+  },
+  "Diego Mascardi": {
+   "zh": "迭戈·马斯卡迪",
+   "source": "subagent"
+  },
+  "Duván Zapata": {
+   "zh": "杜万·萨帕塔",
+   "source": "subagent"
+  },
+  "Pietro Pellegri": {
+   "zh": "皮耶特罗·佩莱格里",
+   "source": "subagent"
+  },
+  "Cristiano Biraghi": {
+   "zh": "克里斯蒂亚诺·比拉吉",
+   "source": "subagent"
+  },
+  "Lapo Siviero": {
+   "zh": "拉波·西维耶罗",
+   "source": "subagent"
+  },
+  "Manuel Carrascosa": {
+   "zh": "曼努埃尔·卡拉斯科萨",
+   "source": "subagent"
+  },
+  "Andrea Luongo": {
+   "zh": "安德烈亚·卢翁戈",
+   "source": "subagent"
+  },
+  "Adam Obert": {
+   "zh": "亚当·奥贝尔特",
+   "source": "subagent"
+  },
+  "Paul Mendy": {
+   "zh": "保罗·门迪",
+   "source": "subagent"
+  },
+  "Jacopo Fazzini": {
+   "zh": "雅各波·法齐尼",
+   "source": "subagent"
+  },
+  "Daniel Maldini": {
+   "zh": "丹尼尔·马尔迪尼",
+   "source": "subagent"
+  },
+  "Michel Ndary Adopo": {
+   "zh": "米歇尔·恩达里·阿多波",
+   "source": "subagent"
+  },
+  "Raphael Kofler": {
+   "zh": "拉斐尔·科弗勒",
+   "source": "subagent"
+  },
+  "Riyad Idrissi": {
+   "zh": "里亚德·伊德里西",
+   "source": "subagent"
+  },
+  "Yanis Massolin": {
+   "zh": "亚尼斯·马索兰",
+   "source": "subagent"
+  },
+  "Yukinari Sugawara": {
+   "zh": "菅原由势",
+   "source": "subagent"
+  },
+  "Kevin Carlos": {
+   "zh": "凯文·卡洛斯",
+   "source": "subagent"
+  },
+  "Alieu Fadera": {
+   "zh": "阿利厄·法德拉",
+   "source": "subagent"
+  },
+  "Zé Pedro": {
+   "zh": "泽·佩德罗",
+   "source": "subagent"
+  },
+  "Yael Trepy": {
+   "zh": "亚埃尔·特雷皮",
+   "source": "subagent"
+  },
+  "Yerry Mina": {
+   "zh": "耶里·米纳",
+   "source": "subagent"
+  },
+  "Harry Winks": {
+   "zh": "哈里·温克斯",
+   "source": "subagent"
+  },
+  "Riccardo Ciervo": {
+   "zh": "里卡多·切尔沃",
+   "source": "subagent"
+  },
+  "M'Bala Nzola": {
+   "zh": "姆巴拉·恩佐拉",
+   "source": "subagent"
+  },
+  "Alessandro Sugamele": {
+   "zh": "亚历山德罗·苏加梅莱",
+   "source": "subagent"
+  },
+  "Alessandro Deiola": {
+   "zh": "亚历山德罗·代奥拉",
+   "source": "subagent"
+  },
+  "Giuseppe Aurelio": {
+   "zh": "朱塞佩·奥雷利奥",
+   "source": "subagent"
+  },
+  "Roberto Gagliardini": {
+   "zh": "罗伯托·加利亚尔迪尼",
+   "source": "subagent"
+  },
+  "Ivan Sulev": {
+   "zh": "伊万·苏列夫",
+   "source": "subagent"
+  },
+  "Alen Sherri": {
+   "zh": "阿伦·谢里",
+   "source": "subagent"
+  },
+  "Boris Radunović": {
+   "zh": "鲍里斯·拉杜诺维奇",
+   "source": "subagent"
+  },
+  "Nicola Grandu": {
+   "zh": "尼古拉·格兰杜",
+   "source": "subagent"
+  },
+  "Marton Prettenhoffer": {
+   "zh": "马尔通·普雷滕霍费尔",
+   "source": "subagent"
+  },
+  "Demi Akarakiri": {
+   "zh": "德米·阿卡拉基里",
+   "source": "subagent"
+  },
+  "Ebenezer Akinsanmiro": {
+   "zh": "埃比尼泽·阿金桑米罗",
+   "source": "subagent"
+  },
+  "Exequiel Zeballos": {
+   "zh": "埃塞基耶尔·塞瓦略斯",
+   "source": "subagent"
+  },
+  "Leonardo Colombo": {
+   "zh": "莱昂纳多·科隆博",
+   "source": "subagent"
+  },
+  "Saba Goglichidze": {
+   "zh": "萨巴·戈格利奇泽",
+   "source": "subagent"
+  },
+  "Lorenzo Lucchesi": {
+   "zh": "洛伦佐·卢凯西",
+   "source": "subagent"
+  },
+  "Patrick Cutrone": {
+   "zh": "帕特里克·库特罗内",
+   "source": "subagent"
+  },
+  "Andrea Carboni": {
+   "zh": "安德烈亚·卡尔博尼",
+   "source": "subagent"
+  },
+  "Andrea Colpani": {
+   "zh": "安德烈亚·科尔帕尼",
+   "source": "subagent"
+  },
+  "Idrissa Touré": {
+   "zh": "伊德里萨·图雷",
+   "source": "subagent"
+  },
+  "Matteo Pessina": {
+   "zh": "马泰奥·佩西纳",
+   "source": "subagent"
+  },
+  "Omari Forson": {
+   "zh": "奥马里·福森",
+   "source": "subagent"
+  },
+  "Mathis Mout": {
+   "zh": "马蒂斯·穆特",
+   "source": "subagent"
+  },
+  "Foe Ondoa": {
+   "zh": "福埃·翁多阿",
+   "source": "subagent"
+  },
+  "Adam Bakoune": {
+   "zh": "亚当·巴库内",
+   "source": "subagent"
+  },
+  "Samuele Birindelli": {
+   "zh": "萨穆埃莱·比林代利",
+   "source": "subagent"
+  },
+  "Dany Mota": {
+   "zh": "达尼·莫塔",
+   "source": "subagent"
+  },
+  "Ricardo Mangas": {
+   "zh": "里卡多·曼加斯",
+   "source": "subagent"
+  },
+  "Noel Törnqvist": {
+   "zh": "诺埃尔·特恩奎斯特",
+   "source": "subagent"
+  },
+  "Demba Thiam": {
+   "zh": "登巴·蒂亚姆",
+   "source": "subagent"
+  },
+  "Patrick Ciurria": {
+   "zh": "帕特里克·丘里亚",
+   "source": "subagent"
+  },
+  "Valentin Antov": {
+   "zh": "瓦伦丁·安托夫",
+   "source": "subagent"
+  },
+  "Kevin Martins": {
+   "zh": "凯文·马丁斯",
+   "source": "subagent"
+  },
+  "Keita Baldé": {
+   "zh": "凯塔·巴尔德",
+   "source": "subagent"
+  },
+  "Aljaž Strajnar": {
+   "zh": "阿利亚日·斯特拉伊纳尔",
+   "source": "subagent"
+  },
+  "Lennon Miller": {
+   "zh": "伦农·米勒",
+   "source": "subagent"
+  },
+  "Matteo Palma": {
+   "zh": "马泰奥·帕尔马",
+   "source": "subagent"
+  },
+  "Maduka Okoye": {
+   "zh": "马杜卡·奥科耶",
+   "source": "subagent"
+  },
+  "James Abankwah": {
+   "zh": "詹姆斯·阿班夸",
+   "source": "subagent"
+  },
+  "Lazar Jovanović": {
+   "zh": "拉扎尔·约万诺维奇",
+   "source": "subagent"
+  },
+  "Unai Gómez": {
+   "zh": "乌奈·戈麦斯",
+   "source": "subagent"
+  },
+  "Alessandro Zanoli": {
+   "zh": "亚历山德罗·扎诺利",
+   "source": "subagent"
+  },
+  "Giorgi Chakvetadze": {
+   "zh": "乔治·恰克韦塔泽",
+   "source": "subagent"
+  },
+  "Jesper Karlström": {
+   "zh": "耶斯佩尔·卡尔斯特伦",
+   "source": "subagent"
+  },
+  "Hassane Kamara": {
+   "zh": "哈桑·卡马拉",
+   "source": "subagent"
+  },
+  "Sandi Lovrić": {
+   "zh": "桑迪·洛夫里奇",
+   "source": "subagent"
+  },
+  "David Pejičić": {
+   "zh": "达维德·佩伊契奇",
+   "source": "subagent"
+  },
+  "Vakoun Issouf Bayo": {
+   "zh": "瓦孔·伊苏夫·巴约",
+   "source": "subagent"
+  },
+  "Mërgim Vojvoda": {
+   "zh": "梅尔吉姆·沃伊沃达",
+   "source": "subagent"
+  },
+  "Bartosz Mrozek": {
+   "zh": "巴尔托什·姆罗泽克",
+   "source": "subagent"
+  },
+  "Enzo Ebosse": {
+   "zh": "恩佐·埃博塞",
+   "source": "subagent"
+  },
+  "David Alaba": {
+   "zh": "大卫·阿拉巴",
+   "source": "subagent"
+  },
+  "Oier Zarraga": {
+   "zh": "奥耶尔·萨拉加",
+   "source": "subagent"
+  },
+  "Giulio Vinciati": {
+   "zh": "朱利奥·文恰蒂",
+   "source": "subagent"
+  },
+  "Christian Kabasele": {
+   "zh": "克里斯蒂安·卡巴塞莱",
+   "source": "subagent"
+  },
+  "Edoardo Piana": {
+   "zh": "爱德华多·皮亚纳",
+   "source": "subagent"
+  },
+  "Daniele Padelli": {
+   "zh": "达尼埃莱·帕代利",
+   "source": "subagent"
+  },
+  "Juan Arizala": {
+   "zh": "胡安·阿里萨拉",
+   "source": "subagent"
+  },
+  "Pote": {
+   "zh": "波特",
+   "source": "subagent"
+  },
+  "Cher Ndour": {
+   "zh": "切尔·恩杜尔",
+   "source": "subagent"
+  },
+  "Mateo Pellegrino": {
+   "zh": "马特奥·佩莱格里诺",
+   "source": "subagent"
+  },
+  "Álex Jiménez": {
+   "zh": "亚历克斯·希门尼斯",
+   "source": "subagent"
+  },
+  "Beto": {
+   "zh": "贝托",
+   "source": "subagent"
+  },
+  "Alieu Njie": {
+   "zh": "阿利乌·恩吉",
+   "source": "subagent"
+  },
+  "Radu Drăgușin": {
+   "zh": "拉杜·德拉古辛",
+   "source": "subagent"
+  },
+  "Wilfried Gnonto": {
+   "zh": "威尔弗里德·尼奥托",
+   "source": "subagent"
+  },
+  "Nicolò Fagioli": {
+   "zh": "尼科洛·法焦利",
+   "source": "subagent"
+  },
+  "Valde": {
+   "zh": "巴尔德",
+   "source": "subagent"
+  },
+  "Dodô": {
+   "zh": "多多",
+   "source": "subagent"
+  },
+  "Marco Brescianini": {
+   "zh": "马尔科·布雷夏尼尼",
+   "source": "subagent"
+  },
+  "João Mário": {
+   "zh": "若昂·马里奥",
+   "source": "subagent"
+  },
+  "Luca Ranieri": {
+   "zh": "卢卡·拉涅里",
+   "source": "subagent"
+  },
+  "Oliver Christensen": {
+   "zh": "奥利弗·克里斯滕森",
+   "source": "subagent"
+  },
+  "Riccardo Sottil": {
+   "zh": "里卡多·索蒂尔",
+   "source": "subagent"
+  },
+  "Luca Lezzerini": {
+   "zh": "卢卡·莱泽里尼",
+   "source": "subagent"
+  },
+  "Edoardo Sadotti": {
+   "zh": "爱德华多·萨多蒂",
+   "source": "subagent"
+  },
+  "Gabriele Bertolini": {
+   "zh": "加布里埃莱·贝尔托利尼",
+   "source": "subagent"
+  },
+  "Mattia Magalotti": {
+   "zh": "马蒂亚·马加洛蒂",
+   "source": "subagent"
+  },
+  "Piergiorgio Bonanno": {
+   "zh": "皮耶尔乔治·博南诺",
+   "source": "subagent"
+  },
+  "Federico Croci": {
+   "zh": "费德里科·克罗奇",
+   "source": "subagent"
+  },
+  "Sulayman Jallow": {
+   "zh": "苏莱曼·贾洛",
+   "source": "subagent"
+  },
+  "Medon Berisha": {
+   "zh": "梅东·贝里沙",
+   "source": "subagent"
+  },
+  "Oumar Ngom": {
+   "zh": "乌马尔·恩戈姆",
+   "source": "subagent"
+  },
+  "Nikola Štulić": {
+   "zh": "尼古拉·什图利奇",
+   "source": "subagent"
+  },
+  "Jamil Siebert": {
+   "zh": "贾米尔·西贝特",
+   "source": "subagent"
+  },
+  "Antonino Gallo": {
+   "zh": "安东尼诺·加洛",
+   "source": "subagent"
+  },
+  "Joël Monteiro": {
+   "zh": "若埃尔·蒙泰罗",
+   "source": "subagent"
+  },
+  "Wladimiro Falcone": {
+   "zh": "弗拉迪米罗·法尔科内",
+   "source": "subagent"
+  },
+  "Omri Gandelman": {
+   "zh": "奥姆里·甘德尔曼",
+   "source": "subagent"
+  },
+  "Danilo Veiga": {
+   "zh": "达尼洛·维加",
+   "source": "subagent"
+  },
+  "Kialonda Gaspar": {
+   "zh": "基阿隆达·加斯帕尔",
+   "source": "subagent"
+  },
+  "Ali Dembélé": {
+   "zh": "阿里·登贝莱",
+   "source": "subagent"
+  },
+  "Lassana Coulibaly": {
+   "zh": "拉萨纳·库利巴利",
+   "source": "subagent"
+  },
+  "Olaf Gorter": {
+   "zh": "奥拉夫·戈尔特",
+   "source": "subagent"
+  },
+  "Sadik Fofana": {
+   "zh": "萨迪克·福法纳",
+   "source": "subagent"
+  },
+  "Konan N’Dri": {
+   "zh": "科南·恩德里",
+   "source": "subagent"
+  },
+  "Gaby Jean": {
+   "zh": "加比·让",
+   "source": "subagent"
+  },
+  "Niko Kovač": {
+   "zh": "尼科·科瓦奇",
+   "source": "subagent"
+  },
+  "Youssef Maleh": {
+   "zh": "优素福·马列赫",
+   "source": "subagent"
+  },
+  "Sebastian Esposito": {
+   "zh": "塞巴斯蒂安·埃斯波西托",
+   "source": "subagent"
+  },
+  "Vernon Addo": {
+   "zh": "弗农·阿多",
+   "source": "subagent"
+  },
+  "Marlon Ubani": {
+   "zh": "马龙·乌巴尼",
+   "source": "subagent"
+  },
+  "Corrie Ndaba": {
+   "zh": "科里·恩达巴",
+   "source": "subagent"
+  },
+  "Elijah Scott": {
+   "zh": "伊莱贾·斯科特",
+   "source": "subagent"
+  },
+  "Alexandru Borbei": {
+   "zh": "亚历山德鲁·博尔贝伊",
+   "source": "subagent"
+  },
+  "Marco Bleve": {
+   "zh": "马尔科·布莱韦",
+   "source": "subagent"
+  },
+  "Plamen Penev": {
+   "zh": "普拉门·佩内夫",
+   "source": "subagent"
+  },
+  "Amar Fatah": {
+   "zh": "阿马尔·法塔赫",
+   "source": "subagent"
+  },
+  "Paco Esteban": {
+   "zh": "帕科·埃斯特万",
+   "source": "subagent"
+  },
+  "Hjalte Laerke": {
+   "zh": "亚尔特·莱尔克",
+   "source": "subagent"
+  },
+  "Sebastiano Esposito": {
+   "zh": "塞巴斯蒂亚诺·埃斯波西托",
+   "source": "subagent"
+  },
+  "Jay Idzes": {
+   "zh": "杰伊·伊泽斯",
+   "source": "subagent"
+  },
+  "Cristian Volpato": {
+   "zh": "克里斯蒂安·沃尔帕托",
+   "source": "subagent"
+  },
+  "Benja Domínguez": {
+   "zh": "本哈·多明格斯",
+   "source": "subagent"
+  },
+  "Kieron Bowie": {
+   "zh": "基伦·鲍伊",
+   "source": "subagent"
+  },
+  "Luca Lipani": {
+   "zh": "卢卡·利帕尼",
+   "source": "subagent"
+  },
+  "Rafael Obrador": {
+   "zh": "拉斐尔·奥夫拉多尔",
+   "source": "subagent"
+  },
+  "Kristian Thorstvedt": {
+   "zh": "克里斯蒂安·托斯特维特",
+   "source": "subagent"
+  },
+  "Ignace Van Der Brempt": {
+   "zh": "伊尼亚斯·范德布雷姆普特",
+   "source": "subagent"
+  },
+  "Domenico Berardi": {
+   "zh": "多梅尼科·贝拉尔迪",
+   "source": "subagent"
+  },
+  "Arijanet Murić": {
+   "zh": "阿里亚内特·穆里奇",
+   "source": "subagent"
+  },
+  "Josh Doig": {
+   "zh": "乔什·多伊格",
+   "source": "subagent"
+  },
+  "Simone Cinquegrano": {
+   "zh": "西蒙内·钦奎格拉诺",
+   "source": "subagent"
+  },
+  "Stefano Turati": {
+   "zh": "斯特凡诺·图拉蒂",
+   "source": "subagent"
+  },
+  "Sebastian Walukiewicz": {
+   "zh": "塞巴斯蒂安·瓦卢凯维奇",
+   "source": "subagent"
+  },
+  "Fali Candé": {
+   "zh": "法利·坎代",
+   "source": "subagent"
+  },
+  "Edoardo Pieragnolo": {
+   "zh": "爱德华多·皮耶拉尼奥洛",
+   "source": "subagent"
+  },
+  "Gabriel Kulla": {
+   "zh": "加布里埃尔·库拉",
+   "source": "subagent"
+  },
+  "Duje Ćaleta-Car": {
+   "zh": "杜耶·查莱塔-察尔",
+   "source": "subagent"
+  },
+  "Laurs Skjellerup": {
+   "zh": "劳尔斯·斯凯勒鲁普",
+   "source": "subagent"
+  },
+  "Nicholas Pierini": {
+   "zh": "尼古拉斯·皮耶里尼",
+   "source": "subagent"
+  },
+  "Andrea Ghion": {
+   "zh": "安德烈亚·吉翁",
+   "source": "subagent"
+  },
+  "Nemanja Matić": {
+   "zh": "内曼亚·马蒂奇",
+   "source": "subagent"
+  },
+  "Cas Odenthal": {
+   "zh": "卡斯·奥登塔尔",
+   "source": "subagent"
+  },
+  "Yeferson Paz": {
+   "zh": "耶弗森·帕斯",
+   "source": "subagent"
+  },
+  "Giorgio Vezzosi": {
+   "zh": "乔尔乔·韦佐西",
+   "source": "subagent"
+  },
+  "Giacomo Satalino": {
+   "zh": "贾科莫·萨塔利诺",
+   "source": "subagent"
+  },
+  "Lorenzo Nyarko": {
+   "zh": "洛伦佐·尼亚尔科",
+   "source": "subagent"
+  },
+  "Ibrahim Sulemana": {
+   "zh": "易卜拉欣·苏莱马纳",
+   "source": "subagent"
+  },
+  "Filip Stanković": {
+   "zh": "菲利普·斯坦科维奇",
+   "source": "subagent"
+  },
+  "Simon Sohm": {
+   "zh": "西蒙·索姆",
+   "source": "subagent"
+  },
+  "Albion Rrahmani": {
+   "zh": "阿尔比昂·拉赫马尼",
+   "source": "subagent"
+  },
+  "Armel Bella-Kotchap": {
+   "zh": "阿梅尔·贝拉-科查普",
+   "source": "subagent"
+  },
+  "John Yeboah": {
+   "zh": "约翰·耶博阿",
+   "source": "subagent"
+  },
+  "Joël Schingtienne": {
+   "zh": "若埃尔·辛蒂安",
+   "source": "subagent"
+  },
+  "Redouane Halhal": {
+   "zh": "雷杜安·哈尔哈尔",
+   "source": "subagent"
+  },
+  "Matteo Dagasso": {
+   "zh": "马泰奥·达加索",
+   "source": "subagent"
+  },
+  "Antoine Hainaut": {
+   "zh": "安托万·艾诺",
+   "source": "subagent"
+  },
+  "Andrea Adorante": {
+   "zh": "安德烈亚·阿多兰特",
+   "source": "subagent"
+  },
+  "Toma Bašić": {
+   "zh": "托马·巴希奇",
+   "source": "subagent"
+  },
+  "Kornel Lisman": {
+   "zh": "科尔内尔·利斯曼",
+   "source": "subagent"
+  },
+  "Lion Lauberbach": {
+   "zh": "利昂·劳伯巴赫",
+   "source": "subagent"
+  },
+  "Richie Sagrado": {
+   "zh": "里奇·萨格拉多",
+   "source": "subagent"
+  },
+  "Lamine Fanne": {
+   "zh": "拉明·法内",
+   "source": "subagent"
+  },
+  "Kike Pérez": {
+   "zh": "基克·佩雷斯",
+   "source": "subagent"
+  },
+  "Ale Gomes": {
+   "zh": "阿莱·戈麦斯",
+   "source": "subagent"
+  },
+  "Thórir Helgason": {
+   "zh": "索里尔·赫尔加松",
+   "source": "subagent"
+  },
+  "Lorenzo Berardi": {
+   "zh": "洛伦佐·贝拉尔迪",
+   "source": "subagent"
+  },
+  "Lorenzo Montipò": {
+   "zh": "洛伦佐·蒙蒂波",
+   "source": "subagent"
+  },
+  "Pasquale Mazzocchi": {
+   "zh": "帕斯夸莱·马佐基",
+   "source": "subagent"
+  },
+  "Rufai Mohammed": {
+   "zh": "鲁法伊·穆罕默德",
+   "source": "subagent"
+  },
+  "Simone Panada": {
+   "zh": "西蒙内·帕纳达",
+   "source": "subagent"
+  },
+  "Juan Jesus": {
+   "zh": "胡安·热苏斯",
+   "source": "subagent"
+  },
+  "Alessio Pozzi": {
+   "zh": "亚历西奥·波齐",
+   "source": "subagent"
+  },
+  "Ridgeciano Haps": {
+   "zh": "里奇亚诺·哈普斯",
+   "source": "subagent"
+  },
+  "Matteo Grandi": {
+   "zh": "马泰奥·格兰迪",
+   "source": "subagent"
+  },
+  "Alfred Duncan": {
+   "zh": "阿尔弗雷德·邓肯",
+   "source": "subagent"
+  },
+  "Toni Fernández": {
+   "zh": "托尼·费尔南德斯",
+   "source": "subagent"
+  },
+  "Mohamed Toure": {
+   "zh": "穆罕默德·图雷",
+   "source": "subagent"
+  },
+  "El Bilal Touré": {
+   "zh": "埃尔·比拉尔·图雷",
+   "source": "subagent"
+  },
+  "Mariano Troilo": {
+   "zh": "马里亚诺·特罗伊洛",
+   "source": "subagent"
+  },
+  "Giovanni Fabbian": {
+   "zh": "乔瓦尼·法比安",
+   "source": "subagent"
+  },
+  "Christian Ordóñez": {
+   "zh": "克里斯蒂安·奥多涅斯",
+   "source": "subagent"
+  },
+  "Matija Frigan": {
+   "zh": "马蒂亚·弗里甘",
+   "source": "subagent"
+  },
+  "Simone Lontani": {
+   "zh": "西蒙内·隆塔尼",
+   "source": "subagent"
+  },
+  "Enrico Del Prato": {
+   "zh": "恩里科·德尔普拉托",
+   "source": "subagent"
+  },
+  "Abdoulaye Ndiaye": {
+   "zh": "阿卜杜拉耶·恩迪亚耶",
+   "source": "subagent"
+  },
+  "Hans Nicolussi Caviglia": {
+   "zh": "汉斯·尼科卢西·卡维利亚",
+   "source": "subagent"
+  },
+  "Giovanni Daffara": {
+   "zh": "乔瓦尼·达法拉",
+   "source": "subagent"
+  },
+  "Benjamín Cremaschi": {
+   "zh": "本哈明·克雷马斯奇",
+   "source": "subagent"
+  },
+  "Nesta Elphege": {
+   "zh": "内斯塔·埃尔费热",
+   "source": "subagent"
+  },
+  "Emanuele Valeri": {
+   "zh": "埃马努埃莱·瓦莱里",
+   "source": "subagent"
+  },
+  "Edoardo Corvi": {
+   "zh": "爱德华多·科尔维",
+   "source": "subagent"
+  },
+  "Diego Carlos": {
+   "zh": "迭戈·卡洛斯",
+   "source": "subagent"
+  },
+  "Abdou-Salam Konaté": {
+   "zh": "阿卜杜-萨拉姆·科纳特",
+   "source": "subagent"
+  },
+  "Ousmane Diallo": {
+   "zh": "乌斯曼·迪亚洛",
+   "source": "subagent"
+  },
+  "Franco Carboni": {
+   "zh": "弗兰科·卡尔博尼",
+   "source": "subagent"
+  },
+  "Vincent Sierro": {
+   "zh": "文森特·谢罗",
+   "source": "subagent"
+  },
+  "Lautaro Valenti": {
+   "zh": "劳塔罗·瓦伦蒂",
+   "source": "subagent"
+  },
+  "Pontus Almqvist": {
+   "zh": "蓬图斯·阿尔姆奎斯特",
+   "source": "subagent"
+  },
+  "Thomás de Martis": {
+   "zh": "托马斯·德马尔蒂斯",
+   "source": "subagent"
+  },
+  "Simone Ghidotti": {
+   "zh": "西蒙内·吉多蒂",
+   "source": "subagent"
+  },
+  "Alessandro Mazzocchi": {
+   "zh": "亚历山德罗·马佐基",
+   "source": "subagent"
+  },
+  "Serhou Guirassy": {
+   "zh": "塞尔胡·吉拉西",
+   "source": "subagent"
+  },
+  "Joey Veerman": {
+   "zh": "乔伊·费尔曼",
+   "source": "subagent"
+  },
+  "Fábio Silva": {
+   "zh": "法比奥·席尔瓦",
+   "source": "subagent"
+  },
+  "Daniel Svensson": {
+   "zh": "丹尼尔·斯文松",
+   "source": "subagent"
+  },
+  "Julian Ryerson": {
+   "zh": "尤利安·里尔森",
+   "source": "subagent"
+  },
+  "Carney Chukwuemeka": {
+   "zh": "卡尼·丘库埃梅卡",
+   "source": "subagent"
+  },
+  "Kauã Prates": {
+   "zh": "考昂·普拉特斯",
+   "source": "subagent"
+  },
+  "Waldemar Anton": {
+   "zh": "瓦尔德马·安东",
+   "source": "subagent"
+  },
+  "Ramy Bensebaini": {
+   "zh": "拉米·本塞拜尼",
+   "source": "subagent"
+  },
+  "Marcel Sabitzer": {
+   "zh": "马塞尔·萨比策",
+   "source": "subagent"
+  },
+  "Patrick Drewes": {
+   "zh": "帕特里克·德雷韦斯",
+   "source": "subagent"
+  },
+  "Alexander Meyer": {
+   "zh": "亚历山大·迈尔",
+   "source": "subagent"
+  },
+  "Mio Backhaus": {
+   "zh": "米奥·巴克豪斯",
+   "source": "subagent"
+  },
+  "Philipp Treu": {
+   "zh": "菲利普·特罗伊",
+   "source": "subagent"
+  },
+  "Keisuke Goto": {
+   "zh": "后藤启介",
+   "source": "subagent"
+  },
+  "Jan-Niklas Beste": {
+   "zh": "扬-尼卡斯·贝斯特",
+   "source": "subagent"
+  },
+  "Yannik Engelhardt": {
+   "zh": "扬尼克·恩格尔哈特",
+   "source": "subagent"
+  },
+  "Cyriaque Irié": {
+   "zh": "西里亚克·伊里耶",
+   "source": "subagent"
+  },
+  "Max Rosenfelder": {
+   "zh": "马克斯·罗森费尔德",
+   "source": "subagent"
+  },
+  "Patrick Osterhage": {
+   "zh": "帕特里克·奥斯特哈格",
+   "source": "subagent"
+  },
+  "Maximilian Eggestein": {
+   "zh": "马克西米利安·埃格施泰因",
+   "source": "subagent"
+  },
+  "Philipp Lienhart": {
+   "zh": "菲利普·林哈特",
+   "source": "subagent"
+  },
+  "Matthias Ginter": {
+   "zh": "马蒂亚斯·金特",
+   "source": "subagent"
+  },
+  "Vincenzo Grifo": {
+   "zh": "文琴佐·格里福",
+   "source": "subagent"
+  },
+  "Lucas Höler": {
+   "zh": "卢卡斯·霍勒",
+   "source": "subagent"
+  },
+  "Christian Günter": {
+   "zh": "克里斯蒂安·京特",
+   "source": "subagent"
+  },
+  "Lukas Kübler": {
+   "zh": "卢卡斯·屈布勒",
+   "source": "subagent"
+  },
+  "Jannik Huth": {
+   "zh": "扬尼克·胡特",
+   "source": "subagent"
+  },
+  "Anthony Jung": {
+   "zh": "安东尼·容",
+   "source": "subagent"
+  },
+  "Florian Müller": {
+   "zh": "弗洛里安·穆勒",
+   "source": "subagent"
+  },
+  "Rodrigo Mendoza": {
+   "zh": "罗德里戈·门多萨",
+   "source": "subagent"
+  },
+  "Johnny Cardoso": {
+   "zh": "约翰尼·卡多索",
+   "source": "subagent"
+  },
+  "Alejandro Grimaldo": {
+   "zh": "亚历杭德罗·格里马尔多",
+   "source": "subagent"
+  },
+  "Robin Le Normand": {
+   "zh": "罗宾·勒诺尔芒",
+   "source": "subagent"
+  },
+  "Obed Vargas": {
+   "zh": "奥贝德·巴尔加斯",
+   "source": "subagent"
+  },
+  "Jan Oblak": {
+   "zh": "扬·奥布拉克",
+   "source": "subagent"
+  },
+  "Marcos Llorente": {
+   "zh": "马科斯·略伦特",
+   "source": "subagent"
+  },
+  "Jorge Domínguez": {
+   "zh": "豪尔赫·多明格斯",
+   "source": "subagent"
+  },
+  "Arnau Ortiz": {
+   "zh": "阿尔瑙·奥尔蒂斯",
+   "source": "subagent"
+  },
+  "Koke": {
+   "zh": "科克",
+   "source": "subagent"
+  },
+  "Juan Musso": {
+   "zh": "胡安·穆索",
+   "source": "subagent"
+  },
+  "Salvi Esquivel": {
+   "zh": "萨尔维·埃斯基维尔",
+   "source": "subagent"
+  },
+  "Dani Martínez": {
+   "zh": "达尼·马丁内斯",
+   "source": "subagent"
+  },
+  "Johan Bakayoko": {
+   "zh": "约翰·巴卡约科",
+   "source": "subagent"
+  },
+  "Ezechiel Banzuzi": {
+   "zh": "埃泽基耶尔·班祖齐",
+   "source": "subagent"
+  },
+  "Christopher Nkunku": {
+   "zh": "克里斯托弗·恩昆库",
+   "source": "subagent"
+  },
+  "Rocco Reitz": {
+   "zh": "罗科·赖茨",
+   "source": "subagent"
+  },
+  "Nicolas Seiwald": {
+   "zh": "尼古拉斯·塞瓦尔德",
+   "source": "subagent"
+  },
+  "Abdoul Koné": {
+   "zh": "阿卜杜勒·科内",
+   "source": "subagent"
+  },
+  "Maarten Vandevoordt": {
+   "zh": "马尔滕·范德福尔特",
+   "source": "subagent"
+  },
+  "David Raum": {
+   "zh": "大卫·劳姆",
+   "source": "subagent"
+  },
+  "Andrija Maksimović": {
+   "zh": "安德里亚·马克西莫维奇",
+   "source": "subagent"
+  },
+  "Ridle Baku": {
+   "zh": "里德勒·巴库",
+   "source": "subagent"
+  },
+  "Max Finkgräfe": {
+   "zh": "马克斯·芬克格雷费",
+   "source": "subagent"
+  },
+  "Benjamin Henrichs": {
+   "zh": "本雅明·亨里希斯",
+   "source": "subagent"
+  },
+  "Willi Orbán": {
+   "zh": "威利·奥尔班",
+   "source": "subagent"
+  },
+  "Lukas Klostermann": {
+   "zh": "卢卡斯·克洛斯特曼",
+   "source": "subagent"
+  },
+  "Viggo Gebel": {
+   "zh": "维戈·格贝尔",
+   "source": "subagent"
+  },
+  "Ørjan Håskjold Nyland": {
+   "zh": "厄尔扬·霍斯库尔德·尼兰",
+   "source": "subagent"
+  },
+  "Leopold Zingerle": {
+   "zh": "莱奥波德·青格勒",
+   "source": "subagent"
+  },
+  "Eliesse Ben Seghir": {
+   "zh": "埃利耶斯·本·塞吉尔",
+   "source": "subagent"
+  },
+  "Moussa Diaby": {
+   "zh": "穆萨·迪亚比",
+   "source": "subagent"
+  },
+  "Aleix García": {
+   "zh": "阿莱克斯·加西亚",
+   "source": "subagent"
+  },
+  "Equi Fernández": {
+   "zh": "埃基·费尔南德斯",
+   "source": "subagent"
+  },
+  "Loïc Badé": {
+   "zh": "洛伊克·巴代",
+   "source": "subagent"
+  },
+  "Facundo Medina": {
+   "zh": "法昆多·梅迪纳",
+   "source": "subagent"
+  },
+  "Montrell Culbreath": {
+   "zh": "蒙特雷尔·卡尔布雷斯",
+   "source": "subagent"
+  },
+  "Nathan Tella": {
+   "zh": "内森·特拉",
+   "source": "subagent"
+  },
+  "Victor Okoh Boniface": {
+   "zh": "维克托·奥科·博尼法斯",
+   "source": "subagent"
+  },
+  "Tim Oermann": {
+   "zh": "蒂姆·厄尔曼",
+   "source": "subagent"
+  },
+  "Mark Flekken": {
+   "zh": "马克·弗莱肯",
+   "source": "subagent"
+  },
+  "Jonas Hofmann": {
+   "zh": "约纳斯·霍夫曼",
+   "source": "subagent"
+  },
+  "Niklas Lomb": {
+   "zh": "尼克拉斯·隆布",
+   "source": "subagent"
+  },
+  "Janis Blaswich": {
+   "zh": "亚尼斯·布拉斯维希",
+   "source": "subagent"
+  },
+  "Senne Lynen": {
+   "zh": "塞内·利嫩",
+   "source": "subagent"
+  },
+  "Youri Regeer": {
+   "zh": "尤里·雷赫尔",
+   "source": "subagent"
+  },
+  "Oskar Wójcik": {
+   "zh": "奥斯卡·沃伊奇克",
+   "source": "subagent"
+  },
+  "Eren Dinkçi": {
+   "zh": "埃伦·丁克奇",
+   "source": "subagent"
+  },
+  "Olivier Deman": {
+   "zh": "奥利维耶·德曼",
+   "source": "subagent"
+  },
+  "Karl Hein": {
+   "zh": "卡尔·海因",
+   "source": "subagent"
+  },
+  "Ludovit Reis": {
+   "zh": "卢多维特·赖斯",
+   "source": "subagent"
+  },
+  "Amos Pieper": {
+   "zh": "阿莫斯·皮佩尔",
+   "source": "subagent"
+  },
+  "Dariusz Stalmach": {
+   "zh": "达留什·斯塔尔马赫",
+   "source": "subagent"
+  },
+  "Mitchell Weiser": {
+   "zh": "米切尔·魏泽",
+   "source": "subagent"
+  },
+  "Cedric Itten": {
+   "zh": "塞德里克·伊滕",
+   "source": "subagent"
+  },
+  "Niklas Stark": {
+   "zh": "尼克拉斯·施塔克",
+   "source": "subagent"
+  },
+  "Alexander Schlager": {
+   "zh": "亚历山大·施拉格尔",
+   "source": "subagent"
+  },
+  "Markus Kolke": {
+   "zh": "马库斯·科尔克",
+   "source": "subagent"
+  },
+  "Mert Kömür": {
+   "zh": "梅尔特·科米尔",
+   "source": "subagent"
+  },
+  "Arijon Ibrahimović": {
+   "zh": "阿里永·伊布拉希莫维奇",
+   "source": "subagent"
+  },
+  "Hennes Behrens": {
+   "zh": "亨内斯·贝伦斯",
+   "source": "subagent"
+  },
+  "Juma Bah": {
+   "zh": "朱马·巴赫",
+   "source": "subagent"
+  },
+  "Rodrigo Ribeiro": {
+   "zh": "罗德里戈·里贝罗",
+   "source": "subagent"
+  },
+  "Finn Dahmen": {
+   "zh": "芬·达门",
+   "source": "subagent"
+  },
+  "Alexis Claude-Maurice": {
+   "zh": "亚历克西斯·克洛德-莫里斯",
+   "source": "subagent"
+  },
+  "Seol Young-Woo": {
+   "zh": "薛英佑",
+   "source": "subagent"
+  },
+  "Uchenna Ogundu": {
+   "zh": "乌切纳·奥贡杜",
+   "source": "subagent"
+  },
+  "Robin Fellhauer": {
+   "zh": "罗宾·费尔豪尔",
+   "source": "subagent"
+  },
+  "Calvin Brackelmann": {
+   "zh": "卡尔文·布拉克尔曼",
+   "source": "subagent"
+  },
+  "Yannik Keitel": {
+   "zh": "亚尼克·凯特尔",
+   "source": "subagent"
+  },
+  "Nediljko Labrović": {
+   "zh": "内迪利科·拉布罗维奇",
+   "source": "subagent"
+  },
+  "Marius Wolf": {
+   "zh": "马里乌斯·沃尔夫",
+   "source": "subagent"
+  },
+  "Dženan Pejčinović": {
+   "zh": "杰南·佩钦诺维奇",
+   "source": "subagent"
+  },
+  "Ramon Hendriks": {
+   "zh": "拉蒙·亨德里克斯",
+   "source": "subagent"
+  },
+  "Deniz Undav": {
+   "zh": "德尼兹·温达夫",
+   "source": "subagent"
+  },
+  "Leo Sauer": {
+   "zh": "莱奥·绍尔",
+   "source": "subagent"
+  },
+  "Tiago Tomás": {
+   "zh": "蒂亚戈·托马斯",
+   "source": "subagent"
+  },
+  "Ermedin Demirović": {
+   "zh": "埃尔梅丁·德米罗维奇",
+   "source": "subagent"
+  },
+  "Maximilian Mittelstädt": {
+   "zh": "马克西米利安·米特尔施泰特",
+   "source": "subagent"
+  },
+  "Dennis Seimen": {
+   "zh": "丹尼斯·赛门",
+   "source": "subagent"
+  },
+  "Jeff Chabot": {
+   "zh": "杰夫·夏博",
+   "source": "subagent"
+  },
+  "Luca Jaquez": {
+   "zh": "卢卡·雅克斯",
+   "source": "subagent"
+  },
+  "Josha Vagnoman": {
+   "zh": "约沙·瓦格诺曼",
+   "source": "subagent"
+  },
+  "Chris Führich": {
+   "zh": "克里斯·菲里希",
+   "source": "subagent"
+  },
+  "Lorenz Assignon": {
+   "zh": "洛伦茨·阿西尼翁",
+   "source": "subagent"
+  },
+  "Nikolas Nartey": {
+   "zh": "尼古拉斯·纳尔泰",
+   "source": "subagent"
+  },
+  "Atakan Karazor": {
+   "zh": "阿塔坎·卡拉佐尔",
+   "source": "subagent"
+  },
+  "Grischa Prömel": {
+   "zh": "格里沙·普勒梅尔",
+   "source": "subagent"
+  },
+  "Ameen Al Dakhil": {
+   "zh": "阿明·阿尔达希勒",
+   "source": "subagent"
+  },
+  "Dan-Axel Zagadou": {
+   "zh": "丹-阿克塞尔·扎加杜",
+   "source": "subagent"
+  },
+  "Fabian Bredlow": {
+   "zh": "法比安·布雷德洛",
+   "source": "subagent"
+  },
+  "Stefan Drljača": {
+   "zh": "斯特凡·德尔利亚查",
+   "source": "subagent"
+  },
+  "Rayan Philippe": {
+   "zh": "拉扬·菲利普",
+   "source": "subagent"
+  },
+  "Laurin Curda": {
+   "zh": "劳林·库尔达",
+   "source": "subagent"
+  },
+  "Gabriel Vidović": {
+   "zh": "加布里埃尔·维多维奇",
+   "source": "subagent"
+  },
+  "Nahuel Noll": {
+   "zh": "纳韦尔·诺尔",
+   "source": "subagent"
+  },
+  "Marvin Pieringer": {
+   "zh": "马文·皮林格",
+   "source": "subagent"
+  },
+  "Mattes Hansen": {
+   "zh": "马特斯·汉森",
+   "source": "subagent"
+  },
+  "Tjark Scheller": {
+   "zh": "恰尔克·舍勒",
+   "source": "subagent"
+  },
+  "Stefano Marino": {
+   "zh": "斯特凡诺·马里诺",
+   "source": "subagent"
+  },
+  "Clemens Lippmann": {
+   "zh": "克莱门斯·利普曼",
+   "source": "subagent"
+  },
+  "Jano ter Horst": {
+   "zh": "亚诺·特尔霍斯特",
+   "source": "subagent"
+  },
+  "Felix Götze": {
+   "zh": "费利克斯·格策",
+   "source": "subagent"
+  },
+  "Raphael Obermair": {
+   "zh": "拉斐尔·奥伯迈尔",
+   "source": "subagent"
+  },
+  "Jonah Sticker": {
+   "zh": "约纳·施蒂克",
+   "source": "subagent"
+  },
+  "Markus Schubert": {
+   "zh": "马库斯·舒伯特",
+   "source": "subagent"
+  },
+  "Steffen Tigges": {
+   "zh": "斯特芬·蒂格斯",
+   "source": "subagent"
+  },
+  "Ruben Müller": {
+   "zh": "鲁本·米勒",
+   "source": "subagent"
+  },
+  "Tom Baack": {
+   "zh": "汤姆·巴克",
+   "source": "subagent"
+  },
+  "Sven Michel": {
+   "zh": "斯文·米歇尔",
+   "source": "subagent"
+  },
+  "Nadiem Amiri": {
+   "zh": "纳迪姆·阿米里",
+   "source": "subagent"
+  },
+  "Benedict Hollerbach": {
+   "zh": "贝内迪克特·霍勒巴赫",
+   "source": "subagent"
+  },
+  "Fabio Gruber": {
+   "zh": "法比奥·格鲁伯",
+   "source": "subagent"
+  },
+  "Eric Martel": {
+   "zh": "埃里克·马特尔",
+   "source": "subagent"
+  },
+  "Anthony Caci": {
+   "zh": "安东尼·卡西",
+   "source": "subagent"
+  },
+  "Ransford Königsdörffer": {
+   "zh": "兰斯福德·柯尼希斯德弗尔",
+   "source": "subagent"
+  },
+  "Stefan Posch": {
+   "zh": "斯特凡·波施",
+   "source": "subagent"
+  },
+  "Robin Zentner": {
+   "zh": "罗宾·岑特纳",
+   "source": "subagent"
+  },
+  "Lennard Maloney": {
+   "zh": "伦纳德·马洛尼",
+   "source": "subagent"
+  },
+  "Lee Jae-Sung": {
+   "zh": "李在成",
+   "source": "subagent"
+  },
+  "Sota Kawasaki": {
+   "zh": "川崎飒太",
+   "source": "subagent"
+  },
+  "Danny da Costa": {
+   "zh": "丹尼·达科斯塔",
+   "source": "subagent"
+  },
+  "Silvan Widmer": {
+   "zh": "席尔万·维德默",
+   "source": "subagent"
+  },
+  "Stefan Bell": {
+   "zh": "斯特凡·贝尔",
+   "source": "subagent"
+  },
+  "Alexander Schwolow": {
+   "zh": "亚历山大·施沃洛",
+   "source": "subagent"
+  },
+  "Martin Adeline": {
+   "zh": "马丁·阿德林",
+   "source": "subagent"
+  },
+  "Otto Stange": {
+   "zh": "奥托·施坦格",
+   "source": "subagent"
+  },
+  "Alexander Røssing": {
+   "zh": "亚历山大·勒辛",
+   "source": "subagent"
+  },
+  "Albert Grønbæk": {
+   "zh": "阿尔贝特·格伦贝克",
+   "source": "subagent"
+  },
+  "Nicolás Capaldo": {
+   "zh": "尼古拉斯·卡帕尔多",
+   "source": "subagent"
+  },
+  "Kofi Amoako": {
+   "zh": "科菲·阿莫阿科",
+   "source": "subagent"
+  },
+  "Sebastiaan Bornauw": {
+   "zh": "塞巴斯蒂安·博尔瑙",
+   "source": "subagent"
+  },
+  "Terem Moffi": {
+   "zh": "特雷姆·莫菲",
+   "source": "subagent"
+  },
+  "Warmed Omari": {
+   "zh": "瓦梅德·奥马里",
+   "source": "subagent"
+  },
+  "Jordan Torunarigha": {
+   "zh": "乔丹·托鲁纳里加",
+   "source": "subagent"
+  },
+  "Sander Tangvik": {
+   "zh": "桑德尔·唐维克",
+   "source": "subagent"
+  },
+  "Patson Daka": {
+   "zh": "帕特森·达卡",
+   "source": "subagent"
+  },
+  "Daniel Heuer Fernandes": {
+   "zh": "丹尼尔·霍伊尔·费尔南德斯",
+   "source": "subagent"
+  },
+  "Bakery Jatta": {
+   "zh": "巴克雷·贾塔",
+   "source": "subagent"
+  },
+  "Mario Vušković": {
+   "zh": "马里奥·武什科维奇",
+   "source": "subagent"
+  },
+  "Maurice Krattenmacher": {
+   "zh": "莫里斯·克拉滕马赫",
+   "source": "subagent"
+  },
+  "Felix Keidel": {
+   "zh": "费利克斯·凯德尔",
+   "source": "subagent"
+  },
+  "Lasse Günther": {
+   "zh": "拉塞·京特",
+   "source": "subagent"
+  },
+  "Noel Futkeu": {
+   "zh": "诺埃尔·富特科伊",
+   "source": "subagent"
+  },
+  "Łukasz Poręba": {
+   "zh": "卢卡什·波伦巴",
+   "source": "subagent"
+  },
+  "Lukas Petkov": {
+   "zh": "卢卡斯·佩特科夫",
+   "source": "subagent"
+  },
+  "Nicolas Kristof": {
+   "zh": "尼古拉斯·克里斯托夫",
+   "source": "subagent"
+  },
+  "Lukas Pinckert": {
+   "zh": "卢卡斯·平克特",
+   "source": "subagent"
+  },
+  "Luca Sirch": {
+   "zh": "卢卡·西尔希",
+   "source": "subagent"
+  },
+  "Tom Zimmerschied": {
+   "zh": "汤姆·齐默尔希德",
+   "source": "subagent"
+  },
+  "Maximilian Rohr": {
+   "zh": "马克西米利安·罗尔",
+   "source": "subagent"
+  },
+  "Luis Seifert": {
+   "zh": "路易斯·赛费特",
+   "source": "subagent"
+  },
+  "Raif Adam": {
+   "zh": "拉伊夫·亚当",
+   "source": "subagent"
+  },
+  "Amara Condé": {
+   "zh": "阿马拉·孔德",
+   "source": "subagent"
+  },
+  "Frederik Schmahl": {
+   "zh": "弗雷德里克·施马尔",
+   "source": "subagent"
+  },
+  "Luca Schnellbacher": {
+   "zh": "卢卡·施内尔巴赫",
+   "source": "subagent"
+  },
+  "Luca Pfeiffer": {
+   "zh": "卢卡·普法伊费尔",
+   "source": "subagent"
+  },
+  "Jan Gyamerah": {
+   "zh": "扬·吉亚梅拉",
+   "source": "subagent"
+  },
+  "Florian Le Joncour": {
+   "zh": "弗洛里安·勒容库尔",
+   "source": "subagent"
+  },
+  "Frank Lehmann": {
+   "zh": "弗兰克·莱曼",
+   "source": "subagent"
+  },
+  "Tim Boss": {
+   "zh": "蒂姆·博斯",
+   "source": "subagent"
+  },
+  "Elias Etringer": {
+   "zh": "埃利亚斯·埃特林格",
+   "source": "subagent"
+  },
+  "Vitalie Becker": {
+   "zh": "维塔利·贝克",
+   "source": "subagent"
+  },
+  "Moussa Sylla": {
+   "zh": "穆萨·西拉",
+   "source": "subagent"
+  },
+  "Satoshi Tanaka": {
+   "zh": "田中聪",
+   "source": "subagent"
+  },
+  "Robin Gosens": {
+   "zh": "罗宾·戈森斯",
+   "source": "subagent"
+  },
+  "Hwang Hee-Chan": {
+   "zh": "黄喜灿",
+   "source": "subagent"
+  },
+  "Dejan Ljubičić": {
+   "zh": "德扬·柳比契奇",
+   "source": "subagent"
+  },
+  "Chukwubuike Adamu": {
+   "zh": "丘库布伊克·阿达穆",
+   "source": "subagent"
+  },
+  "Nikola Katić": {
+   "zh": "尼古拉·卡蒂奇",
+   "source": "subagent"
+  },
+  "Hasan Kuruçay": {
+   "zh": "哈桑·库鲁察伊",
+   "source": "subagent"
+  },
+  "Luca Vozar": {
+   "zh": "卢卡·沃扎尔",
+   "source": "subagent"
+  },
+  "Kenan Karaman": {
+   "zh": "凯南·卡拉曼",
+   "source": "subagent"
+  },
+  "Loris Karius": {
+   "zh": "洛里斯·卡里乌斯",
+   "source": "subagent"
+  },
+  "Adrian Gantenbein": {
+   "zh": "阿德里安·甘滕拜因",
+   "source": "subagent"
+  },
+  "Edin Džeko": {
+   "zh": "埃丁·哲科",
+   "source": "subagent"
+  },
+  "Emil Højlund": {
+   "zh": "埃米尔·霍伊伦德",
+   "source": "subagent"
+  },
+  "Kevin Müller": {
+   "zh": "凯文·米勒",
+   "source": "subagent"
+  },
+  "Finn Porath": {
+   "zh": "芬恩·波拉特",
+   "source": "subagent"
+  },
+  "Janik Bachmann": {
+   "zh": "亚尼克·巴赫曼",
+   "source": "subagent"
+  },
+  "Mats Rots": {
+   "zh": "马茨·罗茨",
+   "source": "subagent"
+  },
+  "Adam Daghim": {
+   "zh": "亚当·达希姆",
+   "source": "subagent"
+  },
+  "Tim Lemperle": {
+   "zh": "蒂姆·伦佩勒",
+   "source": "subagent"
+  },
+  "Ozan Kabak": {
+   "zh": "奥赞·卡巴克",
+   "source": "subagent"
+  },
+  "Cajetan Lenz": {
+   "zh": "卡耶坦·伦茨",
+   "source": "subagent"
+  },
+  "Patrick Wimmer": {
+   "zh": "帕特里克·维默",
+   "source": "subagent"
+  },
+  "Adam Hložek": {
+   "zh": "亚当·赫洛热克",
+   "source": "subagent"
+  },
+  "Max Moerstedt": {
+   "zh": "马克斯·默施泰特",
+   "source": "subagent"
+  },
+  "Alexander Prass": {
+   "zh": "亚历山大·普拉斯",
+   "source": "subagent"
+  },
+  "Bambasé Conté": {
+   "zh": "班巴塞·孔特",
+   "source": "subagent"
+  },
+  "Koki Machida": {
+   "zh": "町田浩树",
+   "source": "subagent"
+  },
+  "Vladimír Coufal": {
+   "zh": "弗拉迪米尔·曹法尔",
+   "source": "subagent"
+  },
+  "Bernardo": {
+   "zh": "贝尔纳多",
+   "source": "subagent"
+  },
+  "Andrej Kramarić": {
+   "zh": "安德烈·克拉马里奇",
+   "source": "subagent"
+  },
+  "Oliver Baumann": {
+   "zh": "奥利弗·鲍曼",
+   "source": "subagent"
+  },
+  "Luca Philipp": {
+   "zh": "卢卡·菲利普",
+   "source": "subagent"
+  },
+  "Wael Mohya": {
+   "zh": "瓦埃勒·莫希亚",
+   "source": "subagent"
+  },
+  "Nicolas-Gerrit Kühn": {
+   "zh": "尼古拉斯-格里特·屈恩",
+   "source": "subagent"
+  },
+  "Hugo Bolin": {
+   "zh": "于戈·博林",
+   "source": "subagent"
+  },
+  "Moritz Nicolas": {
+   "zh": "莫里茨·尼古拉斯",
+   "source": "subagent"
+  },
+  "Tim Kleindienst": {
+   "zh": "蒂姆·克莱因丁斯特",
+   "source": "subagent"
+  },
+  "Franck Honorat": {
+   "zh": "弗朗克·奥诺拉",
+   "source": "subagent"
+  },
+  "Isac Lidberg": {
+   "zh": "伊萨克·利德贝里",
+   "source": "subagent"
+  },
+  "David Herold": {
+   "zh": "大卫·黑罗尔德",
+   "source": "subagent"
+  },
+  "Joseph Scally": {
+   "zh": "约瑟夫·斯卡利",
+   "source": "subagent"
+  },
+  "Yukhym Konoplya": {
+   "zh": "尤希姆·科诺普利亚",
+   "source": "subagent"
+  },
+  "Fabio Chiarodia": {
+   "zh": "法比奥·基亚罗迪亚",
+   "source": "subagent"
+  },
+  "Kevin Diks": {
+   "zh": "凯文·迪克斯",
+   "source": "subagent"
+  },
+  "Shuto Machino": {
+   "zh": "町野修斗",
+   "source": "subagent"
+  },
+  "Philipp Sander": {
+   "zh": "菲利普·桑德",
+   "source": "subagent"
+  },
+  "Ko Itakura": {
+   "zh": "板仓滉",
+   "source": "subagent"
+  },
+  "Florian Neuhaus": {
+   "zh": "弗洛里安·诺伊豪斯",
+   "source": "subagent"
+  },
+  "Mathieu Nguefack": {
+   "zh": "马蒂厄·恩格法克",
+   "source": "subagent"
+  },
+  "Zento Uno": {
+   "zh": "宇野禅斗",
+   "source": "subagent"
+  },
+  "Kevin Stöger": {
+   "zh": "凯文·施特格尔",
+   "source": "subagent"
+  },
+  "Daniel Batz": {
+   "zh": "丹尼尔·巴茨",
+   "source": "subagent"
+  },
+  "Jan Olschowsky": {
+   "zh": "扬·奥尔绍夫斯基",
+   "source": "subagent"
+  },
+  "Tobias Sippel": {
+   "zh": "托比亚斯·西佩尔",
+   "source": "subagent"
+  },
+  "Leopold Querfeld": {
+   "zh": "莱奥波德·奎尔费尔德",
+   "source": "subagent"
+  },
+  "Aljoscha Kemlein": {
+   "zh": "阿廖沙·凯姆莱因",
+   "source": "subagent"
+  },
+  "Tom Rothe": {
+   "zh": "汤姆·罗特",
+   "source": "subagent"
+  },
+  "Emmanuel Latte Lath": {
+   "zh": "埃马纽埃尔·拉特·拉特",
+   "source": "subagent"
+  },
+  "Andrej Ilić": {
+   "zh": "安德烈·伊利奇",
+   "source": "subagent"
+  },
+  "Zeno Van Den Bosch": {
+   "zh": "泽诺·范登博斯",
+   "source": "subagent"
+  },
+  "Oliver Burke": {
+   "zh": "奥利弗·伯克",
+   "source": "subagent"
+  },
+  "Derrick Köhn": {
+   "zh": "德里克·克恩",
+   "source": "subagent"
+  },
+  "András Schäfer": {
+   "zh": "安德拉什·舍费尔",
+   "source": "subagent"
+  },
+  "Michel Aebischer": {
+   "zh": "米歇尔·埃比舍尔",
+   "source": "subagent"
+  },
+  "Jeong Woo-Yeong": {
+   "zh": "郑又荣",
+   "source": "subagent"
+  },
+  "Marin Ljubičić": {
+   "zh": "马林·柳比契奇",
+   "source": "subagent"
+  },
+  "Kastriot Imeri": {
+   "zh": "卡斯特里奥特·伊梅里",
+   "source": "subagent"
+  },
+  "Frederik Rønnow": {
+   "zh": "弗雷德里克·伦诺",
+   "source": "subagent"
+  },
+  "Janik Haberer": {
+   "zh": "亚尼克·哈贝雷尔",
+   "source": "subagent"
+  },
+  "Tim Skarke": {
+   "zh": "蒂姆·斯卡尔克",
+   "source": "subagent"
+  },
+  "Mekhi Gray": {
+   "zh": "梅基·格雷",
+   "source": "subagent"
+  },
+  "Marvin Friedrich": {
+   "zh": "马文·弗里德里希",
+   "source": "subagent"
+  },
+  "Julien Friedrich": {
+   "zh": "朱利安·弗里德里希",
+   "source": "subagent"
+  },
+  "Matheo Raab": {
+   "zh": "马特奥·拉布",
+   "source": "subagent"
+  },
+  "Christopher Trimmel": {
+   "zh": "克里斯托弗·特里梅尔",
+   "source": "subagent"
+  },
+  "Carl Klaus": {
+   "zh": "卡尔·克劳斯",
+   "source": "subagent"
+  },
+  "Rudy Matondo": {
+   "zh": "鲁迪·马通多",
+   "source": "subagent"
+  },
+  "Diego Coppola": {
+   "zh": "迭戈·科波拉",
+   "source": "subagent"
+  },
+  "Patrick Zabi": {
+   "zh": "帕特里克·扎比",
+   "source": "subagent"
+  },
+  "Luca Koleosho": {
+   "zh": "卢卡·科莱奥肖",
+   "source": "subagent"
+  },
+  "Otávio": {
+   "zh": "奥塔维奥",
+   "source": "subagent"
+  },
+  "Ilan Kebbal": {
+   "zh": "伊兰·凯巴尔",
+   "source": "subagent"
+  },
+  "Mamadou Mbow": {
+   "zh": "马马杜·姆博",
+   "source": "subagent"
+  },
+  "Moses Simon": {
+   "zh": "摩西·西蒙",
+   "source": "subagent"
+  },
+  "Obed Nkambadio": {
+   "zh": "奥贝德·恩坎巴迪奥",
+   "source": "subagent"
+  },
+  "Jean-Philippe Krasso": {
+   "zh": "让-菲利普·克拉索",
+   "source": "subagent"
+  },
+  "Emmanuel Mbemba": {
+   "zh": "埃马纽埃尔·姆本巴",
+   "source": "subagent"
+  },
+  "Adama Camara": {
+   "zh": "阿达马·卡马拉",
+   "source": "subagent"
+  },
+  "Maxime Lopez": {
+   "zh": "马克西姆·洛佩斯",
+   "source": "subagent"
+  },
+  "Jonathan Ikoné": {
+   "zh": "乔纳森·伊科内",
+   "source": "subagent"
+  },
+  "Pierre Lees-Melou": {
+   "zh": "皮埃尔·利斯-梅卢",
+   "source": "subagent"
+  },
+  "Samir Chergui": {
+   "zh": "萨米尔·谢尔吉",
+   "source": "subagent"
+  },
+  "Kevin Trapp": {
+   "zh": "凯文·特拉普",
+   "source": "subagent"
+  },
+  "Omar Sissoko": {
+   "zh": "奥马尔·西索科",
+   "source": "subagent"
+  },
+  "Hamari Traoré": {
+   "zh": "哈马里·特拉奥雷",
+   "source": "subagent"
+  },
+  "Vincent Marchetti": {
+   "zh": "文森特·马尔凯蒂",
+   "source": "subagent"
+  },
+  "Thibault De Smet": {
+   "zh": "蒂博·德·斯梅特",
+   "source": "subagent"
+  },
+  "Yoan Koré": {
+   "zh": "约安·科雷",
+   "source": "subagent"
+  },
+  "Igor Paixão": {
+   "zh": "伊戈尔·派松",
+   "source": "subagent"
+  },
+  "Timothy Weah": {
+   "zh": "蒂莫西·维阿",
+   "source": "subagent"
+  },
+  "Angel Gomes": {
+   "zh": "安赫尔·戈麦斯",
+   "source": "subagent"
+  },
+  "Nayef Aguerd": {
+   "zh": "纳耶夫·阿格尔德",
+   "source": "subagent"
+  },
+  "Pierre-Emile Højbjerg": {
+   "zh": "皮埃尔-埃米尔·霍伊别尔",
+   "source": "subagent"
+  },
+  "CJ Egan-Riley": {
+   "zh": "CJ·伊根-赖利",
+   "source": "subagent"
+  },
+  "Bamo Meïté": {
+   "zh": "巴莫·梅特",
+   "source": "subagent"
+  },
+  "Keyliane Abdallah": {
+   "zh": "凯利安·阿卜杜拉",
+   "source": "subagent"
+  },
+  "Tochukwu Nnadi": {
+   "zh": "托楚库·纳迪",
+   "source": "subagent"
+  },
+  "Himad Abdelli": {
+   "zh": "希马德·阿卜杜利",
+   "source": "subagent"
+  },
+  "Faris Moumbagna": {
+   "zh": "法里斯·穆姆巴尼亚",
+   "source": "subagent"
+  },
+  "Neal Maupay": {
+   "zh": "尼尔·莫佩",
+   "source": "subagent"
+  },
+  "Amine Harit": {
+   "zh": "阿明·哈里特",
+   "source": "subagent"
+  },
+  "Ulisses Garcia": {
+   "zh": "乌利塞斯·加西亚",
+   "source": "subagent"
+  },
+  "Tadjidine Mmadi": {
+   "zh": "塔吉丁·姆马迪",
+   "source": "subagent"
+  },
+  "Jeffrey De Lange": {
+   "zh": "杰弗里·德朗格",
+   "source": "subagent"
+  },
+  "Kamory Doumbia": {
+   "zh": "卡莫里·敦比亚",
+   "source": "subagent"
+  },
+  "Djylian N'Guessan": {
+   "zh": "吉利安·恩盖桑",
+   "source": "subagent"
+  },
+  "Joris Chotard": {
+   "zh": "若里斯·绍塔尔",
+   "source": "subagent"
+  },
+  "Noah Edjouma": {
+   "zh": "诺亚·埃朱马",
+   "source": "subagent"
+  },
+  "Giovani Versini": {
+   "zh": "焦瓦尼·韦尔西尼",
+   "source": "subagent"
+  },
+  "Bradley Locko": {
+   "zh": "布拉德利·洛科",
+   "source": "subagent"
+  },
+  "Hugo Magnetti": {
+   "zh": "于戈·马涅蒂",
+   "source": "subagent"
+  },
+  "Pathé Mboup": {
+   "zh": "帕泰·姆布普",
+   "source": "subagent"
+  },
+  "Gautier Lloris": {
+   "zh": "戈蒂埃·洛里斯",
+   "source": "subagent"
+  },
+  "Joseph Boende": {
+   "zh": "约瑟夫·博恩德",
+   "source": "subagent"
+  },
+  "Mama Baldé": {
+   "zh": "马马·巴尔德",
+   "source": "subagent"
+  },
+  "Justin Bourgault": {
+   "zh": "朱斯坦·布尔戈",
+   "source": "subagent"
+  },
+  "Mamady Diambou": {
+   "zh": "马马迪·迪安布",
+   "source": "subagent"
+  },
+  "Luck Zogbé": {
+   "zh": "卢克·佐格贝",
+   "source": "subagent"
+  },
+  "Egil Selvik": {
+   "zh": "埃吉尔·塞尔维克",
+   "source": "subagent"
+  },
+  "Lucas Tousart": {
+   "zh": "卢卡斯·图萨尔",
+   "source": "subagent"
+  },
+  "Kenny Lala": {
+   "zh": "肯尼·拉拉",
+   "source": "subagent"
+  },
+  "Romain Cagnon": {
+   "zh": "罗曼·卡尼翁",
+   "source": "subagent"
+  },
+  "Mathieu Patouillet": {
+   "zh": "马蒂厄·帕图耶",
+   "source": "subagent"
+  },
+  "Hákon Arnar Haraldsson": {
+   "zh": "哈康·阿尔纳·哈拉尔德松",
+   "source": "subagent"
+  },
+  "Dilane Bakwa": {
+   "zh": "迪拉内·巴夸",
+   "source": "subagent"
+  },
+  "Nathan Ngoy": {
+   "zh": "纳坦·恩戈伊",
+   "source": "subagent"
+  },
+  "Ayase Ueda": {
+   "zh": "上田绮世",
+   "source": "subagent"
+  },
+  "Ngal Ayel Mukau": {
+   "zh": "恩加尔·阿耶尔·穆考",
+   "source": "subagent"
+  },
+  "Ethan Mbappé": {
+   "zh": "埃唐·姆巴佩",
+   "source": "subagent"
+  },
+  "Berke Özer": {
+   "zh": "贝尔克·厄泽尔",
+   "source": "subagent"
+  },
+  "Alexsandro": {
+   "zh": "亚历山德罗",
+   "source": "subagent"
+  },
+  "Başar Önal": {
+   "zh": "巴沙尔·厄纳尔",
+   "source": "subagent"
+  },
+  "Maurits Kjærgaard": {
+   "zh": "毛里茨·凯尔高",
+   "source": "subagent"
+  },
+  "Orlando Gill": {
+   "zh": "奥兰多·吉尔",
+   "source": "subagent"
+  },
+  "Osame Sahraoui": {
+   "zh": "奥萨姆·萨赫拉维",
+   "source": "subagent"
+  },
+  "Romain Perraud": {
+   "zh": "罗曼·佩罗",
+   "source": "subagent"
+  },
+  "Isaac Cossier": {
+   "zh": "伊萨克·科西耶",
+   "source": "subagent"
+  },
+  "Gaëtan Perrin": {
+   "zh": "加埃唐·佩兰",
+   "source": "subagent"
+  },
+  "Benjamin André": {
+   "zh": "本杰明·安德烈",
+   "source": "subagent"
+  },
+  "Calvin Verdonk": {
+   "zh": "卡尔文·费尔东克",
+   "source": "subagent"
+  },
+  "Nabil Bentaleb": {
+   "zh": "纳比勒·本塔莱布",
+   "source": "subagent"
+  },
+  "Olivier Giroud": {
+   "zh": "奥利维耶·吉鲁",
+   "source": "subagent"
+  },
+  "Aleksandar Pavlović": {
+   "zh": "亚历山大·帕夫洛维奇",
+   "source": "subagent"
+  },
+  "Luis Díaz": {
+   "zh": "路易斯·迪亚斯",
+   "source": "subagent"
+  },
+  "Lennart Karl": {
+   "zh": "伦纳特·卡尔",
+   "source": "subagent"
+  },
+  "Dayot Upamecano": {
+   "zh": "达约·于帕梅卡诺",
+   "source": "subagent"
+  },
+  "Nathaniel Brown": {
+   "zh": "纳撒尼尔·布朗",
+   "source": "subagent"
+  },
+  "Tom Bischof": {
+   "zh": "汤姆·比绍夫",
+   "source": "subagent"
+  },
+  "Josip Stanišić": {
+   "zh": "约西普·斯坦尼希奇",
+   "source": "subagent"
+  },
+  "Joshua Kimmich": {
+   "zh": "约书亚·基米希",
+   "source": "subagent"
+  },
+  "Jonathan Tah": {
+   "zh": "约纳坦·塔",
+   "source": "subagent"
+  },
+  "Jonas Urbig": {
+   "zh": "约纳斯·乌尔比希",
+   "source": "subagent"
+  },
+  "Kim Min-Jae": {
+   "zh": "金玟哉",
+   "source": "subagent"
+  },
+  "Hiroki Ito": {
+   "zh": "伊藤洋辉",
+   "source": "subagent"
+  },
+  "Bara Ndiaye": {
+   "zh": "巴拉·恩迪亚耶",
+   "source": "subagent"
+  },
+  "Sacha Boey": {
+   "zh": "萨沙·博伊",
+   "source": "subagent"
+  },
+  "Sven Ulreich": {
+   "zh": "斯文·乌尔赖希",
+   "source": "subagent"
+  },
+  "Loïs Openda": {
+   "zh": "洛伊斯·奥彭达",
+   "source": "subagent"
+  },
+  "Khalis Merah": {
+   "zh": "哈利斯·梅拉",
+   "source": "subagent"
+  },
+  "Noah Nartey": {
+   "zh": "诺亚·纳尔泰",
+   "source": "subagent"
+  },
+  "Ernest Nuamah": {
+   "zh": "欧内斯特·努阿马",
+   "source": "subagent"
+  },
+  "Keito Nakamura": {
+   "zh": "中村敬斗",
+   "source": "subagent"
+  },
+  "Moussa Niakhaté": {
+   "zh": "穆萨·尼亚卡特",
+   "source": "subagent"
+  },
+  "Abner": {
+   "zh": "阿布纳",
+   "source": "subagent"
+  },
+  "Rémi Himbert": {
+   "zh": "雷米·安贝尔",
+   "source": "subagent"
+  },
+  "Kaïl Boudache": {
+   "zh": "卡伊尔·布达什",
+   "source": "subagent"
+  },
+  "Tanner Tessmann": {
+   "zh": "坦纳·特斯曼",
+   "source": "subagent"
+  },
+  "Ruben Kluivert": {
+   "zh": "鲁本·克鲁伊维特",
+   "source": "subagent"
+  },
+  "Dominik Greif": {
+   "zh": "多米尼克·格雷夫",
+   "source": "subagent"
+  },
+  "Felix Bacher": {
+   "zh": "费利克斯·巴赫尔",
+   "source": "subagent"
+  },
+  "Nicolás Tagliafico": {
+   "zh": "尼古拉斯·塔利亚菲科",
+   "source": "subagent"
+  },
+  "Rémy Descamps": {
+   "zh": "雷米·德康",
+   "source": "subagent"
+  },
+  "Justin Bengui": {
+   "zh": "贾斯廷·本吉",
+   "source": "subagent"
+  },
+  "Saïd El Mala": {
+   "zh": "赛义德·埃尔马拉",
+   "source": "subagent"
+  },
+  "Mikey Moore": {
+   "zh": "迈基·摩尔",
+   "source": "subagent"
+  },
+  "Jahmai Simpson-Pusey": {
+   "zh": "贾迈·辛普森-普西",
+   "source": "subagent"
+  },
+  "Ísak Jóhannesson": {
+   "zh": "伊萨克·约翰内松",
+   "source": "subagent"
+  },
+  "Ragnar Ache": {
+   "zh": "拉格纳·阿赫",
+   "source": "subagent"
+  },
+  "Sebastian Sebulonsen": {
+   "zh": "塞巴斯蒂安·塞布隆森",
+   "source": "subagent"
+  },
+  "Tom Krauß": {
+   "zh": "汤姆·克劳斯",
+   "source": "subagent"
+  },
+  "Luka Lochoshvili": {
+   "zh": "卢卡·洛乔什维利",
+   "source": "subagent"
+  },
+  "Gideon Mensah": {
+   "zh": "吉迪恩·门萨",
+   "source": "subagent"
+  },
+  "Jan Thielmann": {
+   "zh": "扬·蒂尔曼",
+   "source": "subagent"
+  },
+  "Reigan Heskey": {
+   "zh": "雷根·赫斯基",
+   "source": "subagent"
+  },
+  "Paul Okon-Engstler": {
+   "zh": "保罗·奥孔-恩格斯特勒",
+   "source": "subagent"
+  },
+  "Borna Sosa": {
+   "zh": "博尔纳·索萨",
+   "source": "subagent"
+  },
+  "Linton Maina": {
+   "zh": "林顿·迈纳",
+   "source": "subagent"
+  },
+  "Joël Schmied": {
+   "zh": "若埃尔·施米德",
+   "source": "subagent"
+  },
+  "Marius Bülter": {
+   "zh": "马里乌斯·比尔特",
+   "source": "subagent"
+  },
+  "Gian-Luca Waldschmidt": {
+   "zh": "吉安-卢卡·瓦尔德施密特",
+   "source": "subagent"
+  },
+  "Matthias Köbbing": {
+   "zh": "马蒂亚斯·科宾",
+   "source": "subagent"
+  },
+  "Ron-Robert Zieler": {
+   "zh": "罗恩-罗伯特·齐勒",
+   "source": "subagent"
+  },
+  "Robin Risser": {
+   "zh": "罗宾·里塞尔",
+   "source": "subagent"
+  },
+  "Jean-Clair Todibo": {
+   "zh": "让-克莱尔·托迪博",
+   "source": "subagent"
+  },
+  "Franjo Ivanović": {
+   "zh": "弗兰约·伊万诺维奇",
+   "source": "subagent"
+  },
+  "Kyllian Antonio": {
+   "zh": "基利安·安东尼奥",
+   "source": "subagent"
+  },
+  "Andrija Bulatović": {
+   "zh": "安德里亚·布拉托维奇",
+   "source": "subagent"
+  },
+  "Yacine Titraoui": {
+   "zh": "亚辛·蒂特拉维",
+   "source": "subagent"
+  },
+  "Saud Abdulhamid": {
+   "zh": "沙特·阿卜杜勒哈米德",
+   "source": "subagent"
+  },
+  "Nidal Čelik": {
+   "zh": "尼达尔·切利克",
+   "source": "subagent"
+  },
+  "Michał Skóras": {
+   "zh": "米哈乌·斯科拉斯",
+   "source": "subagent"
+  },
+  "Junior Kadile": {
+   "zh": "朱尼尔·卡迪勒",
+   "source": "subagent"
+  },
+  "Michaël Cuisance": {
+   "zh": "米卡埃尔·屈伊桑斯",
+   "source": "subagent"
+  },
+  "Matthieu Udol": {
+   "zh": "马蒂厄·于多尔",
+   "source": "subagent"
+  },
+  "Souleymane Sagnan": {
+   "zh": "苏莱曼·萨尼昂",
+   "source": "subagent"
+  },
+  "Amadou Haidara": {
+   "zh": "阿马杜·海达拉",
+   "source": "subagent"
+  },
+  "Jonathan Gradit": {
+   "zh": "乔纳森·格拉迪",
+   "source": "subagent"
+  },
+  "Jhoanner Chávez": {
+   "zh": "霍阿内尔·查韦斯",
+   "source": "subagent"
+  },
+  "Thorgan Hazard": {
+   "zh": "托尔冈·阿扎尔",
+   "source": "subagent"
+  },
+  "Florian Sotoca": {
+   "zh": "弗洛里安·索托卡",
+   "source": "subagent"
+  },
+  "Régis Gurtner": {
+   "zh": "雷吉斯·古尔特纳",
+   "source": "subagent"
+  },
+  "Mathieu Gorgelin": {
+   "zh": "马蒂厄·戈尔热兰",
+   "source": "subagent"
+  },
+  "Mezian Mesloub": {
+   "zh": "梅齐安·梅斯卢布",
+   "source": "subagent"
+  },
+  "Moussa Diarra": {
+   "zh": "穆萨·迪亚拉",
+   "source": "subagent"
+  },
+  "Mathys Detourbet": {
+   "zh": "马蒂斯·德图尔贝",
+   "source": "subagent"
+  },
+  "Mamadou Coulibaly": {
+   "zh": "马马杜·库利巴利",
+   "source": "subagent"
+  },
+  "Denis Zakaria": {
+   "zh": "德尼斯·扎卡里亚",
+   "source": "subagent"
+  },
+  "Christian Mawissa": {
+   "zh": "克里斯蒂安·马维萨",
+   "source": "subagent"
+  },
+  "Mika Biereth": {
+   "zh": "米卡·比耶雷特",
+   "source": "subagent"
+  },
+  "Jordan Teze": {
+   "zh": "乔丹·特兹",
+   "source": "subagent"
+  },
+  "Vanderson": {
+   "zh": "万德森",
+   "source": "subagent"
+  },
+  "Sadibou Sané": {
+   "zh": "萨迪布·萨内",
+   "source": "subagent"
+  },
+  "Flávio Nazinho": {
+   "zh": "弗拉维奥·纳齐尼奥",
+   "source": "subagent"
+  },
+  "Takumi Minamino": {
+   "zh": "南野拓实",
+   "source": "subagent"
+  },
+  "Edan Diop": {
+   "zh": "埃丹·迪奥普",
+   "source": "subagent"
+  },
+  "Eric Dier": {
+   "zh": "埃里克·迪尔",
+   "source": "subagent"
+  },
+  "Lukás Hrádecky": {
+   "zh": "卢卡斯·赫拉德茨基",
+   "source": "subagent"
+  },
+  "Ilane Touré": {
+   "zh": "伊兰·图雷",
+   "source": "subagent"
+  },
+  "Anis Soubeir": {
+   "zh": "阿尼斯·苏贝尔",
+   "source": "subagent"
+  },
+  "Safouane Benzahra": {
+   "zh": "萨富安·本扎赫拉",
+   "source": "subagent"
+  },
+  "Mathis Amougou": {
+   "zh": "马蒂斯·阿穆古",
+   "source": "subagent"
+  },
+  "Santiago Hidalgo": {
+   "zh": "圣地亚哥·伊达尔戈",
+   "source": "subagent"
+  },
+  "Seny Koumbassa": {
+   "zh": "塞尼·孔巴萨",
+   "source": "subagent"
+  },
+  "Sion Oppong": {
+   "zh": "西昂·奥蓬",
+   "source": "subagent"
+  },
+  "Christ Tapé": {
+   "zh": "克里斯·塔佩",
+   "source": "subagent"
+  },
+  "Thomas Jørgensen": {
+   "zh": "托马斯·约根森",
+   "source": "subagent"
+  },
+  "Mathys Niflore": {
+   "zh": "马蒂斯·尼弗洛尔",
+   "source": "subagent"
+  },
+  "Jacen Russell-Rowe": {
+   "zh": "杰森·拉塞尔-罗",
+   "source": "subagent"
+  },
+  "Mark McKenzie": {
+   "zh": "马克·麦肯齐",
+   "source": "subagent"
+  },
+  "Niko Sigur": {
+   "zh": "尼科·西古尔",
+   "source": "subagent"
+  },
+  "Aron Dønnum": {
+   "zh": "阿龙·登努姆",
+   "source": "subagent"
+  },
+  "Julián Vignolo": {
+   "zh": "胡利安·维尼奥洛",
+   "source": "subagent"
+  },
+  "Abu Francis": {
+   "zh": "阿布·弗朗西斯",
+   "source": "subagent"
+  },
+  "Ismaïl Diallo": {
+   "zh": "伊斯梅尔·迪亚洛",
+   "source": "subagent"
+  },
+  "Niklas Schmidt": {
+   "zh": "尼克拉斯·施密特",
+   "source": "subagent"
+  },
+  "Noah Cadiou": {
+   "zh": "诺亚·卡迪乌",
+   "source": "subagent"
+  },
+  "Théo Le Bris": {
+   "zh": "特奥·勒布里",
+   "source": "subagent"
+  },
+  "Montassar Talbi": {
+   "zh": "蒙塔萨尔·塔尔比",
+   "source": "subagent"
+  },
+  "Srdjan Kuzmić": {
+   "zh": "斯尔詹·库兹米奇",
+   "source": "subagent"
+  },
+  "Ibrahima Baldé": {
+   "zh": "易卜拉希马·巴尔德",
+   "source": "subagent"
+  },
+  "Souleymane Faye": {
+   "zh": "苏莱曼·法耶",
+   "source": "subagent"
+  },
+  "Jean-Victor Makengo": {
+   "zh": "让-维克托·马肯戈",
+   "source": "subagent"
+  },
+  "Noah Mbamba": {
+   "zh": "诺亚·姆班巴",
+   "source": "subagent"
+  },
+  "Gabin Bernardeau": {
+   "zh": "加班·贝尔纳多",
+   "source": "subagent"
+  },
+  "Yvon Mvogo": {
+   "zh": "伊冯·姆沃戈",
+   "source": "subagent"
+  },
+  "Nathaniel Adjei": {
+   "zh": "纳撒尼尔·阿吉",
+   "source": "subagent"
+  },
+  "Dembo Sylla": {
+   "zh": "登博·西拉",
+   "source": "subagent"
+  },
+  "Formose Mendy": {
+   "zh": "福尔莫斯·门迪",
+   "source": "subagent"
+  },
+  "Alec Georgen": {
+   "zh": "亚历克·乔治恩",
+   "source": "subagent"
+  },
+  "Nosa Edward Obaretin": {
+   "zh": "诺萨·爱德华·奥巴雷廷",
+   "source": "subagent"
+  },
+  "Aiyegun Tosin": {
+   "zh": "艾耶贡·托辛",
+   "source": "subagent"
+  },
+  "Benjamin Leroy": {
+   "zh": "本杰明·勒鲁瓦",
+   "source": "subagent"
+  },
+  "Bingourou Kamara": {
+   "zh": "宾古鲁·卡马拉",
+   "source": "subagent"
+  },
+  "Raúl Torrente": {
+   "zh": "劳尔·托伦特",
+   "source": "subagent"
+  },
+  "Rayan Bamba": {
+   "zh": "拉扬·班巴",
+   "source": "subagent"
+  },
+  "Yasser Larouci": {
+   "zh": "亚塞尔·拉鲁西",
+   "source": "subagent"
+  },
+  "Lucas Bretelle": {
+   "zh": "卢卡斯·布雷泰勒",
+   "source": "subagent"
+  },
+  "Lucas Buadés": {
+   "zh": "卢卡斯·布阿德斯",
+   "source": "subagent"
+  },
+  "Billal Brahimi": {
+   "zh": "比拉尔·布拉希米",
+   "source": "subagent"
+  },
+  "Nicolas Kocik": {
+   "zh": "尼古拉·科奇克",
+   "source": "subagent"
+  },
+  "Harold Voyer": {
+   "zh": "哈罗德·瓦耶",
+   "source": "subagent"
+  },
+  "Daouda Traoré": {
+   "zh": "达乌达·特拉奥雷",
+   "source": "subagent"
+  },
+  "Jean Vercruysse": {
+   "zh": "让·维尔克鲁斯",
+   "source": "subagent"
+  },
+  "Erwan Colas": {
+   "zh": "埃尔万·科拉斯",
+   "source": "subagent"
+  },
+  "Ewan Hatfout": {
+   "zh": "埃万·哈特富",
+   "source": "subagent"
+  },
+  "William Harhouz": {
+   "zh": "威廉·阿尔胡兹",
+   "source": "subagent"
+  },
+  "Samuel Yohou": {
+   "zh": "萨穆埃尔·约胡",
+   "source": "subagent"
+  },
+  "Dame Gueye": {
+   "zh": "达梅·盖耶",
+   "source": "subagent"
+  },
+  "Antoine Rabillard": {
+   "zh": "安托万·拉比拉尔",
+   "source": "subagent"
+  },
+  "Alexandre Lauray": {
+   "zh": "亚历山大·洛雷",
+   "source": "subagent"
+  },
+  "Edwin Quarshie": {
+   "zh": "埃德温·夸希",
+   "source": "subagent"
+  },
+  "Beraldo": {
+   "zh": "贝拉尔多",
+   "source": "subagent"
+  },
+  "Fabián Ruiz": {
+   "zh": "法比安·鲁伊斯",
+   "source": "subagent"
+  },
+  "Lucas Chevalier": {
+   "zh": "卢卡斯·舍瓦利耶",
+   "source": "subagent"
+  },
+  "Marquinhos": {
+   "zh": "马尔基尼奥斯",
+   "source": "subagent"
+  },
+  "Dro Fernández": {
+   "zh": "德罗·费尔南德斯",
+   "source": "subagent"
+  },
+  "Lucas Hernández": {
+   "zh": "卢卡斯·埃尔南德斯",
+   "source": "subagent"
+  },
+  "Lucas Digne": {
+   "zh": "卢卡斯·迪涅",
+   "source": "subagent"
+  },
+  "Quentin Ndjantou": {
+   "zh": "康坦·恩詹图",
+   "source": "subagent"
+  },
+  "Martial Godo": {
+   "zh": "马夏尔·戈多",
+   "source": "subagent"
+  },
+  "Lucas Høgsberg": {
+   "zh": "卢卡斯·霍格斯贝里",
+   "source": "subagent"
+  },
+  "Conrad Harder": {
+   "zh": "康拉德·哈德",
+   "source": "subagent"
+  },
+  "Sebastian Nanasi": {
+   "zh": "塞巴斯蒂安·纳纳西",
+   "source": "subagent"
+  },
+  "Filip Jörgensen": {
+   "zh": "菲利普·约根森",
+   "source": "subagent"
+  },
+  "Diogo Sousa": {
+   "zh": "迪奥戈·索萨",
+   "source": "subagent"
+  },
+  "Pape Demba Diop": {
+   "zh": "帕普·登巴·迪奥普",
+   "source": "subagent"
+  },
+  "Samuel Amo-Ameyaw": {
+   "zh": "萨穆埃尔·阿莫-阿梅亚乌",
+   "source": "subagent"
+  },
+  "Giovanni Reyna": {
+   "zh": "乔瓦尼·雷纳",
+   "source": "subagent"
+  },
+  "Jacobo Ortega": {
+   "zh": "哈科沃·奥尔特加",
+   "source": "subagent"
+  },
+  "Jeyland Mitchell": {
+   "zh": "杰兰德·米切尔",
+   "source": "subagent"
+  },
+  "Mateo Del Blanco": {
+   "zh": "马特奥·德尔布兰科",
+   "source": "subagent"
+  },
+  "Maxi Oyedele": {
+   "zh": "马克西·奥耶德莱",
+   "source": "subagent"
+  },
+  "Omari Kellyman": {
+   "zh": "奥马里·凯利曼",
+   "source": "subagent"
+  },
+  "Deivid Washington": {
+   "zh": "戴维德·华盛顿",
+   "source": "subagent"
+  },
+  "Genesis Antwi": {
+   "zh": "杰内西斯·安特维",
+   "source": "subagent"
+  },
+  "Sékou Mara": {
+   "zh": "塞库·马拉",
+   "source": "subagent"
+  },
+  "Miłosz Piekutowski": {
+   "zh": "米沃什·皮耶库托夫斯基",
+   "source": "subagent"
+  },
+  "Hermann Diandaga": {
+   "zh": "赫尔曼·迪安达加",
+   "source": "subagent"
+  },
+  "Dermane Karim": {
+   "zh": "德马内·卡里姆",
+   "source": "subagent"
+  },
+  "Mouhamed Diop": {
+   "zh": "穆罕默德·迪奥普",
+   "source": "subagent"
+  },
+  "Anis Ouzenadji": {
+   "zh": "阿尼斯·乌泽纳吉",
+   "source": "subagent"
+  },
+  "Ismaël Boura": {
+   "zh": "伊斯梅尔·布拉",
+   "source": "subagent"
+  },
+  "Jérémy Le Douaron": {
+   "zh": "热雷米·勒杜阿龙",
+   "source": "subagent"
+  },
+  "Patrick Beach": {
+   "zh": "帕特里克·比奇",
+   "source": "subagent"
+  },
+  "Antoine Mille": {
+   "zh": "安托万·米尔",
+   "source": "subagent"
+  },
+  "Timothé Nkada": {
+   "zh": "蒂莫泰·恩卡达",
+   "source": "subagent"
+  },
+  "Merwan Ifnaou": {
+   "zh": "梅尔万·伊夫纳乌",
+   "source": "subagent"
+  },
+  "Iron Gomis": {
+   "zh": "伊龙·戈米斯",
+   "source": "subagent"
+  },
+  "Kandet Diawara": {
+   "zh": "坎代·迪亚瓦拉",
+   "source": "subagent"
+  },
+  "Lucas Maronnier": {
+   "zh": "卢卡斯·马罗尼耶",
+   "source": "subagent"
+  },
+  "Alexandre Phliponeau": {
+   "zh": "亚历山大·菲利波诺",
+   "source": "subagent"
+  },
+  "Hillel Konaté": {
+   "zh": "希莱尔·科纳特",
+   "source": "subagent"
+  },
+  "Renaud Ripart": {
+   "zh": "雷诺·里帕尔",
+   "source": "subagent"
+  },
+  "Adrien Monfray": {
+   "zh": "阿德里安·蒙弗雷",
+   "source": "subagent"
+  },
+  "Zacharie Boucher": {
+   "zh": "扎卡里·布谢",
+   "source": "subagent"
+  },
+  "Ousmane Camara": {
+   "zh": "乌斯曼·卡马拉",
+   "source": "subagent"
+  },
+  "Yassin Belkhdim": {
+   "zh": "亚辛·贝尔赫迪姆",
+   "source": "subagent"
+  },
+  "Anthony Bermont": {
+   "zh": "安东尼·贝尔蒙",
+   "source": "subagent"
+  },
+  "Amine Sbaï": {
+   "zh": "阿明·斯巴伊",
+   "source": "subagent"
+  },
+  "Louis Mouton": {
+   "zh": "路易·穆通",
+   "source": "subagent"
+  },
+  "Lilian Rao-Lisoa": {
+   "zh": "利利安·拉奥-利索阿",
+   "source": "subagent"
+  },
+  "Amine El Ouazzani": {
+   "zh": "阿明·埃尔瓦扎尼",
+   "source": "subagent"
+  },
+  "Emmanuel Biumla": {
+   "zh": "埃马纽埃尔·比乌姆拉",
+   "source": "subagent"
+  },
+  "Harouna Djibirin": {
+   "zh": "哈鲁纳·吉比林",
+   "source": "subagent"
+  },
+  "Branco van den Boomen": {
+   "zh": "布兰科·范登博门",
+   "source": "subagent"
+  },
+  "Haris Belkebla": {
+   "zh": "哈里斯·贝尔克布拉",
+   "source": "subagent"
+  },
+  "Jordan Lefort": {
+   "zh": "乔丹·勒福尔",
+   "source": "subagent"
+  },
+  "Anthony Lopes": {
+   "zh": "安东尼·洛佩斯",
+   "source": "subagent"
+  },
+  "Carlens Arcus": {
+   "zh": "卡尔伦斯·阿尔库斯",
+   "source": "subagent"
+  },
+  "Usman Simbakoli": {
+   "zh": "乌斯曼·辛巴科利",
+   "source": "subagent"
+  },
+  "Jim Allevinah": {
+   "zh": "吉姆·阿莱维纳",
+   "source": "subagent"
+  },
+  "Ianis Sacko": {
+   "zh": "亚尼斯·萨科",
+   "source": "subagent"
+  },
+  "Joseph Kalulu": {
+   "zh": "约瑟夫·卡卢卢",
+   "source": "subagent"
+  },
+  "Jules Bouffandeau": {
+   "zh": "朱尔·布凡多",
+   "source": "subagent"
+  },
+  "Mamadou Diallo": {
+   "zh": "马马杜·迪亚洛",
+   "source": "subagent"
+  },
+  "Arthur Piedfort": {
+   "zh": "阿图尔·皮耶德福尔",
+   "source": "subagent"
+  },
+  "Rémy Lascary": {
+   "zh": "雷米·拉斯卡里",
+   "source": "subagent"
+  },
+  "Aristide Zossou": {
+   "zh": "阿里斯蒂德·佐苏",
+   "source": "subagent"
+  },
+  "Sinaly Diomandé": {
+   "zh": "西纳利·迪奥曼德",
+   "source": "subagent"
+  },
+  "Marvin Senaya": {
+   "zh": "马文·塞纳亚",
+   "source": "subagent"
+  },
+  "Axel Tuanzebe": {
+   "zh": "阿克塞尔·图安泽贝",
+   "source": "subagent"
+  },
+  "Christ Makosso": {
+   "zh": "克里斯·马科索",
+   "source": "subagent"
+  },
+  "Naouirou Ahamada": {
+   "zh": "纳维鲁·阿哈马达",
+   "source": "subagent"
+  },
+  "Mamadou Diop": {
+   "zh": "马马杜·迪奥普",
+   "source": "subagent"
+  },
+  "Fredrik Oppegård": {
+   "zh": "弗雷德里克·奥佩高",
+   "source": "subagent"
+  },
+  "Pierre Ekwah": {
+   "zh": "皮埃尔·埃夸",
+   "source": "subagent"
+  },
+  "Paul Nardi": {
+   "zh": "保罗·纳尔迪",
+   "source": "subagent"
+  },
+  "Rayan Mandengue": {
+   "zh": "拉扬·曼登格",
+   "source": "subagent"
+  },
+  "Simon Ebonog": {
+   "zh": "西蒙·埃博诺格",
+   "source": "subagent"
+  },
+  "Elias Jelert": {
+   "zh": "埃利亚斯·耶勒特",
+   "source": "subagent"
+  },
+  "Ayumu Seko": {
+   "zh": "世古步",
+   "source": "subagent"
+  },
+  "Amir Richardson": {
+   "zh": "阿米尔·理查森",
+   "source": "subagent"
+  },
+  "Josh Maja": {
+   "zh": "乔什·马贾",
+   "source": "subagent"
+  },
+  "Ahmed Touba": {
+   "zh": "艾哈迈德·图巴",
+   "source": "subagent"
+  },
+  "Joan Tincrès": {
+   "zh": "若安·坦克雷斯",
+   "source": "subagent"
+  },
+  "Ismaïl Bouneb": {
+   "zh": "伊斯梅尔·布内布",
+   "source": "subagent"
+  },
+  "Arnaud Bodart": {
+   "zh": "阿尔诺·博达尔",
+   "source": "subagent"
+  },
+  "Kaito Mizuta": {
+   "zh": "水田海斗",
+   "source": "subagent"
+  },
+  "Sota Nakamura": {
+   "zh": "中村飒太",
+   "source": "subagent"
+  },
+  "Daren Mosengo": {
+   "zh": "达伦·莫森戈",
+   "source": "subagent"
+  },
+  "Mbwana Samatta": {
+   "zh": "姆瓦纳·萨马塔",
+   "source": "subagent"
+  },
+  "Gauthier Gallon": {
+   "zh": "戈蒂埃·加隆",
+   "source": "subagent"
+  },
+  "Vincent Sasso": {
+   "zh": "樊尚·萨索",
+   "source": "subagent"
+  },
+  "Alex Teixeira": {
+   "zh": "亚历克斯·特谢拉",
+   "source": "subagent"
+  },
+  "Enzo Koffi": {
+   "zh": "恩佐·科菲",
+   "source": "subagent"
+  },
+  "Bocar Wade": {
+   "zh": "博卡尔·瓦德",
+   "source": "subagent"
+  },
+  "Lamine N'Diaye": {
+   "zh": "拉明·恩迪亚耶",
+   "source": "subagent"
+  },
+  "Djibril Ouziad": {
+   "zh": "吉布里尔·乌齐亚德",
+   "source": "subagent"
+  },
+  "Mathéo Bodmer": {
+   "zh": "马特奥·博德默",
+   "source": "subagent"
+  },
+  "Thomas Rousseau": {
+   "zh": "托马斯·卢梭",
+   "source": "subagent"
+  },
+  "Hakim Dongopandji": {
+   "zh": "哈基姆·东戈潘吉",
+   "source": "subagent"
+  },
+  "Hicham Boudaoui": {
+   "zh": "希沙姆·布达维",
+   "source": "subagent"
+  },
+  "Yéhvann Diouf": {
+   "zh": "耶万·迪乌夫",
+   "source": "subagent"
+  },
+  "Alidu Seidu": {
+   "zh": "阿利杜·塞杜",
+   "source": "subagent"
+  },
+  "Djibril Coulibaly": {
+   "zh": "吉布里尔·库利巴利",
+   "source": "subagent"
+  },
+  "Gauthier Hein": {
+   "zh": "戈蒂埃·海因",
+   "source": "subagent"
+  },
+  "Youssouf Ndayishimiye": {
+   "zh": "优素福·恩达伊希米耶",
+   "source": "subagent"
+  },
+  "Salis Abdul Samed": {
+   "zh": "萨利斯·阿卜杜勒·萨米德",
+   "source": "subagent"
+  },
+  "Nathan N'Goumou": {
+   "zh": "纳坦·恩古穆",
+   "source": "subagent"
+  },
+  "Everton": {
+   "zh": "埃弗顿",
+   "source": "subagent"
+  },
+  "Isak Jansson": {
+   "zh": "伊萨克·扬松",
+   "source": "subagent"
+  },
+  "Niels Nkounkou": {
+   "zh": "尼尔斯·恩孔库",
+   "source": "subagent"
+  },
+  "Mohamed Abdelmonem": {
+   "zh": "穆罕默德·阿卜杜勒莫内姆",
+   "source": "subagent"
+  },
+  "Morgan Sanson": {
+   "zh": "摩根·桑松",
+   "source": "subagent"
+  },
+  "Ali Abdi": {
+   "zh": "阿里·阿卜迪",
+   "source": "subagent"
+  },
+  "Zoumana Diallo": {
+   "zh": "祖马纳·迪亚洛",
+   "source": "subagent"
+  },
+  "Axel Witsel": {
+   "zh": "阿克塞尔·维特塞尔",
+   "source": "subagent"
+  },
+  "Hamza Koutoune": {
+   "zh": "哈姆扎·库图内",
+   "source": "subagent"
+  },
+  "Issiaga Camara": {
+   "zh": "伊西亚加·卡马拉",
+   "source": "subagent"
+  },
+  "Teddy Boulhendi": {
+   "zh": "泰迪·布尔亨迪",
+   "source": "subagent"
+  },
+  "Martin Ponsot": {
+   "zh": "马丁·蓬索",
+   "source": "subagent"
+  },
+  "Xavier Mandza": {
+   "zh": "泽维尔·曼扎",
+   "source": "subagent"
+  },
+  "Nassim Laarej": {
+   "zh": "纳西姆·拉雷杰",
+   "source": "subagent"
+  },
+  "Aboulaye Camara": {
+   "zh": "阿布杜拉耶·卡马拉",
+   "source": "subagent"
+  },
+  "Djelan Morana": {
+   "zh": "杰兰·莫拉纳",
+   "source": "subagent"
+  },
+  "Oscar Højlund": {
+   "zh": "奥斯卡·霍伊伦德",
+   "source": "subagent"
+  },
+  "Noah Atubolu": {
+   "zh": "诺亚·阿图博卢",
+   "source": "subagent"
+  },
+  "Raphael Onyedika": {
+   "zh": "拉斐尔·奥涅迪卡",
+   "source": "subagent"
+  },
+  "Farès Chaïbi": {
+   "zh": "法雷斯·沙伊比",
+   "source": "subagent"
+  },
+  "Noël Aséko": {
+   "zh": "诺埃尔·阿塞科",
+   "source": "subagent"
+  },
+  "Ritsu Doan": {
+   "zh": "堂安律",
+   "source": "subagent"
+  },
+  "Ansgar Knauff": {
+   "zh": "安斯加尔·克瑙夫",
+   "source": "subagent"
+  },
+  "Ayoube Amaimouni-Echghouyab": {
+   "zh": "阿尤布·阿迈穆尼-埃奇古亚布",
+   "source": "subagent"
+  },
+  "Lilian Brassier": {
+   "zh": "利利安·布拉西耶",
+   "source": "subagent"
+  },
+  "Robin Koch": {
+   "zh": "罗宾·科赫",
+   "source": "subagent"
+  },
+  "Elias Baum": {
+   "zh": "埃利亚斯·鲍姆",
+   "source": "subagent"
+  },
+  "Keita Kosugi": {
+   "zh": "小杉启太",
+   "source": "subagent"
+  },
+  "Love Arrhov": {
+   "zh": "卢韦·阿霍夫",
+   "source": "subagent"
+  },
+  "Malik Pimpong": {
+   "zh": "马利克·平蓬",
+   "source": "subagent"
+  },
+  "Kauã": {
+   "zh": "卡万",
+   "source": "subagent"
+  },
+  "Mario Götze": {
+   "zh": "马里奥·格策",
+   "source": "subagent"
+  },
+  "Jens Grahl": {
+   "zh": "延斯·格拉尔",
+   "source": "subagent"
+  },
+  "Timothy Chandler": {
+   "zh": "蒂莫西·钱德勒",
+   "source": "subagent"
+  },
+  "Jeremiaha Maluze": {
+   "zh": "杰里迈亚·马卢泽",
+   "source": "subagent"
+  },
+  "Eliezer Mayenda": {
+   "zh": "埃利埃泽·马延达",
+   "source": "subagent"
+  },
+  "Quentin Merlin": {
+   "zh": "康坦·梅兰",
+   "source": "subagent"
+  },
+  "Sebastian Szymański": {
+   "zh": "塞巴斯蒂安·希曼斯基",
+   "source": "subagent"
+  },
+  "Anthony Rouault": {
+   "zh": "安东尼·鲁奥",
+   "source": "subagent"
+  },
+  "Mahamadou Nagida": {
+   "zh": "马哈马杜·纳吉达",
+   "source": "subagent"
+  },
+  "Mousa Al Tamari": {
+   "zh": "穆萨·塔马里",
+   "source": "subagent"
+  },
+  "Issa Soumaré": {
+   "zh": "伊萨·苏马雷",
+   "source": "subagent"
+  },
+  "Gonçalo Oliveira": {
+   "zh": "贡萨洛·奥利维拉",
+   "source": "subagent"
+  },
+  "Valentin Rongier": {
+   "zh": "瓦伦丁·龙吉耶",
+   "source": "subagent"
+  },
+  "Ludovic Blas": {
+   "zh": "吕多维克·布拉斯",
+   "source": "subagent"
+  },
+  "Bryan Reynolds": {
+   "zh": "布赖恩·雷诺兹",
+   "source": "subagent"
+  },
+  "Przemysław Frankowski": {
+   "zh": "普热梅斯瓦夫·弗兰科夫斯基",
+   "source": "subagent"
+  },
+  "Arnaud Nordin": {
+   "zh": "阿尔诺·诺尔丹",
+   "source": "subagent"
+  },
+  "Adrien Thomasson": {
+   "zh": "阿德里安·托马松",
+   "source": "subagent"
+  },
+  "Elías Legendre": {
+   "zh": "埃利亚斯·勒让德尔",
+   "source": "subagent"
+  },
+  "Nicolas Lemaître": {
+   "zh": "尼古拉·勒迈特",
+   "source": "subagent"
+  }
+ }
+}

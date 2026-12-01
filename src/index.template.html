@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#060a12">
+  <meta name="description" content="足球五大联赛 + 欧冠球队数据分析工具：2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段赛果、xG，积分榜、攻防象限、球队对比与联赛对比。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230b1220'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23b6f04a' stroke-width='1.4'/%3E%3Cpath d='M16 8l4 3-1.5 4.5h-5L12 11z' fill='%23b6f04a'/%3E%3Cpath d='M8.5 17l3 2-1 3.5M23.5 17l-3 2 1 3.5M13 26l1.5-4h3L19 26' fill='none' stroke='%23b6f04a' stroke-width='1.1'/%3E%3C/svg%3E">
+  <title>五大联赛 · 欧冠 · 球队数据分析</title>
+  <style>
+/*__STYLES__*/
+  </style>
+</head>
+<body>
+  <noscript>
+    <div class="noscript">这个数据分析工具需要启用 JavaScript 才能计算与渲染图表。</div>
+  </noscript>
+  <div class="backdrop" aria-hidden="true">
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <div class="pitch-lines"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" id="brand" href="#" aria-label="返回概览">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+            <circle cx="20" cy="20" r="17.5" stroke="currentColor" stroke-width="1.6" opacity=".85"/>
+            <path d="M20 6.5l6.5 4.7-2.5 7.6h-8l-2.5-7.6L20 6.5Z" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M7.5 17.5l4.2 3-1.6 5.1M32.5 17.5l-4.2 3 1.6 5.1M15 32l2-6h6l2 6" stroke="currentColor" stroke-width="1.2" opacity=".7"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>五大联赛 · 欧冠</strong><small>球队数据分析</small></span>
+      </a>
+
+      <nav class="league-tabs" id="leagueTabs" aria-label="联赛切换"></nav>
+
+      <div class="topbar-actions">
+        <span class="season-chip" id="seasonChip">2026/27</span>
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="切换主题"></button>
+        <button type="button" class="icon-btn" id="infoBtn" aria-label="数据说明" title="数据与指标说明">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="league-head">
+      <div class="league-title">
+        <span class="league-dot" id="leagueDot" aria-hidden="true"></span>
+        <div>
+          <h1 id="leagueName">英超</h1>
+          <p id="leagueSub">Premier League · 英格兰</p>
+        </div>
+      </div>
+      <div class="league-meta" id="leagueMeta"></div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="联赛关键指标"></section>
+
+    <div class="view-tabs">
+      <nav class="tabs" id="viewTabs" role="tablist" aria-label="视图切换">
+        <button type="button" class="tab active" data-tab="overview" role="tab" aria-selected="true">概览</button>
+        <button type="button" class="tab" data-tab="table" role="tab" aria-selected="false">积分榜</button>
+        <button type="button" class="tab" data-tab="compare" role="tab" aria-selected="false">球队对比</button>
+        <button type="button" class="tab" data-tab="players" role="tab" aria-selected="false">球员榜</button>
+        <button type="button" class="tab" data-tab="matches" role="tab" aria-selected="false">赛果</button>
+        <button type="button" class="tab" data-tab="leagues" role="tab" aria-selected="false">联赛对比</button>
+      </nav>
+      <span class="tabs-hint">2026/27 · 五大联赛 + 欧冠</span>
+    </div>
+
+    <section class="panel" id="panel-overview" role="tabpanel" aria-label="概览">
+      <div class="overview-grid">
+        <article class="card scatter-card">
+          <header class="card-head">
+            <div>
+              <h2>攻防象限</h2>
+              <p id="scatterSub">横轴场均进球，纵轴场均失球（越靠上防守越好）；圆点大小 = 积分，点击查看详情</p>
+            </div>
+            <div class="chart-head-tools">
+              <div class="segmented" id="scatterToggle" role="group" aria-label="坐标指标切换">
+                <button type="button" class="seg-btn active" data-metric="goals">进球</button>
+                <button type="button" class="seg-btn" data-metric="xg">xG</button>
+              </div>
+              <span class="soft-badge">SCATTER</span>
+            </div>
+          </header>
+          <div class="chart-wrap" id="scatterChart"></div>
+          <div class="chart-legend" id="scatterLegend">
+            <span><i class="legend-dot lime"></i>前四</span>
+            <span><i class="legend-dot sky"></i>5–6 名</span>
+            <span><i class="legend-dot grey"></i>中游</span>
+            <span><i class="legend-dot red"></i>末三</span>
+            <span class="legend-note">虚线为联赛平均</span>
+          </div>
+        </article>
+
+        <article class="card bars-card">
+          <header class="card-head">
+            <div>
+              <h2>攻防榜</h2>
+              <p>联赛前十 · 点击查看球队</p>
+            </div>
+            <div class="segmented" id="barToggle" role="group" aria-label="攻防榜切换">
+              <button type="button" class="seg-btn active" data-mode="attack">进攻</button>
+              <button type="button" class="seg-btn" data-mode="defense">防守</button>
+            </div>
+          </header>
+          <div class="bar-chart" id="barChart"></div>
+        </article>
+      </div>
+
+      <div class="overview-grid lower">
+        <article class="card podium-card" id="podiumCard"></article>
+        <article class="card insight-card" id="insightCard"></article>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-table" role="tabpanel" aria-label="积分榜" hidden>
+      <article class="card table-card">
+        <div class="table-toolbar">
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+            <input type="search" id="teamSearch" placeholder="搜索球队：中文 / 英文 / 缩写" autocomplete="off" aria-label="搜索球队">
+          </label>
+          <div class="toolbar-right">
+            <span class="muted small" id="tableHint">点击表头排序 · 点击球队查看详情</span>
+            <button type="button" class="btn ghost small" id="exportBtn">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.5 10.5 12 15l4.5-4.5M4 20h16"/></svg>
+              导出 CSV
+            </button>
+          </div>
+        </div>
+        <div class="table-scroll" id="standingsWrap"></div>
+        <div class="table-foot" id="tableLegend"></div>
+      </article>
+    </section>
+
+    <section class="panel" id="panel-compare" role="tabpanel" aria-label="球队对比" hidden>
+      <article class="card compare-card">
+        <header class="card-head compare-head">
+          <div>
+            <h2>球队对比</h2>
+            <p>同联赛最多 4 队 · 雷达图为六维能力百分位</p>
+          </div>
+          <div class="compare-controls">
+            <select id="compareSelect" aria-label="选择要添加的球队"></select>
+            <button type="button" class="btn primary small" id="compareAdd">添加</button>
+            <button type="button" class="btn ghost small" id="compareClear">清空</button>
+          </div>
+        </header>
+        <div class="compare-chips" id="compareChips"></div>
+        <div class="compare-grid">
+          <div class="chart-wrap radar-wrap" id="radarChart"></div>
+          <div class="table-scroll compare-table-wrap" id="compareTable"></div>
+        </div>
+
+        <section class="prediction-card" aria-label="胜平负概率预测">
+          <div class="prediction-head">
+            <div>
+              <span class="modal-kicker">MATCH PREDICTION</span>
+              <h3>胜平负预测</h3>
+              <p>基于双方联赛内攻防与 xG 的泊松模型，仅供分析参考，不构成投注建议</p>
+            </div>
+            <div class="prediction-picker">
+              <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
+              <button type="button" class="btn ghost small predict-swap" id="predictSwap" title="交换主客队" aria-label="交换主客队">⇄</button>
+              <label>客队<select id="predictAway" aria-label="选择预测客队"></select></label>
+            </div>
+          </div>
+          <div class="prediction-probs">
+            <div class="pred-side pred-home"><b id="predictHomePct">—</b><span>主胜</span></div>
+            <div class="pred-side pred-draw"><b id="predictDrawPct">—</b><span>平局</span></div>
+            <div class="pred-side pred-away"><b id="predictAwayPct">—</b><span>客胜</span></div>
+          </div>
+          <div class="prediction-bar" id="predictBar" aria-hidden="true">
+            <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
+          </div>
+          <div class="prediction-meta" id="predictMeta"></div>
+        </section>
+        <p class="compare-note" id="compareNote"></p>
+      </article>
+    </section>
+
+    <section class="panel" id="panel-players" role="tabpanel" aria-label="球员榜" hidden>
+      <div class="players-head">
+        <span class="modal-kicker">PLAYERS</span>
+        <h2>球员榜</h2>
+        <p id="playersSub">2026/27 · 进球 / 助攻 Top 10</p>
+      </div>
+      <div class="players-grid">
+        <article class="card player-card">
+          <header class="card-head">
+            <div><h2>射手榜</h2><p>联赛进球前 10</p></div>
+            <span class="soft-badge">GOALS</span>
+          </header>
+          <div class="player-list" id="scorersList"></div>
+        </article>
+        <article class="card player-card">
+          <header class="card-head">
+            <div><h2>助攻榜</h2><p>联赛助攻前 10</p></div>
+            <span class="soft-badge">ASSISTS</span>
+          </header>
+          <div class="player-list" id="assistsList"></div>
+        </article>
+      </div>
+      <p class="player-note">球员中文名为机器音译，英文原名保留；球队名称已中文化。数据来自 ESPN，仅统计联赛。球员榜与球队积分榜可能因数据源更新节奏存在少量时间差。</p>
+    </section>
+
+    <section class="panel" id="panel-matches" role="tabpanel" aria-label="赛果" hidden>
+      <article class="card matches-card">
+        <header class="card-head matches-head">
+          <div>
+            <h2>赛果浏览</h2>
+            <p>按月份与球队筛选 · 点击队名查看详情</p>
+          </div>
+          <div class="matches-controls">
+            <select id="monthSelect" aria-label="选择月份"></select>
+            <select id="matchTeamSelect" aria-label="选择球队"></select>
+            <span class="soft-badge" id="matchCount"></span>
+          </div>
+        </header>
+        <div id="matchesList"></div>
+      </article>
+    </section>
+
+    <section class="panel" id="panel-leagues" role="tabpanel" aria-label="联赛对比" hidden>
+      <div class="leagues-head">
+        <span class="modal-kicker">CROSS-LEAGUE</span>
+        <h2>五大联赛 + 欧冠横向对比</h2>
+        <p>当前查看：<b id="leagueCurrent">英超</b> · 2026/27 赛季 · 数据截至 2026-11-29</p>
+      </div>
+
+      <div class="league-cards" id="leagueCards"></div>
+
+      <div class="overview-grid">
+        <article class="card">
+          <header class="card-head"><div><h2>场均进球</h2><p>联赛总进球 ÷ 总场次</p></div><span class="soft-badge">GOALS</span></header>
+          <div id="leagueBarsGoals"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><div><h2>大 2.5 球占比</h2><p>比赛总进球大于 2.5 的比例</p></div><span class="soft-badge">STYLE</span></header>
+          <div id="leagueBarsStyle"></div>
+        </article>
+      </div>
+
+      <div class="league-bottom">
+        <article class="card table-card">
+          <header class="card-head"><div><h2>联赛指标总表</h2><p>点击行切换联赛</p></div><span class="soft-badge">TABLE</span></header>
+          <div class="table-scroll" id="leagueTableWrap"></div>
+        </article>
+        <article class="card insight-card">
+          <header class="card-head"><div><h2>风格观察</h2><p>自动生成</p></div><span class="soft-badge">NOTES</span></header>
+          <div class="league-insight" id="leagueInsight"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div>
+      <p>数据：<a href="https://www.football-data.co.uk/" target="_blank" rel="noopener noreferrer">football-data.co.uk</a> · 欧冠：<a href="https://www.fotmob.com/" target="_blank" rel="noopener noreferrer">FotMob</a> · <span id="footSeason">2026/27</span> 赛季 · <span id="footStatus">进行中</span> · 截至 <span id="footAsOf">2026-11-30</span></p>
+      <p>纯前端离线运行，全部指标由赛果与 xG 计算 · 生成于 2026-12-01</p>
+    </div>
+    <div class="foot-mark">FOOTBALL ANALYTICS <span>·</span> FIVE LEAGUES + UCL</div>
+  </footer>
+
+  <div id="drawerRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+/*__DATA__*/
+  </script>
+  <script>
+/*__UTIL__*/
+  </script>
+  <script>
+/*__ANALYTICS__*/
+  </script>
+  <script>
+/*__CHARTS__*/
+  </script>
+  <script>
+/*__APP__*/
+  </script>
+</body>
+</html>

@@ -1,0 +1,502 @@
+"""Build src/data.js from football-data.co.uk 2026/27 CSVs + FotMob UCL JSON.
+
+Raw files live in data/raw/2026-27/{PL,PD,SA,BL1,FL1}.csv and ucl.json.
+Usage: python src/build_data.py
+"""
+import csv
+import datetime as dt
+import json
+import os
+import sys
+
+sys.stdout.reconfigure(encoding='utf-8')
+
+RAW_DIR = 'data/raw/2026-27'
+OUT_DIR = 'src'
+SEASON = '2026/27'
+
+LEAGUES = [
+    ('PL', '英超', 'Premier League', '英格兰', '#a78bfa'),
+    ('PD', '西甲', 'La Liga', '西班牙', '#fb7185'),
+    ('SA', '意甲', 'Serie A', '意大利', '#38bdf8'),
+    ('BL1', '德甲', 'Bundesliga', '德国', '#facc15'),
+    ('FL1', '法甲', 'Ligue 1', '法国', '#f472b6'),
+]
+
+# football-data.co.uk club name -> (Chinese name, 3-letter code)
+CN = {
+    # Premier League
+    'Arsenal': ('阿森纳', 'ARS'),    'Aston Villa': ('阿斯顿维拉', 'AVL'),
+    'Bournemouth': ('伯恩茅斯', 'BOU'),
+    'Brentford': ('布伦特福德', 'BRE'),
+    'Brighton': ('布莱顿', 'BHA'),
+    'Chelsea': ('切尔西', 'CHE'),
+    'Coventry': ('考文垂', 'COV'),
+    'Crystal Palace': ('水晶宫', 'CRY'),
+    'Everton': ('埃弗顿', 'EVE'),
+    'Fulham': ('富勒姆', 'FUL'),
+    'Hull': ('赫尔城', 'HUL'),
+    'Ipswich': ('伊普斯维奇', 'IPS'),
+    'Leeds': ('利兹联', 'LEE'),
+    'Liverpool': ('利物浦', 'LIV'),
+    'Man City': ('曼城', 'MCI'),
+    'Man United': ('曼联', 'MUN'),
+    'Newcastle': ('纽卡斯尔联', 'NEW'),
+    "Nott'm Forest": ('诺丁汉森林', 'NFO'),
+    'Sunderland': ('桑德兰', 'SUN'),
+    'Tottenham': ('托特纳姆热刺', 'TOT'),
+    # La Liga
+    'Alaves': ('阿拉维斯', 'ALA'),
+    'Ath Bilbao': ('毕尔巴鄂竞技', 'ATH'),
+    'Ath Madrid': ('马德里竞技', 'ATM'),
+    'Barcelona': ('巴塞罗那', 'BAR'),
+    'Betis': ('皇家贝蒂斯', 'BET'),
+    'Celta': ('塞尔塔', 'CEL'),
+    'Elche': ('埃尔切', 'ELC'),
+    'Espanol': ('西班牙人', 'ESP'),
+    'Getafe': ('赫塔菲', 'GET'),
+    'La Coruna': ('拉科鲁尼亚', 'DEP'),
+    'Levante': ('莱万特', 'LEV'),
+    'Malaga': ('马拉加', 'MAL'),
+    'Osasuna': ('奥萨苏纳', 'OSA'),
+    'Real Madrid': ('皇家马德里', 'RMA'),
+    'Santander': ('桑坦德竞技', 'RAC'),
+    'Sevilla': ('塞维利亚', 'SEV'),
+    'Sociedad': ('皇家社会', 'RSO'),
+    'Valencia': ('瓦伦西亚', 'VAL'),
+    'Vallecano': ('巴列卡诺', 'RAY'),
+    'Villarreal': ('比利亚雷亚尔', 'VIL'),
+    # Serie A
+    'Atalanta': ('亚特兰大', 'ATA'),
+    'Bologna': ('博洛尼亚', 'BOL'),
+    'Cagliari': ('卡利亚里', 'CAG'),
+    'Como': ('科莫', 'COM'),
+    'Fiorentina': ('佛罗伦萨', 'FIO'),
+    'Frosinone': ('弗罗西诺内', 'FRO'),
+    'Genoa': ('热那亚', 'GEN'),
+    'Inter': ('国际米兰', 'INT'),
+    'Juventus': ('尤文图斯', 'JUV'),
+    'Lazio': ('拉齐奥', 'LAZ'),
+    'Lecce': ('莱切', 'LEC'),
+    'Milan': ('AC米兰', 'MIL'),
+    'Monza': ('蒙扎', 'MON'),
+    'Napoli': ('那不勒斯', 'NAP'),
+    'Parma': ('帕尔马', 'PAR'),
+    'Roma': ('罗马', 'ROM'),
+    'Sassuolo': ('萨索洛', 'SAS'),
+    'Torino': ('都灵', 'TOR'),
+    'Udinese': ('乌迪内斯', 'UDI'),
+    'Venezia': ('威尼斯', 'VEN'),
+    # Bundesliga
+    'Augsburg': ('奥格斯堡', 'FCA'),
+    'Bayern Munich': ('拜仁慕尼黑', 'FCB'),
+    'Dortmund': ('多特蒙德', 'BVB'),
+    'Ein Frankfurt': ('法兰克福', 'SGE'),
+    'Elversberg': ('埃尔弗斯贝格', 'ELV'),
+    'FC Koln': ('科隆', 'KOE'),
+    'Freiburg': ('弗赖堡', 'SCF'),
+    'Hamburg': ('汉堡', 'HSV'),
+    'Hoffenheim': ('霍芬海姆', 'TSG'),
+    'Leverkusen': ('勒沃库森', 'B04'),
+    "M'gladbach": ('门兴格拉德巴赫', 'BMG'),
+    'Mainz': ('美因茨', 'MAI'),
+    'Paderborn': ('帕德博恩', 'PAD'),
+    'RB Leipzig': ('RB莱比锡', 'RBL'),
+    'Schalke 04': ('沙尔克04', 'S04'),
+    'Stuttgart': ('斯图加特', 'VFB'),
+    'Union Berlin': ('柏林联合', 'UNB'),
+    'Werder Bremen': ('云达不莱梅', 'SVW'),
+    # Ligue 1
+    'Angers': ('昂热', 'ANG'),
+    'Auxerre': ('欧塞尔', 'AUX'),
+    'Brest': ('布雷斯特', 'SB29'),
+    'Le Havre': ('勒阿弗尔', 'HAC'),
+    'Le Mans': ('勒芒', 'LEM'),
+    'Lens': ('朗斯', 'RCL'),
+    'Lille': ('里尔', 'LIL'),
+    'Lorient': ('洛里昂', 'LOR'),
+    'Lyon': ('里昂', 'OL'),
+    'Marseille': ('马赛', 'OM'),
+    'Monaco': ('摩纳哥', 'ASM'),
+    'Nice': ('尼斯', 'NIC'),
+    'Paris FC': ('巴黎FC', 'PFC'),
+    'Paris SG': ('巴黎圣日耳曼', 'PSG'),
+    'Rennes': ('雷恩', 'SRFC'),
+    'Strasbourg': ('斯特拉斯堡', 'STR'),
+    'Toulouse': ('图卢兹', 'TFC'),
+    'Troyes': ('特鲁瓦', 'TRO'),
+}
+
+
+PLAYER_TEAM_ZH = {
+    'Man City': '曼城', 'Arsenal': '阿森纳', 'Aston Villa': '阿斯顿维拉',
+    'Bournemouth': '伯恩茅斯', 'Brentford': '布伦特福德', 'Brighton': '布莱顿',
+    'Chelsea': '切尔西', 'Everton': '埃弗顿', 'Hull': '赫尔城', 'Leeds': '利兹联',
+    'Liverpool': '利物浦', 'Alavés': '阿拉维斯', 'Athletic': '毕尔巴鄂竞技',
+    'Barcelona': '巴塞罗那', 'Elche': '埃尔切', 'Espanyol': '西班牙人',
+    'Osasuna': '奥萨苏纳', 'Racing': '桑坦德竞技', 'Rayo': '巴列卡诺',
+    'Real Madrid': '皇家马德里', 'Villarreal': '比利亚雷亚尔', 'Málaga': '马拉加',
+    'AS Roma': '罗马', 'Atalanta': '亚特兰大', 'Bologna': '博洛尼亚',
+    'Como': '科莫', 'Frosinone': '弗罗西诺内', 'Genoa': '热那亚',
+    'Inter Milan': '国际米兰', 'Lazio': '拉齐奥', 'Milan': 'AC米兰', 'Monza': '蒙扎',
+    'Augsburg': '奥格斯堡', 'Bayern': '拜仁慕尼黑', 'Bremen': '云达不莱梅',
+    'Dortmund': '多特蒙德', 'Frankfurt': '法兰克福', 'Freiburg': '弗赖堡',
+    'Hamburg': '汉堡', 'Leverkusen': '勒沃库森', 'Mainz': '美因茨',
+    'RB Leipzig': 'RB莱比锡', 'Auxerre': '欧塞尔', 'Brest': '布雷斯特',
+    'Le Mans': '勒芒', 'Lens': '朗斯', 'Lyon': '里昂', 'Marseille': '马赛',
+    'Nice': '尼斯', 'Paris FC': '巴黎FC', 'Rennes': '雷恩',
+    'Strasbourg': '斯特拉斯堡', 'Toulouse': '图卢兹',
+}
+
+# UEFA Champions League 2026/27 league-phase clubs (FotMob names).
+UCL_CN = {
+    'Real Madrid': ('皇家马德里', 'RMA'),
+    'Paris Saint-Germain': ('巴黎圣日耳曼', 'PSG'),
+    'Como': ('科莫', 'COM'),
+    'Barcelona': ('巴塞罗那', 'BAR'),
+    'Liverpool': ('利物浦', 'LIV'),
+    'Real Betis': ('皇家贝蒂斯', 'BET'),
+    'Arsenal': ('阿森纳', 'ARS'),
+    'Manchester City': ('曼城', 'MCI'),
+    'Sporting CP': ('葡萄牙体育', 'SCP'),
+    'Borussia Dortmund': ('多特蒙德', 'BVB'),
+    'Aston Villa': ('阿斯顿维拉', 'AVL'),
+    'Inter': ('国际米兰', 'INT'),
+    'Club Brugge': ('布鲁日', 'CLB'),
+    'Galatasaray': ('加拉塔萨雷', 'GAL'),
+    'Bayern München': ('拜仁慕尼黑', 'FCB'),
+    'Fenerbahçe': ('费内巴切', 'FEN'),
+    'VfB Stuttgart': ('斯图加特', 'VFB'),
+    'Atlético Madrid': ('马德里竞技', 'ATM'),
+    'Manchester United': ('曼联', 'MUN'),
+    'Bodø/Glimt': ('博多格林特', 'BOD'),
+    'LASK': ('林茨', 'LAS'),
+    'FC Porto': ('波尔图', 'POR'),
+    'RB Leipzig': ('RB莱比锡', 'RBL'),
+    'Villarreal': ('比利亚雷亚尔', 'VIL'),
+    'Roma': ('罗马', 'ROM'),
+    'Shakhtar Donetsk': ('顿涅茨克矿工', 'SHK'),
+    'Viking': ('维京', 'VIK'),
+    'Napoli': ('那不勒斯', 'NAP'),
+    'Lille': ('里尔', 'LIL'),
+    'PSV Eindhoven': ('埃因霍温', 'PSV'),
+    'AEK Athens': ('雅典AEK', 'AEK'),
+    'Feyenoord': ('费耶诺德', 'FEY'),
+    'Sabah FK': ('萨巴赫', 'SAB'),
+    'Lens': ('朗斯', 'LEN'),
+    'Slavia Prague': ('布拉格斯拉维亚', 'SLA'),
+    'Slovan Bratislava': ('布拉迪斯拉发斯洛万', 'SLV'),
+}
+
+
+def domestic_zones(n):
+    return [
+        {'tier': 'ucl', 'from': 1, 'to': 4, 'short': '前四', 'label': '欧冠区（前四）'},
+        {'tier': 'euro', 'from': 5, 'to': 6, 'short': '5–6', 'label': '欧战区（5–6）'},
+        {'tier': 'rel', 'from': max(7, n - 2), 'to': n, 'short': '末 3', 'label': '降级/附加赛区（末 3）'},
+    ]
+
+
+UCL_ZONES = [
+    {'tier': 'ucl', 'from': 1, 'to': 8, 'short': '前 8', 'label': '直通 16 强（前 8）'},
+    {'tier': 'euro', 'from': 9, 'to': 24, 'short': '9–24', 'label': '附加赛区（9–24）'},
+    {'tier': 'rel', 'from': 25, 'to': 36, 'short': '25–36', 'label': '出局区（25–36）'},
+]
+
+
+def parse_date(value):
+    value = (value or '').strip()
+    for fmt in ('%d/%m/%Y', '%d/%m/%y'):
+        try:
+            return dt.datetime.strptime(value, fmt).date()
+        except ValueError:
+            continue
+    raise ValueError(f'Unrecognised date: {value!r}')
+
+
+def parse_float(value):
+    value = (value or '').strip()
+    if not value:
+        return None
+    try:
+        return round(float(value), 3)
+    except ValueError:
+        return None
+
+
+def prepare_squad(squad):
+    """Annotate players with a transparent key-player flag and rebuild injuries."""
+    players = squad.get('players') or []
+    ordered = sorted(
+        players,
+        key=lambda p: (-float(p.get('marketValue') or 0), p.get('name') or ''),
+    )
+    for index, player in enumerate(ordered, 1):
+        value = float(player.get('marketValue') or 0)
+        is_key = value > 0 and (index <= 3 or value >= 30_000_000)
+        player['key'] = bool(is_key)
+        if is_key:
+            if index <= 3 and value >= 30_000_000:
+                player['keyReason'] = f'队内身价第 {index} · €{value / 1_000_000:.1f}m'
+            elif index <= 3:
+                player['keyReason'] = f'队内身价第 {index}'
+            else:
+                player['keyReason'] = f'身价 €{value / 1_000_000:.1f}m'
+        else:
+            player['keyReason'] = ''
+    # Rebuild from the same player objects so the flag is present everywhere.
+    squad['injuries'] = [p for p in players if p.get('status')]
+    squad['keyInjuries'] = sum(1 for p in squad['injuries'] if p.get('key'))
+    return squad
+
+
+def main():
+    out_leagues = []
+    total_matches = 0
+    all_dates = []
+    missing_xg = 0
+    players_path = os.path.join(RAW_DIR, 'players.json')
+    player_data = {'leagues': {}}
+    if os.path.exists(players_path):
+        with open(players_path, encoding='utf-8') as fh:
+            player_data = json.load(fh)
+    squads_path = os.path.join(RAW_DIR, 'squads.json')
+    squad_data = {'teams': {}}
+    if os.path.exists(squads_path):
+        with open(squads_path, encoding='utf-8') as fh:
+            squad_data = json.load(fh)
+    names_path = os.path.join(RAW_DIR, 'player_names_zh.json')
+    name_map = {}
+    name_source = 'MyMemory'
+    if os.path.exists(names_path):
+        with open(names_path, encoding='utf-8') as fh:
+            name_payload = json.load(fh)
+            name_map = name_payload.get('names') or {}
+            name_source = name_payload.get('source') or 'MyMemory'
+
+    for lid, name, name_en, country, color in LEAGUES:
+        path = os.path.join(RAW_DIR, f'{lid}.csv')
+        if not os.path.exists(path):
+            raise SystemExit(f'Missing raw file: {path} (run python src/fetch_data.py)')
+
+        with open(path, encoding='utf-8-sig', newline='') as fh:
+            rows = list(csv.DictReader(fh))
+        if not rows:
+            raise SystemExit(f'No rows in {path}')
+
+        records = []
+        for row in rows:
+            home_en = row['HomeTeam'].strip()
+            away_en = row['AwayTeam'].strip()
+            if home_en not in CN or away_en not in CN:
+                raise SystemExit(f'Unmapped club in {lid}: {home_en!r} / {away_en!r}')
+            date = parse_date(row['Date'])
+            hg = int(row['FTHG'])
+            ag = int(row['FTAG'])
+            hxg = parse_float(row.get('HxG'))
+            axg = parse_float(row.get('AxG'))
+            if hxg is None or axg is None:
+                missing_xg += 1
+            records.append({
+                'date': date.isoformat(),
+                'home': home_en,
+                'away': away_en,
+                'hg': hg,
+                'ag': ag,
+                'hxg': hxg,
+                'axg': axg,
+            })
+
+        records.sort(key=lambda r: (r['date'], r['home'], r['away']))
+        team_names = sorted({r['home'] for r in records} | {r['away'] for r in records})
+        expected = 18 if lid in ('BL1', 'FL1') else 20
+        if len(team_names) != expected:
+            raise SystemExit(f'{lid}: expected {expected} teams, found {len(team_names)}')
+
+        teams = []
+        for en in team_names:
+            zh, code = CN[en]
+            team = {'id': code.lower(), 'name': zh, 'en': en, 'code': code}
+            squad = (squad_data.get('teams') or {}).get(code)
+            if squad:
+                for player in squad.get('players') or []:
+                    translated = name_map.get(player.get('name') or '')
+                    player['nameZh'] = translated.get('zh', '') if isinstance(translated, dict) else ''
+                team['squad'] = prepare_squad(squad)
+            teams.append(team)
+        idx = {t['en']: i for i, t in enumerate(teams)}
+
+        matches = []
+        for r in records:
+            matches.append([
+                r['date'],
+                idx[r['home']],
+                idx[r['away']],
+                r['hg'],
+                r['ag'],
+                r['hxg'],
+                r['axg'],
+            ])
+
+        counts = {i: 0 for i in range(len(teams))}
+        for _, h, a, *_ in matches:
+            counts[h] += 1
+            counts[a] += 1
+        print(f'{lid}: {len(teams)} teams, {len(matches)} matches, games/team {min(counts.values())}-{max(counts.values())}')
+
+        all_dates.extend(r['date'] for r in records)
+        total_matches += len(matches)
+        league_players = player_data.get('leagues', {}).get(lid) or {'goals': [], 'assists': []}
+        for group in ('goals', 'assists'):
+            for player in league_players.get(group, []):
+                player['teamZh'] = PLAYER_TEAM_ZH.get(player.get('team', ''), player.get('team', ''))
+                translated = name_map.get(player.get('name') or '')
+                player['nameZh'] = translated.get('zh', '') if isinstance(translated, dict) else ''
+        out_leagues.append({
+            'id': lid,
+            'name': name,
+            'nameEn': name_en,
+            'country': country,
+            'color': color,
+            'format': 'league',
+            'hasSquads': True,
+            'zones': domestic_zones(len(teams)),
+            'teams': teams,
+            'matches': matches,
+            'players': league_players,
+        })
+
+    # UEFA Champions League 2026/27 league phase (FotMob, 36 teams / 8 rounds).
+    ucl_path = os.path.join(RAW_DIR, 'ucl.json')
+    ucl_data = {}
+    if os.path.exists(ucl_path):
+        with open(ucl_path, encoding='utf-8') as fh:
+            ucl_data = json.load(fh)
+        ucl_teams = []
+        for row in ucl_data.get('table') or []:
+            en = row['name']
+            if en not in UCL_CN:
+                raise SystemExit(f'UCL: unmapped club {en!r}')
+            zh, code = UCL_CN[en]
+            ucl_teams.append({
+                'id': code.lower(),
+                'name': zh,
+                'en': en,
+                'code': code,
+                'uclId': row.get('id'),
+            })
+        ucl_idx = {t['en']: i for i, t in enumerate(ucl_teams)}
+        ucl_matches = []
+        for m in ucl_data.get('matches') or []:
+            if m['home'] not in ucl_idx or m['away'] not in ucl_idx:
+                raise SystemExit(f"UCL: unmapped match {m['home']} / {m['away']}")
+            if m.get('hxg') is None or m.get('axg') is None:
+                missing_xg += 1
+            ucl_matches.append([
+                m['date'],
+                ucl_idx[m['home']],
+                ucl_idx[m['away']],
+                m['hg'],
+                m['ag'],
+                m.get('hxg'),
+                m.get('axg'),
+            ])
+        if len(ucl_teams) != 36:
+            raise SystemExit(f'UCL: expected 36 teams, found {len(ucl_teams)}')
+        if len(ucl_matches) != 90:
+            raise SystemExit(f'UCL: expected 90 finished matches, found {len(ucl_matches)}')
+        counts = {i: 0 for i in range(len(ucl_teams))}
+        for _, h, a, *_ in ucl_matches:
+            counts[h] += 1
+            counts[a] += 1
+        print(f"UCL: {len(ucl_teams)} teams, {len(ucl_matches)} matches, games/team {min(counts.values())}-{max(counts.values())}")
+        all_dates.extend(m[0] for m in ucl_matches)
+        total_matches += len(ucl_matches)
+        out_leagues.append({
+            'id': 'UCL',
+            'name': '欧冠',
+            'nameEn': 'UEFA Champions League',
+            'country': '欧洲',
+            'color': '#f59e0b',
+            'format': 'ucl',
+            'hasSquads': False,
+            'zones': UCL_ZONES,
+            'teams': ucl_teams,
+            'matches': ucl_matches,
+            'players': {'goals': [], 'assists': []},
+            'tableAsOf': ucl_data.get('asOf', ''),
+        })
+
+    as_of = max(all_dates) if all_dates else ''
+    bundle = {
+        'meta': {
+            'season': SEASON,
+            'title': '五大联赛 + 欧冠球队数据分析',
+            'generatedAt': '2026-12-01',
+            'asOf': as_of,
+            'status': '进行中',
+            'complete': False,
+            'source': 'football-data.co.uk',
+            'sourceUrl': 'https://www.football-data.co.uk/',
+            'license': 'Football-Data.co.uk · 个人使用免费',
+            'teamCount': sum(len(l['teams']) for l in out_leagues),
+            'matchCount': total_matches,
+            'resultCount': total_matches,
+            'xgMatches': total_matches - missing_xg,
+            'uclSource': ucl_data.get('source', 'FotMob'),
+            'uclSourceUrl': ucl_data.get('sourceUrl', 'https://www.fotmob.com/leagues/42/overview/champions-league'),
+            'uclAsOf': ucl_data.get('asOf', ''),
+            'uclTeamCount': len(ucl_data.get('table') or []),
+            'uclMatchCount': len(ucl_data.get('matches') or []),
+            'uclXgMissing': ucl_data.get('xgMissing', 0),
+            'uclFormat': '36 队联赛阶段 · 前 8 直通 16 强 · 9–24 附加赛 · 25–36 出局',
+            'playerSource': player_data.get('source', 'ESPN'),
+            'playerSourceUrl': player_data.get('sourceUrl', 'https://www.espn.com/soccer/'),
+            'playerAsOf': player_data.get('asOf', as_of),
+            'playerCount': sum(
+                len((player_data.get('leagues', {}).get(lid) or {}).get(group, []))
+                for lid, *_ in LEAGUES for group in ('goals', 'assists')
+            ),
+            'squadSource': squad_data.get('source', 'FotMob'),
+            'squadSourceUrl': squad_data.get('sourceUrl', 'https://www.fotmob.com/'),
+            'squadAsOf': squad_data.get('asOf', as_of),
+            'squadTeamCount': len(squad_data.get('teams') or {}),
+            'squadPlayerCount': sum(len(t.get('players') or []) for t in (squad_data.get('teams') or {}).values()),
+            'injuryCount': sum(len(t.get('injuries') or []) for t in (squad_data.get('teams') or {}).values()),
+            'keyInjuryCount': sum(
+                (team.get('squad') or {}).get('keyInjuries', 0)
+                for league in out_leagues for team in league['teams']
+            ),
+            'nameSource': name_source,
+            'nameTranslatedCount': len(name_map),
+            'notes': [
+                f'2026/27 赛季进行中，数据截至 {as_of}。',
+                '原始数据含比分、xG、射门、角球、犯规、红黄牌等；不含控球率、传球等事件数据。',
+                '各队场次可能因延期/补赛而不同，积分榜为当前积分榜；同分按积分、净胜球、进球数排序。',
+                '球员榜来自 ESPN 公开数据，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名。',
+                '欧冠采用 36 队联赛阶段：前 8 直通 16 强，9–24 进入附加赛，25–36 出局；数据来自 FotMob，含赛后 xG。',
+                '欧冠暂未接入球员榜与阵容/伤停；球队详情中的阵容/伤停仅适用于五大联赛球队。',
+                '阵容与伤停来自 FotMob，按球队赛季阵容整理；伤停状态以数据源标注为准，可能未覆盖全部停赛。',
+                '关键球员定义：队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；仅用于伤停重要性提示。',
+                '球员中文名为 MyMemory 机器音译，英文原名保留；个别非标准译名以原文为准。',
+                '数据来源 football-data.co.uk，面向个人使用免费；请勿用于商业产品或自动化数据训练。',
+            ],
+        },
+        'leagues': out_leagues,
+    }
+
+    os.makedirs(OUT_DIR, exist_ok=True)
+    target = os.path.join(OUT_DIR, 'data.js')
+    with open(target, 'w', encoding='utf-8') as fh:
+        fh.write('/* Generated by src/build_data.py — source: football-data.co.uk (2026/27). */\n')
+        fh.write('window.FOOTBALL_DATA = ')
+        json.dump(bundle, fh, ensure_ascii=False, separators=(',', ':'))
+        fh.write(';\n')
+
+    print('\nSummary:', json.dumps({k: v for k, v in bundle['meta'].items() if k != 'notes'}, ensure_ascii=False))
+    print('Matches with xG missing:', missing_xg)
+    print('Output size:', os.path.getsize(target), 'bytes')
+
+
+if __name__ == '__main__':
+    main()

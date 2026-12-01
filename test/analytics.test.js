@@ -1,0 +1,106 @@
+const fs = require('fs');
+const path = require('path');
+
+global.window = global;
+for (const file of ['src/data.js', 'src/util.js', 'src/analytics.js']) {
+  // eslint-disable-next-line no-eval
+  eval(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'));
+}
+
+const { FOOTBALL_DATA, Analytics } = global;
+const assert = (cond, message) => {
+  if (!cond) throw new Error('ASSERT FAILED: ' + message);
+};
+
+assert(FOOTBALL_DATA.meta.season === '2026/27', 'season is 2026/27');
+assert(FOOTBALL_DATA.meta.complete === false, 'season is in progress');
+assert(FOOTBALL_DATA.meta.teamCount === 132, '132 teams');
+assert(FOOTBALL_DATA.meta.matchCount >= 680, 'at least 680 matches');
+assert(FOOTBALL_DATA.meta.resultCount === FOOTBALL_DATA.meta.matchCount, 'all matches have results');
+assert(FOOTBALL_DATA.meta.xgMatches >= FOOTBALL_DATA.meta.matchCount - 5, 'xG coverage');
+assert(FOOTBALL_DATA.meta.playerCount === 100, '100 player leaderboard rows');
+assert(FOOTBALL_DATA.meta.squadTeamCount === 96, '96 team squads');
+assert(FOOTBALL_DATA.meta.squadPlayerCount > 2000, 'squad player count');
+assert(FOOTBALL_DATA.meta.injuryCount > 0, 'injury records');
+assert(FOOTBALL_DATA.meta.keyInjuryCount > 0, 'key injury records');
+assert(FOOTBALL_DATA.meta.nameTranslatedCount >= 2500, 'Chinese player names');
+assert(FOOTBALL_DATA.meta.uclTeamCount === 36, '36 Champions League teams');
+assert(FOOTBALL_DATA.meta.uclMatchCount === 90, '90 Champions League matches');
+assert(FOOTBALL_DATA.leagues.length === 6, 'six competitions');
+
+for (const league of FOOTBALL_DATA.leagues) {
+  const a = Analytics.analyzeLeague(league);
+  const s = a.summary;
+  console.log(league.name, '| leader:', s.champion.name, s.champion.pts, '| matches:', s.matchCount, '| goals:', s.goals, '| xG:', s.totalXg.toFixed(1));
+
+  assert(s.champion && s.champion.pts > 0, league.id + ' leader');
+  assert(s.matchCount >= 80 && s.matchCount <= 150, league.id + ' match count');
+  assert(s.missingCount === 0, league.id + ' no missing results');
+  assert(s.hasXg === true, league.id + ' complete xG coverage');
+  assert(s.avgXg > 0, league.id + ' avg xG');
+
+  const n = league.teams.length;
+  assert(a.teams.length === n, league.id + ' team count');
+  assert(a.teams.every((t) => t.p >= 1), league.id + ' every team played');
+  const playedCounts = a.teams.map((t) => t.p);
+  assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 15, league.id + ' played range');
+  assert(a.teams.reduce((sum, t) => sum + t.gf, 0) === a.teams.reduce((sum, t) => sum + t.ga, 0), league.id + ' goals balance');
+  assert(a.teams.reduce((sum, t) => sum + t.w, 0) === a.teams.reduce((sum, t) => sum + t.l, 0), league.id + ' wins/losses balance');
+  assert(a.teams.every((t) => t.pts === t.w * 3 + t.d), league.id + ' points formula');
+  assert(a.teams.every((t, i) => t.rank === i + 1), league.id + ' ranks');
+  assert(a.teams.every((t) => t.home.p + t.away.p === t.p), league.id + ' home/away split');
+  assert(a.teams.every((t) => t.home.gf + t.away.gf === t.gf), league.id + ' home/away goals');
+  assert(a.teams.every((t) => t.trend.length === t.p), league.id + ' trend length');
+  assert(a.teams.every((t) => t.form.length === Math.min(5, t.p)), league.id + ' form length');
+  assert(a.teams.every((t) => t.xgn === t.p && Number.isFinite(t.xg) && t.xg > 0), league.id + ' per-team xG coverage');
+  assert(a.teams.every((t) => Math.abs(t.xgd - (t.xg - t.xga)) < 1e-9), league.id + ' xG difference');
+  assert(a.teams.every((t) => Math.abs(t.finishing - (t.gf - t.xg)) < 1e-9), league.id + ' finishing');
+  assert(a.teams.every((t) => t.radar.attack >= 0 && t.radar.attack <= 100), league.id + ' radar');
+  assert(a.teams.every((t) => Number.isFinite(t.adv.avgOppPts)), league.id + ' schedule strength');
+  assert(a.teams.every((t) => Number.isFinite(t.adv.volatility)), league.id + ' volatility');
+  assert(a.tableMetrics.some((m) => m.key === 'xgpg'), league.id + ' xG metrics');
+  if (league.hasSquads !== false) {
+    assert(league.players && league.players.goals.length === 10, league.id + ' 10 scorers');
+    assert(league.players && league.players.assists.length === 10, league.id + ' 10 assisters');
+    assert(league.players.goals.every((p) => p.name && p.apps > 0 && p.value > 0), league.id + ' scorer fields');
+    assert(league.players.assists.every((p) => p.name && p.apps > 0 && p.value > 0), league.id + ' assist fields');
+    assert(league.players.goals.every((p) => p.nameZh), league.id + ' Chinese scorer names');
+    assert(league.players.assists.every((p) => p.nameZh), league.id + ' Chinese assist names');
+    assert(league.teams.every((t) => t.squad.players.every((p) => p.nameZh)), league.id + ' Chinese squad names');
+    assert(league.teams.every((t) => t.squad && t.squad.players.length >= 18), league.id + ' squads');
+    assert(league.teams.every((t) => Array.isArray(t.squad.injuries)), league.id + ' injury arrays');
+    assert(league.teams.every((t) => t.squad.players.some((p) => p.position === 'GK')), league.id + ' goalkeepers');
+    assert(league.teams.every((t) => typeof t.squad.keyInjuries === 'number'), league.id + ' key injury counts');
+  }
+
+  const homeGoals = a.teams.reduce((sum, t) => sum + t.home.gf, 0);
+  const awayGoals = a.teams.reduce((sum, t) => sum + t.away.gf, 0);
+  assert(homeGoals + awayGoals === s.goals, league.id + ' league goal split');
+
+  console.log('   home win %', (s.homeWinRate * 100).toFixed(1), '| draw %', (s.drawRate * 100).toFixed(1), '| over2.5 %', (s.over25Rate * 100).toFixed(1), '| latest', s.latestDate);
+}
+
+const ucl = FOOTBALL_DATA.leagues.find((l) => l.id === 'UCL');
+assert(ucl, 'UCL present');
+const ua = Analytics.analyzeLeague(ucl);
+assert(ucl.format === 'ucl' && ucl.hasSquads === false, 'UCL format');
+assert(ucl.teams.length === 36 && ucl.matches.length === 90, 'UCL shape');
+assert(ua.summary.zones.map((z) => z.tier).join(',') === 'ucl,euro,rel', 'UCL zones');
+assert(ua.teams.slice(0, 8).every((t) => t.tier === 'ucl'), 'UCL top 8');
+assert(ua.teams.slice(8, 24).every((t) => t.tier === 'euro'), 'UCL playoff');
+assert(ua.teams.slice(24).every((t) => t.tier === 'rel'), 'UCL eliminated');
+assert(ua.teams.every((t) => t.p === 5), 'UCL five matches each');
+assert(ua.teams.every((t) => Number.isFinite(t.xg)), 'UCL xG totals');
+
+const pl = Analytics.analyzeLeague(FOOTBALL_DATA.leagues[0]);
+assert(pl.teams[0].tier === 'ucl', 'leader tier');
+assert(pl.teams[pl.teams.length - 1].tier === 'rel', 'bottom tier');
+assert(pl.summary.months.length >= 3, 'month filters');
+const model = Analytics.predictMatch(pl, 0, pl.teams.length - 1);
+assert(Math.abs(model.homeWin + model.draw + model.awayWin - 100) < 0.001, 'prediction sums to 100');
+assert(model.lambdaHome > 0 && model.lambdaAway > 0, 'prediction lambdas');
+assert(model.homeWin > model.awayWin, 'leader favoured at home');
+const uclModel = Analytics.predictMatch(ua, 0, 1);
+assert(Math.abs(uclModel.homeWin + uclModel.draw + uclModel.awayWin - 100) < 0.001, 'UCL prediction sums to 100');
+
+console.log('\nAll analytics assertions passed.');
