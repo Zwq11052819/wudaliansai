@@ -8,7 +8,8 @@ GitHub Actions (cron 0 */12 * * *)
        ├─ src/fetch_data.py      # 5 个国内联赛 CSV
        ├─ src/fetch_ucl.py       # 欧冠联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
        ├─ src/build_data.py      # data.js
-       └─ src/build_site.py      # dist/{index.html,data.js,live.js,manifest.json}
+       ├─ src/build_site.py      # dist/{index.html,data.js,live.js,manifest.json}
+       └─ src/build_static.py    # 可抓取静态页/JSON/sitemap/robots/llms.txt
   └─ actions/deploy-pages → GitHub Pages
                                    ▲
 浏览器 ── 每 60s 轮询 ./manifest.json ┘
@@ -72,7 +73,7 @@ node live/check_analytics.js dist/data.js dist/index.html
 | `pipeline.py` | 采集（五大联赛 + 欧冠）→ 编译 → 拆分构建；`--full` 可选富化 |
 | [`../src/fetch_ucl.py`](../src/fetch_ucl.py) | 欧冠 36 队/90 场 + 逐场 xG，带缓存 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
-| `verify.py` | 静态链路 19 项检查，全绿返回 0 |
+| `verify.py` | 静态链路 29 项检查，全绿返回 0 |
 | `check_analytics.js` | 在 Node 中复算拆分后的数据 |
 
 ## 产物
@@ -83,8 +84,23 @@ dist/
   data.js           ~990 KB   数据（内容哈希当版本）
   live.js           ~8 KB     轮询与刷新逻辑
   manifest.json     <1 KB     version/asOf/matchCount/squadAsOf
+  leagues/*.html              6 个联赛静态页（无 JS）
+  teams/*.html                132 个球队静态页（无 JS）
+  data/*.json                 联赛/球队 JSON 接口
+  robots.txt / sitemap.xml
+  llms.txt                    AI 抓取入口
   .nojekyll                   GitHub Pages 静态发布
 ```
+
+## 可抓取静态层
+
+`src/build_static.py` 在 `build_site.py` 之后运行，把同一份数据渲染成不依赖 JavaScript 的 HTML/JSON：
+
+- 首页保留交互版，同时注入 `<noscript>` 静态索引、canonical、Open Graph、JSON-LD `Dataset`。
+- 每个联赛页包含积分榜、近期赛果和球队链接；每个球队页包含战绩、近期比赛、阵容/伤停（有数据时）。
+- `robots.txt` 允许抓取并指向 `sitemap.xml`；`sitemap.xml` 覆盖首页、6 个联赛页和 132 个球队页。
+- `llms.txt` 给 AI 抓取器提供摘要、静态页与 JSON 链接。
+- 首页的 JSON 接口：`/data/leagues.json`、`/data/teams.json`、`/data/{league}.json`。
 
 ## 说明
 

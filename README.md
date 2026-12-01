@@ -26,6 +26,7 @@
 - **赛果浏览**：按月份、球队筛选，按日期分组；点击队名查看详情。
 - **联赛对比**：五大联赛场均进球、场均 xG、主胜率、平局率、大 2.5 球、积分差等横向对比。
 - **实用细节**：深/浅主题、响应式移动端布局、CSV 导出（含 xG 字段）、键盘可操作、数据口径说明弹窗。
+- **可抓取静态层**：除交互版外，构建时生成联赛/球队静态 HTML、`robots.txt`、`sitemap.xml`、`llms.txt` 与 JSON 数据接口；不执行 JavaScript 的搜索引擎/AI 抓取器也能读取积分榜、赛果、阵容与伤停。
 
 ## 使用
 
@@ -58,6 +59,18 @@ python -m http.server 8765 --directory site
 - 本地验证：`python live/verify.py`；详细说明见 [live/README.md](live/README.md)
 
 > 赛果和 xG 是赛后数据，不是比赛中的秒级比分；A 档目标是“打开即最新一轮”。
+
+### 可抓取静态层
+
+构建时由 `src/build_static.py` 额外生成一套无 JavaScript 页面：
+
+- 联赛页：`/leagues/pl.html`、`/leagues/ucl.html` 等
+- 球队页：`/teams/pl-ars.html`、`/teams/ucl-rma.html` 等 132 个
+- 数据接口：`/data/leagues.json`、`/data/teams.json`、`/data/{league}.json`
+- `/robots.txt`、`/sitemap.xml`、`/llms.txt`
+- 首页增加 `<noscript>` 静态索引、canonical、Open Graph 和 JSON-LD `Dataset`
+
+示例：https://zwq11052819.github.io/wudaliansai/leagues/ucl.html
 
 ## 数据说明
 
@@ -100,6 +113,7 @@ python -m http.server 8765 --directory site
 │  ├─ build_data.py                # 原始 CSV/球员/阵容 JSON → data.js
 │  ├─ build_html.py                # 内联资源 → 单文件 HTML
 │  ├─ build_site.py                # data.js → dist/ 拆分包 + manifest
+│  ├─ build_static.py              # 静态联赛/球队页 + sitemap/robots/llms.txt
 │  ├─ live.js                      # A 档前端：轮询 manifest、提示刷新
 │  ├─ fetch_data.py                # 可选：重新下载球队赛果 CSV
 │  ├─ fetch_ucl.py                 # 可选：重新下载欧冠联赛阶段与逐场 xG

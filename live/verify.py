@@ -14,6 +14,7 @@ import argparse
 import importlib.util
 import json
 import re
+import subprocess
 import sys
 import threading
 import urllib.error
@@ -135,6 +136,23 @@ def main():
 
     print(f"\n5) restore: version={restored['version']} asOf={restored['asOf']} matches={restored['matchCount']}")
     check("restored version", restored["version"] == manifest["version"])
+
+    print("\n6) crawlable static layer")
+    static = subprocess.run(
+        [sys.executable, str(ROOT / "src" / "build_static.py")],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    check("build_static.py exit 0", static.returncode == 0, static.stderr[-300:] if static.returncode else "")
+    check("robots.txt", (out / "robots.txt").exists())
+    check("sitemap.xml", (out / "sitemap.xml").exists() and len((out / "sitemap.xml").read_text(encoding="utf-8")) > 1000)
+    check("llms.txt", (out / "llms.txt").exists())
+    check("league JSON", (out / "data" / "leagues.json").exists())
+    check("UCL static page", (out / "leagues" / "ucl.html").exists())
+    check("UCL team page", (out / "teams" / "ucl-rma.html").exists())
+    index_html = (out / "index.html").read_text(encoding="utf-8")
+    check("index canonical", 'rel="canonical"' in index_html)
+    check("index noscript summary", "<noscript>" in index_html and "静态页面索引" in index_html)
+    check("index JSON-LD", "application/ld+json" in index_html)
 
     print("\nresult:", "all checks passed" if not FAILS else f"{len(FAILS)} failed: {FAILS}")
     return 0 if not FAILS else 1

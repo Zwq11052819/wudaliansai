@@ -52,7 +52,7 @@ def once(skip_fetch, full=False):
         if run("src/fetch_ucl.py") != 0:
             print("警告：UCL 下载失败，保留上一版 ucl.json 继续构建")
         steps.append(("src/fetch_data.py",))
-    steps += [("src/build_data.py",), ("src/build_site.py",)]
+    steps += [("src/build_data.py",), ("src/build_site.py",), ("src/build_static.py",)]
 
     for (script,) in steps:
         code = run(script)
