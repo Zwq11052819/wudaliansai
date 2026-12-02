@@ -2464,6 +2464,55 @@ select:disabled {
   font-variant-numeric: tabular-nums;
 }
 
+.coach-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 10px 12px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--surface-2);
+}
+
+.coach-mark {
+  grid-row: span 2;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.coach-main {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.coach-main b {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.coach-main em {
+  color: var(--text-3);
+  font-size: 9.5px;
+  font-style: normal;
+}
+
+.coach-record {
+  color: var(--text-2);
+  font-size: 9.5px;
+  font-variant-numeric: tabular-nums;
+}
+
 .health-dot {
   width: 6px;
   height: 6px;

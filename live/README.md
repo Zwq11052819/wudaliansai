@@ -24,7 +24,7 @@ python live/pipeline.py
 # 只用已有 CSV 重新构建
 python live/pipeline.py --skip-fetch
 
-# 同时刷新球员榜/阵容/伤停/中文名（富化失败不阻断赛果构建）
+# 同时刷新球员榜/阵容/伤停/教练/中文名（富化失败不阻断赛果构建）
 python live/pipeline.py --full
 
 # 本地静态预览：ETag / 304 / manifest
@@ -72,8 +72,9 @@ node live/check_analytics.js dist/data.js dist/index.html
 | [`../src/live.js`](../src/live.js) | A 档客户端：轮询 manifest、提示、刷新、恢复视图 |
 | `pipeline.py` | 采集（五大联赛 + 欧冠）→ 编译 → 拆分构建；`--full` 可选富化 |
 | [`../src/fetch_ucl.py`](../src/fetch_ucl.py) | 欧冠 36 队/90 场 + 逐场 xG，带缓存 |
+| [`../src/fetch_coaches.py`](../src/fetch_coaches.py) | 111 个唯一球队的主教练与当前赛季战绩 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
-| `verify.py` | 静态链路 29 项检查，全绿返回 0 |
+| `verify.py` | 静态链路 31 项检查，全绿返回 0 |
 | `check_analytics.js` | 在 Node 中复算拆分后的数据 |
 
 ## 产物
@@ -105,6 +106,7 @@ dist/
 ## 说明
 
 - 赛果与 xG：五大联赛来自 football-data.co.uk，欧冠来自 FotMob；都是赛后补录，**不是比赛中秒级比分**。A 档目标是“打开即最新一轮”，不是 live 比分。
+- 主教练：FotMob 球队页，含 111 个唯一球队；随 `--full` 刷新。
 - 实时比分：页面顶部和「赛果」页提供 [football-data Livescore](https://livescore.football-data.co.uk/) 外链；该页面是第三方 widget，站点只做入口，不抓取、不参与积分/xG 计算。
 - 球员榜/阵容/伤停/中文名是天级数据；默认流水线只刷新赛果。要刷新富化数据用 `python live/pipeline.py --full`，或单独跑对应 `fetch_*.py` 后重建。
 - GitHub Actions 的 `GITHUB_TOKEN` 默认只读；本工作流只部署 Pages，不回写仓库，因此不需要额外 PAT。

@@ -465,10 +465,12 @@
       }).join('');
       return `<tr><th scope="row" class="cmp-metric">${metric.label}${metric.invert ? '<span class="lower-is-better">低者优</span>' : ''}</th>${cells}</tr>`;
     }).join('');
+    const coachRow = `<tr><th scope="row" class="cmp-metric">主教练</th>${teams.map((t) => `
+      <td class="cmp-val" title="${U.esc(t.coach ? `${t.coach.name}${t.coach.countryName ? ' · ' + t.coach.countryName : ''}` : '暂无主教练数据')}">${U.esc(t.coach?.name || '—')}</td>`).join('')}</tr>`;
 
     $('#compareTable').innerHTML = `
-      <table class="cmp-table">${header}<tbody>${body}</tbody></table>
-      <p class="cmp-note">百分位 = 同联赛内相对排名；高亮为该指标最佳。</p>`;
+      <table class="cmp-table">${header}<tbody>${body}${coachRow}</tbody></table>
+      <p class="cmp-note">百分位 = 同联赛内相对排名；高亮为该指标最佳。主教练为 FotMob 当前数据。</p>`;
     $('#compareNote').textContent = teams.length < 2
       ? '再添加 1 支球队即可进行对比；雷达图展示各队六维能力百分位。'
       : '雷达图与表格均为同联赛内对比；百分位 100 = 联赛最佳。';
@@ -721,6 +723,13 @@
     const squadPlayers = squad.players || [];
     const injuries = squad.injuries || [];
     const keyInjuries = injuries.filter((p) => p.key).length;
+    const coach = t.coach;
+    const coachRecord = coach && coach.won != null
+      ? `${coach.season || '2026/27'} · ${coach.won} 胜 ${coach.drawn} 平 ${coach.lost} 负 · ${U.fmt(coach.ppg, 2)} 分/场`
+      : '';
+    const coachMeta = coach
+      ? [coach.countryName, coach.age ? `${coach.age} 岁` : ''].filter(Boolean).join(' · ')
+      : '';
     const injuryRows = injuries.map((p) => {
       const meta = [p.positionZh, p.number != null ? `#${p.number}` : '', p.nationality].filter(Boolean).join(' · ');
       const keyNote = p.key && p.keyReason ? ` · ${p.keyReason}` : '';
@@ -775,6 +784,14 @@
             : '<div class="drawer-health"><span class="health-dot"></span>欧冠暂未接入阵容/伤停</div>'}
         </div>
         <div class="drawer-body">
+          ${coach ? `<section class="drawer-section">
+            <div class="drawer-section-head"><h3>主教练</h3><span>${U.esc(coach.season || '2026/27')} · FotMob</span></div>
+            <div class="coach-card">
+              <span class="coach-mark">COACH</span>
+              <div class="coach-main"><b>${U.esc(coach.name)}</b><em>${U.esc(coachMeta || '—')}</em></div>
+              <div class="coach-record">${U.esc(coachRecord || '本赛季暂无执教记录')}</div>
+            </div>
+          </section>` : ''}
           <section class="drawer-section">
             <div class="drawer-section-head"><h3>赛季走势</h3><span>累计积分 · ${t.p} 场</span></div>
             <div class="spark-wrap" id="teamTrend"></div>
@@ -891,6 +908,7 @@
         <h3>数据来源</h3>
         <p>数据来自 <a href="${U.esc(meta.sourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.source)}</a>（${U.esc(meta.license)}），生成于 ${U.esc(meta.generatedAt)}。原始数据包含比分、xG、射门、射正、角球、犯规、红黄牌等；不含控球率、传球等事件数据。所有展示指标均可由这些原始字段复核。</p>
         <p>欧冠来自 <a href="${U.esc(meta.uclSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.uclSource)}</a>，截至 ${U.esc(meta.uclAsOf)}；${U.esc(meta.uclFormat)}。欧冠暂未接入球员榜与阵容/伤停。</p>
+        <p>主教练来自 FotMob 球队页，截至 ${U.esc(meta.coachAsOf)}；含当前赛季胜平负、场均积分与胜率，共 ${meta.coachCount} 支球队。</p>
         <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。</p>
         <p>球员中文名由 ${U.esc(meta.nameSource)} 机器音译生成（已译 ${meta.nameTranslatedCount} 个名字），英文原名同时保留；个别冷门姓名可能存在非标准译法。</p>
         <p>阵容与伤停来自 <a href="${U.esc(meta.squadSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.squadSource)}</a>，截至 ${U.esc(meta.squadAsOf)}；共 ${meta.squadTeamCount} 支球队、${meta.squadPlayerCount} 名球员、${meta.injuryCount} 条伤停状态，其中 ${meta.keyInjuryCount} 名关键球员。伤停以数据源标注为准，可能未覆盖全部停赛。</p>
@@ -903,6 +921,7 @@
           <div><dt>进球 − xG</dt><dd>实际进球减预期进球，正值代表终结效率高于模型预期。</dd></div>
           <div><dt>伤停</dt><dd>数据源标注的伤病/停赛状态；预计复出时间为数据源文本的中文转写。</dd></div>
           <div><dt>关键球员</dt><dd>队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；用于标注伤停的重要性。</dd></div>
+          <div><dt>主教练</dt><dd>FotMob 球队页的当前主教练；赛季战绩为联赛/联赛阶段执教数据，胜率 = 胜场 ÷ 场次。</dd></div>
           <div><dt>零封率</dt><dd>未失球比赛 ÷ 场次。</dd></div>
           <div><dt>大 2.5 球率</dt><dd>该队参与的比赛总进球大于 2.5 的比例。</dd></div>
           <div><dt>双方进球率</dt><dd>该队参与的比赛双方都取得进球的比例。</dd></div>
@@ -1004,12 +1023,12 @@
   function exportCsv() {
     const analysis = getAnalysis();
     const rows = filteredTeams(analysis);
-    const header = ['排名', '球队', '英文名', '场次', '胜', '平', '负', '进球', '失球', '净胜球', '积分', '场均积分', '场均进球', '场均失球', 'xG', 'xGA', 'xG差', '进球-xG', '零封率', '大2.5球率', '主场积分', '客场积分', '伤停人数', '关键伤停人数', '近5场'];
+    const header = ['排名', '球队', '英文名', '主教练', '场次', '胜', '平', '负', '进球', '失球', '净胜球', '积分', '场均积分', '场均进球', '场均失球', 'xG', 'xGA', 'xG差', '进球-xG', '零封率', '大2.5球率', '主场积分', '客场积分', '伤停人数', '关键伤停人数', '近5场'];
     const lines = [header.join(',')];
     for (const t of rows) {
       const injuries = t.squad?.injuries || [];
       lines.push([
-        t.rank, t.name, t.en, t.p, t.w, t.d, t.l, t.gf, t.ga, t.gd, t.pts,
+        t.rank, t.name, t.en, t.coach?.name || '', t.p, t.w, t.d, t.l, t.gf, t.ga, t.gd, t.pts,
         U.fmt(t.ppg, 2), U.fmt(t.gfpg, 2), U.fmt(t.gapg, 2),
         U.fmt(t.xg, 1), U.fmt(t.xga, 1), U.fmt(t.xgd, 1), U.fmt(t.finishing, 1),
         U.fmt(t.adv.csRate * 100, 1), U.fmt(t.adv.over25Rate * 100, 1),

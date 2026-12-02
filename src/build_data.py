@@ -273,6 +273,12 @@ def main():
             name_payload = json.load(fh)
             name_map = name_payload.get('names') or {}
             name_source = name_payload.get('source') or 'MyMemory'
+    coaches_path = os.path.join(RAW_DIR, 'coaches.json')
+    coach_data = {'teams': {}}
+    if os.path.exists(coaches_path):
+        with open(coaches_path, encoding='utf-8') as fh:
+            coach_data = json.load(fh)
+    coach_map = coach_data.get('teams') or {}
 
     for lid, name, name_en, country, color in LEAGUES:
         path = os.path.join(RAW_DIR, f'{lid}.csv')
@@ -323,6 +329,9 @@ def main():
                     translated = name_map.get(player.get('name') or '')
                     player['nameZh'] = translated.get('zh', '') if isinstance(translated, dict) else ''
                 team['squad'] = prepare_squad(squad)
+                coach = coach_map.get(str(squad.get('fotmobId')))
+                if coach:
+                    team['coach'] = coach
             teams.append(team)
         idx = {t['en']: i for i, t in enumerate(teams)}
 
@@ -384,6 +393,7 @@ def main():
                 'en': en,
                 'code': code,
                 'uclId': row.get('id'),
+                'coach': coach_map.get(str(row.get('id'))) or None,
             })
         ucl_idx = {t['en']: i for i, t in enumerate(ucl_teams)}
         ucl_matches = []
@@ -469,6 +479,10 @@ def main():
             ),
             'nameSource': name_source,
             'nameTranslatedCount': len(name_map),
+            'coachSource': coach_data.get('source', 'FotMob'),
+            'coachSourceUrl': coach_data.get('sourceUrl', 'https://www.fotmob.com/'),
+            'coachAsOf': coach_data.get('asOf', ''),
+            'coachCount': len(coach_map),
             'notes': [
                 f'2026/27 赛季进行中，数据截至 {as_of}。',
                 '原始数据含比分、xG、射门、角球、犯规、红黄牌等；不含控球率、传球等事件数据。',
@@ -479,6 +493,7 @@ def main():
                 '阵容与伤停来自 FotMob，按球队赛季阵容整理；伤停状态以数据源标注为准，可能未覆盖全部停赛。',
                 '关键球员定义：队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；仅用于伤停重要性提示。',
                 '球员中文名为 MyMemory 机器音译，英文原名保留；个别非标准译名以原文为准。',
+                '主教练数据来自 FotMob 球队页，含当前赛季胜平负/场均积分与国籍；欧冠与五大联赛共用同一教练映射。',
                 '数据来源 football-data.co.uk，面向个人使用免费；请勿用于商业产品或自动化数据训练。',
             ],
         },
