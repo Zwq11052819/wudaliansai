@@ -466,7 +466,7 @@
       return `<tr><th scope="row" class="cmp-metric">${metric.label}${metric.invert ? '<span class="lower-is-better">低者优</span>' : ''}</th>${cells}</tr>`;
     }).join('');
     const coachRow = `<tr><th scope="row" class="cmp-metric">主教练</th>${teams.map((t) => `
-      <td class="cmp-val" title="${U.esc(t.coach ? `${t.coach.name}${t.coach.countryName ? ' · ' + t.coach.countryName : ''}` : '暂无主教练数据')}">${U.esc(t.coach?.name || '—')}</td>`).join('')}</tr>`;
+      <td class="cmp-val" title="${U.esc(t.coach ? `${t.coach.nameZh || t.coach.name}${t.coach.nameZh ? ' / ' + t.coach.name : ''}${t.coach.countryName ? ' · ' + t.coach.countryName : ''}` : '暂无主教练数据')}">${U.esc(t.coach?.nameZh || t.coach?.name || '—')}</td>`).join('')}</tr>`;
 
     $('#compareTable').innerHTML = `
       <table class="cmp-table">${header}<tbody>${body}${coachRow}</tbody></table>
@@ -724,11 +724,13 @@
     const injuries = squad.injuries || [];
     const keyInjuries = injuries.filter((p) => p.key).length;
     const coach = t.coach;
+    const coachDisplay = coach ? (coach.nameZh || coach.name) : '';
+    const coachOriginal = coach && coach.nameZh ? coach.name : '';
     const coachRecord = coach && coach.won != null
       ? `${coach.season || '2026/27'} · ${coach.won} 胜 ${coach.drawn} 平 ${coach.lost} 负 · ${U.fmt(coach.ppg, 2)} 分/场`
       : '';
     const coachMeta = coach
-      ? [coach.countryName, coach.age ? `${coach.age} 岁` : ''].filter(Boolean).join(' · ')
+      ? [coachOriginal, coach.countryName, coach.age ? `${coach.age} 岁` : ''].filter(Boolean).join(' · ')
       : '';
     const injuryRows = injuries.map((p) => {
       const meta = [p.positionZh, p.number != null ? `#${p.number}` : '', p.nationality].filter(Boolean).join(' · ');
@@ -788,7 +790,7 @@
             <div class="drawer-section-head"><h3>主教练</h3><span>${U.esc(coach.season || '2026/27')} · FotMob</span></div>
             <div class="coach-card">
               <span class="coach-mark">COACH</span>
-              <div class="coach-main"><b>${U.esc(coach.name)}</b><em>${U.esc(coachMeta || '—')}</em></div>
+              <div class="coach-main"><b>${U.esc(coachDisplay)}</b><em>${U.esc(coachMeta || '—')}</em></div>
               <div class="coach-record">${U.esc(coachRecord || '本赛季暂无执教记录')}</div>
             </div>
           </section>` : ''}
@@ -1028,7 +1030,7 @@
     for (const t of rows) {
       const injuries = t.squad?.injuries || [];
       lines.push([
-        t.rank, t.name, t.en, t.coach?.name || '', t.p, t.w, t.d, t.l, t.gf, t.ga, t.gd, t.pts,
+        t.rank, t.name, t.en, t.coach?.nameZh || t.coach?.name || '', t.p, t.w, t.d, t.l, t.gf, t.ga, t.gd, t.pts,
         U.fmt(t.ppg, 2), U.fmt(t.gfpg, 2), U.fmt(t.gapg, 2),
         U.fmt(t.xg, 1), U.fmt(t.xga, 1), U.fmt(t.xgd, 1), U.fmt(t.finishing, 1),
         U.fmt(t.adv.csRate * 100, 1), U.fmt(t.adv.over25Rate * 100, 1),

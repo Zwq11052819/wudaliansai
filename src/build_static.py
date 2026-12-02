@@ -264,12 +264,12 @@ def team_page(league, team, data):
         squad_html = '<p class="meta">该队暂未接入阵容/伤停数据。</p>'
     coach = team.get('coach') or {}
     if coach.get('name'):
-        coach_meta = ' · '.join(x for x in (coach.get('countryName'), f"{coach.get('age')} 岁" if coach.get('age') else '') if x)
+        coach_meta = ' · '.join(x for x in (coach.get('name') if coach.get('nameZh') else '', coach.get('countryName'), f"{coach.get('age')} 岁" if coach.get('age') else '') if x)
         coach_record = ''
         if coach.get('won') is not None:
             coach_record = f"{coach.get('season') or '2026/27'}：{coach['won']} 胜 {coach.get('drawn')} 平 {coach.get('lost')} 负，{fmt(coach.get('ppg'))} 分/场，胜率 {fmt((coach.get('winPct') or 0) * 100, 1)}%"
         coach_html = f'''<h2>主教练</h2>
-<div class="box"><b>{esc(coach['name'])}</b><p>{esc(coach_meta or '—')}</p><p>{esc(coach_record or '本赛季暂无执教记录')}</p></div>'''
+<div class="box"><b>{esc(coach.get('nameZh') or coach['name'])}</b><p>{esc(coach_meta or '—')}</p><p>{esc(coach_record or '本赛季暂无执教记录')}</p></div>'''
     else:
         coach_html = ''
     description = f"{team['name']} 2026/27 {league['name']}战绩：第 {rank} 名，{team['pts']} 分，{team['gf']} 进 {team['ga']} 失，xG {fmt(team['xg'])}。"
@@ -293,7 +293,11 @@ def team_page(league, team, data):
         'memberOf': {'@type': 'SportsOrganization', 'name': f"{league['name']} 2026/27"},
     }
     if coach.get('name'):
-        jsonld['coach'] = {'@type': 'Person', 'name': coach['name']}
+        jsonld['coach'] = {
+            '@type': 'Person',
+            'name': coach.get('nameZh') or coach['name'],
+            'alternateName': coach['name'],
+        }
     return page(f"{team['name']} 2026/27 战绩 · {league['name']}", description, canonical, body, jsonld, prefix='../')
 
 
@@ -374,7 +378,8 @@ def main():
             team_summaries.append({
                 'league': league['name'], 'leagueId': league['id'], 'name': team['name'],
                 'code': team['code'], 'rank': team['rank'], 'pts': team['pts'],
-                'coach': (team.get('coach') or {}).get('name', ''),
+                'coach': (team.get('coach') or {}).get('nameZh') or (team.get('coach') or {}).get('name', ''),
+                'coachEn': (team.get('coach') or {}).get('name', ''),
                 'url': f'teams/{tslug}.html',
             })
             urls.append(f'{BASE}teams/{tslug}.html')

@@ -279,6 +279,13 @@ def main():
         with open(coaches_path, encoding='utf-8') as fh:
             coach_data = json.load(fh)
     coach_map = coach_data.get('teams') or {}
+    coach_names_path = os.path.join(RAW_DIR, 'coach_names_zh.json')
+    coach_names = {}
+    if os.path.exists(coach_names_path):
+        with open(coach_names_path, encoding='utf-8') as fh:
+            coach_names = json.load(fh).get('names') or {}
+    for coach in coach_map.values():
+        coach['nameZh'] = coach_names.get(coach.get('name') or '', '')
 
     for lid, name, name_en, country, color in LEAGUES:
         path = os.path.join(RAW_DIR, f'{lid}.csv')
@@ -483,6 +490,7 @@ def main():
             'coachSourceUrl': coach_data.get('sourceUrl', 'https://www.fotmob.com/'),
             'coachAsOf': coach_data.get('asOf', ''),
             'coachCount': len(coach_map),
+            'coachNameCount': len(coach_names),
             'notes': [
                 f'2026/27 赛季进行中，数据截至 {as_of}。',
                 '原始数据含比分、xG、射门、角球、犯规、红黄牌等；不含控球率、传球等事件数据。',

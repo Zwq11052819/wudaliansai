@@ -24,7 +24,7 @@ python live/pipeline.py
 # 只用已有 CSV 重新构建
 python live/pipeline.py --skip-fetch
 
-# 同时刷新球员榜/阵容/伤停/教练/中文名（富化失败不阻断赛果构建）
+# 同时刷新球员榜/阵容/伤停/教练/教练中译名/球员中文名（富化失败不阻断赛果构建）
 python live/pipeline.py --full
 
 # 本地静态预览：ETag / 304 / manifest
@@ -73,6 +73,7 @@ node live/check_analytics.js dist/data.js dist/index.html
 | `pipeline.py` | 采集（五大联赛 + 欧冠）→ 编译 → 拆分构建；`--full` 可选富化 |
 | [`../src/fetch_ucl.py`](../src/fetch_ucl.py) | 欧冠 36 队/90 场 + 逐场 xG，带缓存 |
 | [`../src/fetch_coaches.py`](../src/fetch_coaches.py) | 111 个唯一球队的主教练与当前赛季战绩 |
+| [`../src/fetch_coach_names_zh.py`](../src/fetch_coach_names_zh.py) | 教练中文音译 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
 | `verify.py` | 静态链路 31 项检查，全绿返回 0 |
 | `check_analytics.js` | 在 Node 中复算拆分后的数据 |

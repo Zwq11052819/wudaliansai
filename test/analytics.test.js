@@ -24,6 +24,8 @@ assert(FOOTBALL_DATA.meta.squadPlayerCount > 2000, 'squad player count');
 assert(FOOTBALL_DATA.meta.injuryCount > 0, 'injury records');
 assert(FOOTBALL_DATA.meta.keyInjuryCount > 0, 'key injury records');
 assert(FOOTBALL_DATA.meta.nameTranslatedCount >= 2500, 'Chinese player names');
+assert(FOOTBALL_DATA.meta.coachCount >= 100, 'coach data');
+assert(FOOTBALL_DATA.meta.coachAsOf, 'coach snapshot date');
 assert(FOOTBALL_DATA.meta.uclTeamCount === 36, '36 Champions League teams');
 assert(FOOTBALL_DATA.meta.uclMatchCount === 90, '90 Champions League matches');
 assert(FOOTBALL_DATA.leagues.length === 6, 'six competitions');
@@ -41,6 +43,7 @@ for (const league of FOOTBALL_DATA.leagues) {
 
   const n = league.teams.length;
   assert(a.teams.length === n, league.id + ' team count');
+  assert(a.teams.some((t) => t.coach && t.coach.name), league.id + ' coach data');
   assert(a.teams.every((t) => t.p >= 1), league.id + ' every team played');
   const playedCounts = a.teams.map((t) => t.p);
   assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 15, league.id + ' played range');

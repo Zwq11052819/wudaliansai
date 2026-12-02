@@ -41,7 +41,7 @@ def once(skip_fetch, full=False):
     if full and not skip_fetch:
         # Enrichment is best effort: a blocked ESPN/FotMob/translation endpoint must
         # not stop the match-results build. Existing raw JSON is reused on failure.
-        for script in ("src/fetch_players.py", "src/fetch_squads.py", "src/fetch_coaches.py", "src/fetch_names_zh.py"):
+        for script in ("src/fetch_players.py", "src/fetch_squads.py", "src/fetch_coaches.py", "src/fetch_coach_names_zh.py", "src/fetch_names_zh.py"):
             code = run(script)
             if code != 0:
                 print(f"警告：{script} 返回 {code}，保留上一版富化数据继续构建")
