@@ -38,6 +38,8 @@
       <nav class="league-tabs" id="leagueTabs" aria-label="联赛切换"></nav>
 
       <div class="topbar-actions">
+        <a class="live-link" href="https://livescore.football-data.co.uk/" target="_blank" rel="noopener noreferrer"
+          title="打开 football-data 实时比分（外部站点）"><span class="live-link-dot"></span>实时比分</a>
         <span class="season-chip" id="seasonChip">2026/27</span>
         <button type="button" class="icon-btn" id="themeBtn" aria-label="切换主题"></button>
         <button type="button" class="icon-btn" id="infoBtn" aria-label="数据说明" title="数据与指标说明">
@@ -224,6 +226,10 @@
             <span class="soft-badge" id="matchCount"></span>
           </div>
         </header>
+        <div class="live-score-entry">
+          <div class="live-score-text"><span class="live-link-dot"></span><b>实时比分</b><span>进行中与当日比分由 football-data Livescore 外部页面提供，不参与本站积分/xG 计算。</span></div>
+          <a class="btn ghost small" href="https://livescore.football-data.co.uk/" target="_blank" rel="noopener noreferrer">打开实时比分 ↗</a>
+        </div>
         <div id="matchesList"></div>
       </article>
     </section>

@@ -26,6 +26,7 @@
 - **赛果浏览**：按月份、球队筛选，按日期分组；点击队名查看详情。
 - **联赛对比**：五大联赛场均进球、场均 xG、主胜率、平局率、大 2.5 球、积分差等横向对比。
 - **实用细节**：深/浅主题、响应式移动端布局、CSV 导出（含 xG 字段）、键盘可操作、数据口径说明弹窗。
+- **实时比分入口**：顶部与「赛果」页提供 football-data Livescore 外链，查看进行中/当日比分；该比分不参与本站积分、xG 与预测计算。
 - **可抓取静态层**：除交互版外，构建时生成联赛/球队静态 HTML、`robots.txt`、`sitemap.xml`、`llms.txt` 与 JSON 数据接口；不执行 JavaScript 的搜索引擎/AI 抓取器也能读取积分榜、赛果、阵容与伤停。
 
 ## 使用
@@ -75,6 +76,7 @@ python -m http.server 8765 --directory site
 ## 数据说明
 
 - 数据源：[football-data.co.uk](https://www.football-data.co.uk/)，2026/27 赛季五大联赛 CSV。该站点数据面向个人使用免费，**请勿用于商业产品或自动化数据训练**。
+- 实时比分入口：[football-data Livescore](https://livescore.football-data.co.uk/)（外部页面，仅提供比分，不参与本站计算）。
 - 欧冠数据源：[FotMob Champions League](https://www.fotmob.com/leagues/42/overview/champions-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
 - 球员榜数据源：[ESPN Soccer](https://www.espn.com/soccer/)，仅嵌入联赛进球/助攻 Top 10；球员名为中文音译并保留英文原名，球队名使用中文。
 - 阵容与伤停数据源：[FotMob](https://www.fotmob.com/)；覆盖 96 支球队的当前赛季阵容（2,546 名球员）、370 条伤停状态（其中 79 条为关键球员）。**关键球员定义为队内身价前 3，或身价 ≥ 3000 万欧元**（FotMob 估值），仅用于伤停重要性提示；伤停以数据源标注为准，可能未覆盖全部停赛。FotMob 为公开页面数据，建议仅用于个人分析，再分发前请核对数据源条款。
