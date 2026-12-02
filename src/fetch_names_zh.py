@@ -103,9 +103,12 @@ def translate_batch(names):
 def main():
     names = unique_names()
     existing = {}
+    source = 'MyMemory'
     if os.path.exists(OUT):
         try:
-            existing = json.load(open(OUT, encoding='utf-8')).get('names', {})
+            payload = json.load(open(OUT, encoding='utf-8'))
+            existing = payload.get('names', {})
+            source = payload.get('source') or source
         except Exception:
             existing = {}
     todo = [n for n in names if n not in existing]
@@ -113,7 +116,7 @@ def main():
 
     def save():
         with open(OUT, 'w', encoding='utf-8') as fh:
-            json.dump({'source': 'MyMemory', 'sourceUrl': 'https://mymemory.translated.net/', 'names': existing}, fh, ensure_ascii=False, indent=1)
+            json.dump({'source': source, 'sourceUrl': 'https://mymemory.translated.net/', 'names': existing}, fh, ensure_ascii=False, indent=1)
 
     batches = [todo[i:i + BATCH] for i in range(0, len(todo), BATCH)]
     quota = False
