@@ -2,7 +2,7 @@
 
 **永久在线地址：https://zwq11052819.github.io/wudaliansai/**
 
-一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-11-30，共 686 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每 12 小时自动更新并部署到静态托管。
+一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-11-30，共 686 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每日 13:00 自动更新并部署到静态托管。
 
 ![工具预览](preview.png)
 
@@ -50,9 +50,9 @@ python -m http.server 8765 --directory site
 
 ### 实时更新（A 档）
 
-零后端方案：GitHub Actions 每 12 小时跑一次 `pipeline.py`，把 `dist/` 部署到 GitHub Pages；前端每 60 秒轮询 `manifest.json`，发现版本变化后提示并刷新。
+零后端方案：GitHub Actions 每天 13:00（北京时间）跑一次 `pipeline.py`，把 `dist/` 部署到 GitHub Pages；前端每 60 秒轮询 `manifest.json`，发现版本变化后提示并刷新。
 
-- 定时：`.github/workflows/update.yml`，`0 */12 * * *`（UTC，约北京时间 08:00 / 20:00）
+- 定时：`.github/workflows/update.yml`，`0 5 * * *`（UTC，对应北京时间每日 13:00）
 - 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠）；`--full` 可同时刷新球员/阵容/伤停/中文名
 - 发布：GitHub Pages（Actions artifact），失败不覆盖上一版
 - 客户端：`src/live.js`，无 SSE、无 API，保留刷新前的联赛/页签/滚动位置
@@ -94,7 +94,7 @@ python -m http.server 8765 --directory site
 ├─ dist/                            # A 档拆分包（index/data.js/live.js/manifest）
 ├─ site/                            # 静态服务镜像（dist 的副本，供本地/隧道访问）
 ├─ live/                            # 采集流水线、静态预览、A 档自检
-├─ .github/workflows/update.yml     # 每 12 小时更新并部署 GitHub Pages
+├─ .github/workflows/update.yml     # 每日 13:00 更新并部署 GitHub Pages
 ├─ preview.png                      # 总览预览图
 ├─ preview-ucl.png                  # 欧冠联赛阶段预览图
 ├─ preview-prediction.png           # 球队对比胜平负预测预览图

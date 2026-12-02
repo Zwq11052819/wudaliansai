@@ -1,10 +1,10 @@
 name: Update data and deploy Pages
 
-# A-mode: every 12 hours (00:00 / 12:00 UTC = 08:00 / 20:00 Asia/Shanghai).
-# GitHub may delay scheduled runs under load; manual runs are available.
+# Daily at 13:00 Asia/Shanghai (05:00 UTC). GitHub may delay scheduled runs
+# under load; manual runs are available.
 on:
   schedule:
-    - cron: '0 */12 * * *'
+    - cron: '0 5 * * *'
   workflow_dispatch:
 
 permissions:

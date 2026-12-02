@@ -182,7 +182,7 @@
     }
     if (info.version === currentVersion) {
       setPill('live', '静态更新 · ' + (info.asOf || '—'),
-        '每 12 小时检查一次；数据版本 ' + info.version);
+        '每日 13:00 自动更新；数据版本 ' + info.version);
       return;
     }
     currentVersion = info.version;
