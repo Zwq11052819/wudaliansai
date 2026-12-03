@@ -1,10 +1,10 @@
 name: Update data and deploy Pages
 
-# Daily at 18:10 Asia/Shanghai (10:10 UTC). GitHub may delay scheduled runs
+# Daily at 12:10 Asia/Shanghai (04:10 UTC). GitHub may delay scheduled runs
 # under load; manual runs are available.
 on:
   schedule:
-    - cron: '10 10 * * *'
+    - cron: '10 4 * * *'
   workflow_dispatch:
 
 permissions:
