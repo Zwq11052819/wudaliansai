@@ -6,6 +6,7 @@
 GitHub Actions (cron 10 10 * * *，北京时间 18:10)
   └─ python live/pipeline.py
        ├─ src/fetch_data.py      # 5 个国内联赛 CSV
+       ├─ src/fetch_pl_recent.py # 英超 CSV 滞后时补最新场次+xG
        ├─ src/fetch_ucl.py       # 欧冠联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
        ├─ src/build_data.py      # data.js
        ├─ src/build_site.py      # dist/{index.html,data.js,live.js,manifest.json}

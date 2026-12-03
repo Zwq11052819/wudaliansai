@@ -286,6 +286,7 @@ def main():
             coach_names = json.load(fh).get('names') or {}
     for coach in coach_map.values():
         coach['nameZh'] = coach_names.get(coach.get('name') or '', '')
+    pl_recent = {}
 
     for lid, name, name_en, country, color in LEAGUES:
         path = os.path.join(RAW_DIR, f'{lid}.csv')
@@ -321,6 +322,33 @@ def main():
             })
 
         records.sort(key=lambda r: (r['date'], r['home'], r['away']))
+        if lid == 'PL':
+            recent_path = os.path.join(RAW_DIR, 'pl_recent.json')
+            if os.path.exists(recent_path):
+                with open(recent_path, encoding='utf-8') as fh:
+                    pl_recent = json.load(fh)
+                seen = {(r['date'], r['home'], r['away']) for r in records}
+                added = 0
+                for m in pl_recent.get('matches') or []:
+                    key = (m['date'], m['home'], m['away'])
+                    if key in seen:
+                        continue
+                    if m['home'] not in CN or m['away'] not in CN:
+                        continue
+                    if m.get('hxg') is None or m.get('axg') is None:
+                        missing_xg += 1
+                    records.append({
+                        'date': m['date'],
+                        'home': m['home'],
+                        'away': m['away'],
+                        'hg': m['hg'],
+                        'ag': m['ag'],
+                        'hxg': m.get('hxg'),
+                        'axg': m.get('axg'),
+                    })
+                    added += 1
+                records.sort(key=lambda r: (r['date'], r['home'], r['away']))
+                print(f'PL: +{added} recent FotMob matches (CSV lag fallback)')
         team_names = sorted({r['home'] for r in records} | {r['away'] for r in records})
         expected = 18 if lid in ('BL1', 'FL1') else 20
         if len(team_names) != expected:
@@ -491,6 +519,9 @@ def main():
             'coachAsOf': coach_data.get('asOf', ''),
             'coachCount': len(coach_map),
             'coachNameCount': len(coach_names),
+            'plRecentSource': pl_recent.get('source', ''),
+            'plRecentCount': len(pl_recent.get('matches') or []),
+            'plRecentAsOf': pl_recent.get('asOf', ''),
             'notes': [
                 f'2026/27 赛季进行中，数据截至 {as_of}。',
                 '原始数据含比分、xG、射门、角球、犯规、红黄牌等；不含控球率、传球等事件数据。',
@@ -502,6 +533,7 @@ def main():
                 '关键球员定义：队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；仅用于伤停重要性提示。',
                 '球员中文名为 MyMemory 机器音译，英文原名保留；个别非标准译名以原文为准。',
                 '主教练数据来自 FotMob 球队页，含当前赛季胜平负/场均积分与国籍；欧冠与五大联赛共用同一教练映射。',
+                '英超 CSV 尚未收录的最新场次由 FotMob 补录（含 xG）；CSV 更新后自动去重，以 CSV 为准。',
                 '数据来源 football-data.co.uk，面向个人使用免费；请勿用于商业产品或自动化数据训练。',
             ],
         },

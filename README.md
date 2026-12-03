@@ -2,7 +2,7 @@
 
 **永久在线地址：https://zwq11052819.github.io/wudaliansai/**
 
-一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-11-30，共 686 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每日 18:10 自动更新并部署到静态托管。
+一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-12-02，共 695 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每日 18:10 自动更新并部署到静态托管。
 
 ![工具预览](preview.png)
 
@@ -78,6 +78,7 @@ python -m http.server 8765 --directory site
 ## 数据说明
 
 - 数据源：[football-data.co.uk](https://www.football-data.co.uk/)，2026/27 赛季五大联赛 CSV。该站点数据面向个人使用免费，**请勿用于商业产品或自动化数据训练**。
+- 英超最新场次补录：FotMob 英超联赛页与比赛页（CSV 尚未收录时使用，含 xG）。
 - 实时比分入口：[football-data Livescore](https://livescore.football-data.co.uk/)（外部页面，仅提供比分，不参与本站计算）。
 - 欧冠数据源：[FotMob Champions League](https://www.fotmob.com/leagues/42/overview/champions-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
 - 球员榜数据源：[ESPN Soccer](https://www.espn.com/soccer/)，仅嵌入联赛进球/助攻 Top 10；球员名为中文音译并保留英文原名，球队名使用中文。
@@ -85,7 +86,8 @@ python -m http.server 8765 --directory site
 - 主教练数据源：FotMob 球队页，覆盖 111 个唯一球队（五大联赛 96 + 欧冠 36，去重后）；含姓名、国籍、年龄、当前赛季胜平负/场均积分/胜率；教练中文名为 MyMemory 机器音译，英文原名保留。
 - 球员中文名：MyMemory + 子代理模型机器音译，英文原名保留；个别冷门姓名可能存在非标准译法。
 - 欧冠暂未接入球员榜、阵容与伤停；欧冠球队详情中的这部分会显示暂无数据。
-- 覆盖：5 个国内联赛 + 欧冠，132 支球队（96 + 36）、686 场已进行比赛（截至 2026-11-30）；各队场次可能因延期/补赛不同（国内 11–14 场，欧冠 5 场）。
+- 覆盖：5 个国内联赛 + 欧冠，132 支球队（96 + 36）、695 场已进行比赛（截至 2026-12-02）；各队场次可能因延期/补赛不同（国内 11–14 场，欧冠 5 场）。
+- 英超补录：football-data.co.uk CSV 尚未收录的最新场次（2026-12-01/02 共 9 场）由 FotMob 补入，含 xG；CSV 更新后自动去重。
 - 原始数据包含比分、xG、射门、射正、角球、犯规、红黄牌等；**不含控球率、传球等事件数据**。
 - 所有积分、排名、场均、零封、大球率、主客场拆分、对手强度、百分位等指标均由原始数据在浏览器中计算。
 - 同分排名按「积分 → 净胜球 → 进球数」排序，未实现部分联赛的相互战绩细则；用于分析足够，但不应作为官方排名依据。
@@ -122,6 +124,7 @@ python -m http.server 8765 --directory site
 │  ├─ build_static.py              # 静态联赛/球队页 + sitemap/robots/llms.txt
 │  ├─ live.js                      # A 档前端：轮询 manifest、提示刷新
 │  ├─ fetch_data.py                # 可选：重新下载球队赛果 CSV
+│  ├─ fetch_pl_recent.py           # 英超 CSV 滞后时从 FotMob 补最新场次+xG
 │  ├─ fetch_ucl.py                 # 可选：重新下载欧冠联赛阶段与逐场 xG
 │  ├─ fetch_players.py             # 可选：重新下载球员榜
 │  ├─ fetch_squads.py              # 可选：重新下载阵容与伤停
@@ -139,6 +142,9 @@ python -m http.server 8765 --directory site
 ```bash
 # 可选：重新下载 2026/27 球队赛果（会覆盖 data/raw/2026-27 的 CSV）
 python src/fetch_data.py
+
+# 英超 CSV 滞后时补最新场次与 xG（会写入 pl_recent.json）
+python src/fetch_pl_recent.py
 
 # 可选：重新下载欧冠联赛阶段与逐场 xG（会覆盖 ucl.json）
 python src/fetch_ucl.py
