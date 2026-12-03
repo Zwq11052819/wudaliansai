@@ -1,9 +1,9 @@
 # live/ —— A 档：静态托管 + manifest 轮询
 
-把单文件里的数据拆成 `dist/`，由 GitHub Actions **每日 13:00（北京时间）** 跑一次 `pipeline.py`，把静态产物发布到 GitHub Pages。浏览器只轮询 `manifest.json`，发现版本变化后刷新；**不需要后端、SSE 或数据库**。
+把单文件里的数据拆成 `dist/`，由 GitHub Actions **每日 18:10（北京时间）** 跑一次 `pipeline.py`，把静态产物发布到 GitHub Pages。浏览器只轮询 `manifest.json`，发现版本变化后刷新；**不需要后端、SSE 或数据库**。
 
 ```
-GitHub Actions (cron 0 5 * * *，北京时间 13:00)
+GitHub Actions (cron 10 10 * * *，北京时间 18:10)
   └─ python live/pipeline.py
        ├─ src/fetch_data.py      # 5 个国内联赛 CSV
        ├─ src/fetch_ucl.py       # 欧冠联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
@@ -43,14 +43,14 @@ node live/check_analytics.js dist/data.js dist/index.html
 1. 把项目推到 GitHub 仓库（默认分支 `main`）。
 2. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
 3. 推入 `.github/workflows/update.yml`；之后：
-   - 每天 13:00（北京时间）自动跑（`0 5 * * *` UTC）；
+   - 每天 18:10（北京时间）自动跑（`10 10 * * *` UTC）；
    - 也可在 Actions 页面手动 **Run workflow**。
 4. 页面地址：`https://<user>.github.io/<repo>/`。
 
 工作流会先跑 `live/pipeline.py`，再跑 `live/verify.py`，全部通过才上传 `dist/` 并部署；失败时 GitHub Pages 保持上一版，不会发布半成品。
 
 > GitHub 定时任务可能因平台负载延迟数分钟；需要更准时可改用 VPS 的 `cron`：
-> `0 5 * * * cd /srv/five-league && python live/pipeline.py && rsync -a --delete dist/ /var/www/five-league/`
+> `10 10 * * * cd /srv/five-league && python live/pipeline.py && rsync -a --delete dist/ /var/www/five-league/`
 
 ## 关键设计
 
