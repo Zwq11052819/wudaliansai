@@ -255,17 +255,26 @@ def prepare_squad(squad):
     excluded_value = 0.0
     counted_count = 0
     counted_key_count = 0
+    season_ending_count = 0
+    season_ending_key_count = 0
+    season_ending_value = 0.0
     for player in squad['injuries']:
         status = player.get('statusZh') or player.get('status') or ''
-        long_term = ('赛季报销' in status) or ('归期未定' in status) or ('2027年' in status)
-        player['longTerm'] = long_term
-        if long_term:
+        season_ending = '赛季报销' in status
+        other_long_term = ('归期未定' in status) or ('2027年' in status)
+        player['seasonEnding'] = season_ending
+        player['longTerm'] = other_long_term and not season_ending
+        if player['longTerm']:
             excluded_count += 1
             excluded_key_count += 1 if player.get('key') else 0
             excluded_value += float(player.get('marketValue') or 0)
             continue
         counted_count += 1
         counted_key_count += 1 if player.get('key') else 0
+        if season_ending:
+            season_ending_count += 1
+            season_ending_key_count += 1 if player.get('key') else 0
+            season_ending_value += float(player.get('marketValue') or 0)
         if player.get('suspension'):
             weight = 1.0
         elif '出战存疑' in status:
@@ -297,8 +306,11 @@ def prepare_squad(squad):
         'excludedCount': excluded_count,
         'excludedKeyCount': excluded_key_count,
         'excludedValue': round(excluded_value),
+        'seasonEndingCount': season_ending_count,
+        'seasonEndingKeyCount': season_ending_key_count,
+        'seasonEndingValue': round(season_ending_value),
         'byPosition': by_position,
-        'method': '缺阵身价加权 / 阵容总身价（不含长期缺阵）',
+        'method': '缺阵身价加权 / 阵容总身价（含赛季报销，不含 2027 复出/归期未定）',
     }
     return squad
 
