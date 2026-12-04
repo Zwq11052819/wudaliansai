@@ -332,6 +332,7 @@
           const isSel = selected.includes(t.i);
           const injCount = (t.squad?.injuries || []).length;
           const keyInjCount = (t.squad?.injuries || []).filter((p) => p.key).length;
+          const impact = t.squad?.injuryImpact;
           return `<tr class="team-row tier-${t.tier}" data-team="${t.i}" tabindex="0" aria-label="${U.esc(t.name)}，第 ${t.rank} 名，${t.pts} 分">
             <td class="c-rank"><span class="rank">${t.rank}</span></td>
             <td class="c-team"><span class="team-code">${U.esc(t.code)}</span><span class="team-nm">${U.esc(t.name)}</span></td>
@@ -346,7 +347,7 @@
             <td class="c-form">${formBadges(t.form, t.matches.slice(-5), analysis.byIndex)}</td>
             <td class="c-num wide">${U.fmt(t.ppg, 2)}</td>
             <td class="c-num wide">${t.adv.cleanSheets}</td>
-            ${showInjuries ? `<td class="c-num wide ${injCount ? 'inj-count' : ''}" title="伤停 ${injCount} 人，其中关键球员 ${keyInjCount} 人">${injCount}${keyInjCount ? '<i class="key-dot"></i>' : ''}</td>` : ''}
+            ${showInjuries ? `<td class="c-num wide ${injCount ? 'inj-count' : ''} ${impact ? 'impact-' + impact.level : ''}" title="伤停 ${injCount} 人，其中关键球员 ${keyInjCount} 人${impact ? `；影响 ${impact.label}（缺阵身价 ${U.fmt(impact.pct, 1)}%）` : ''}">${injCount}${keyInjCount ? '<i class="key-dot"></i>' : ''}${impact && impact.level === 'high' ? '<i class="impact-dot"></i>' : ''}</td>` : ''}
             <td class="c-act"><button type="button" class="cmp-toggle ${isSel ? 'on' : ''}" data-cmp="${t.i}"
               aria-pressed="${isSel}" aria-label="${isSel ? '移出对比' : '加入对比'}" title="${isSel ? '移出对比' : '加入对比'}">${isSel ? '✓' : '+'}</button></td>
           </tr>`;
@@ -467,10 +468,14 @@
     }).join('');
     const coachRow = `<tr><th scope="row" class="cmp-metric">主教练</th>${teams.map((t) => `
       <td class="cmp-val" title="${U.esc(t.coach ? `${t.coach.nameZh || t.coach.name}${t.coach.nameZh ? ' / ' + t.coach.name : ''}${t.coach.countryName ? ' · ' + t.coach.countryName : ''}` : '暂无主教练数据')}">${U.esc(t.coach?.nameZh || t.coach?.name || '—')}</td>`).join('')}</tr>`;
+    const impactRow = `<tr><th scope="row" class="cmp-metric">伤停影响</th>${teams.map((t) => {
+      const impact = t.squad?.injuryImpact;
+      return `<td class="cmp-val ${impact ? 'impact-' + impact.level : ''}" title="${impact ? `缺阵身价占阵容 ${U.fmt(impact.pct, 1)}% · 关键 ${impact.keyCount} 人` : '暂无阵容/伤停数据'}">${impact ? `${U.esc(impact.label)} ${U.fmt(impact.pct, 1)}%` : '—'}</td>`;
+    }).join('')}</tr>`;
 
     $('#compareTable').innerHTML = `
-      <table class="cmp-table">${header}<tbody>${body}${coachRow}</tbody></table>
-      <p class="cmp-note">百分位 = 同联赛内相对排名；高亮为该指标最佳。主教练为 FotMob 当前数据。</p>`;
+      <table class="cmp-table">${header}<tbody>${body}${coachRow}${impactRow}</tbody></table>
+      <p class="cmp-note">百分位 = 同联赛内相对排名；高亮为该指标最佳。主教练为 FotMob 当前数据，伤停影响 = 缺阵身价加权占比。</p>`;
     $('#compareNote').textContent = teams.length < 2
       ? '再添加 1 支球队即可进行对比；雷达图展示各队六维能力百分位。'
       : '雷达图与表格均为同联赛内对比；百分位 100 = 联赛最佳。';
@@ -723,6 +728,10 @@
     const squadPlayers = squad.players || [];
     const injuries = squad.injuries || [];
     const keyInjuries = injuries.filter((p) => p.key).length;
+    const injuryImpact = squad.injuryImpact || null;
+    const impactPositions = injuryImpact
+      ? Object.entries(injuryImpact.byPosition || {}).filter(([, n]) => n).map(([pos, n]) => `${pos} ${n}`).join(' · ')
+      : '';
     const coach = t.coach;
     const coachDisplay = coach ? (coach.nameZh || coach.name) : '';
     const coachOriginal = coach && coach.nameZh ? coach.name : '';
@@ -815,6 +824,11 @@
           </section>
           <section class="drawer-section">
             <div class="drawer-section-head"><h3>伤停情况</h3><span>关键 ${keyInjuries} 人 · FotMob · ${U.dateShort(DATA.meta.squadAsOf)}</span></div>
+            ${injuryImpact ? `<div class="injury-impact impact-${injuryImpact.level}">
+              <div class="impact-head"><span>伤停影响</span><b>${U.esc(injuryImpact.label)}</b><em>缺阵身价占阵容 ${U.fmt(injuryImpact.pct, 1)}%</em></div>
+              <div class="impact-bar"><i style="width:${Math.min(100, injuryImpact.pct)}%"></i></div>
+              <div class="impact-meta">关键球员 ${injuryImpact.keyCount} 人 · 伤停 ${injuryImpact.count} 人${impactPositions ? ` · ${U.esc(impactPositions)}` : ''}</div>
+            </div>` : ''}
             ${injuryRows || '<p class="squad-empty">暂无伤停记录</p>'}
           </section>
           <section class="drawer-section">
@@ -924,6 +938,7 @@
           <div><dt>伤停</dt><dd>数据源标注的伤病/停赛状态；预计复出时间为数据源文本的中文转写。</dd></div>
           <div><dt>关键球员</dt><dd>队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；用于标注伤停的重要性。</dd></div>
           <div><dt>主教练</dt><dd>FotMob 球队页的当前主教练；赛季战绩为联赛/联赛阶段执教数据，胜率 = 胜场 ÷ 场次。</dd></div>
+          <div><dt>伤停影响</dt><dd>伤停球员身价按状态加权（伤停 1、出战存疑 0.5、恢复训练 0.25）后，占阵容总身价的比例；≥18% 或关键球员 ≥3 人为“高”。</dd></div>
           <div><dt>零封率</dt><dd>未失球比赛 ÷ 场次。</dd></div>
           <div><dt>大 2.5 球率</dt><dd>该队参与的比赛总进球大于 2.5 的比例。</dd></div>
           <div><dt>双方进球率</dt><dd>该队参与的比赛双方都取得进球的比例。</dd></div>

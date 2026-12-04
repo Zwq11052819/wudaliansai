@@ -247,6 +247,42 @@ def prepare_squad(squad):
     # Rebuild from the same player objects so the flag is present everywhere.
     squad['injuries'] = [p for p in players if p.get('status')]
     squad['keyInjuries'] = sum(1 for p in squad['injuries'] if p.get('key'))
+    total_value = sum(float(p.get('marketValue') or 0) for p in players)
+    weighted_value = 0.0
+    by_position = {'GK': 0, 'DF': 0, 'MF': 0, 'FW': 0}
+    for player in squad['injuries']:
+        status = player.get('statusZh') or player.get('status') or ''
+        if player.get('suspension'):
+            weight = 1.0
+        elif '出战存疑' in status:
+            weight = 0.5
+        elif '恢复训练' in status:
+            weight = 0.25
+        else:
+            weight = 1.0
+        weighted_value += float(player.get('marketValue') or 0) * weight
+        pos = player.get('position') or ''
+        if pos in by_position:
+            by_position[pos] += 1
+    pct = (weighted_value / total_value * 100) if total_value else 0
+    key_count = squad['keyInjuries']
+    if pct >= 18 or key_count >= 3:
+        level, label = 'high', '高'
+    elif pct >= 9 or key_count >= 1:
+        level, label = 'medium', '中'
+    else:
+        level, label = 'low', '低'
+    squad['injuryImpact'] = {
+        'level': level,
+        'label': label,
+        'pct': round(pct, 1),
+        'weightedValue': round(weighted_value),
+        'totalValue': round(total_value),
+        'keyCount': key_count,
+        'count': len(squad['injuries']),
+        'byPosition': by_position,
+        'method': '缺阵身价加权 / 阵容总身价',
+    }
     return squad
 
 
@@ -511,6 +547,11 @@ def main():
             'keyInjuryCount': sum(
                 (team.get('squad') or {}).get('keyInjuries', 0)
                 for league in out_leagues for team in league['teams']
+            ),
+            'injuryImpactHighCount': sum(
+                1
+                for league in out_leagues for team in league['teams']
+                if (team.get('squad') or {}).get('injuryImpact', {}).get('level') == 'high'
             ),
             'nameSource': name_source,
             'nameTranslatedCount': len(name_map),

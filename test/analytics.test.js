@@ -23,6 +23,7 @@ assert(FOOTBALL_DATA.meta.squadTeamCount === 96, '96 team squads');
 assert(FOOTBALL_DATA.meta.squadPlayerCount > 2000, 'squad player count');
 assert(FOOTBALL_DATA.meta.injuryCount > 0, 'injury records');
 assert(FOOTBALL_DATA.meta.keyInjuryCount > 0, 'key injury records');
+assert(FOOTBALL_DATA.meta.injuryImpactHighCount > 0, 'injury impact analysis');
 assert(FOOTBALL_DATA.meta.nameTranslatedCount >= 2500, 'Chinese player names');
 assert(FOOTBALL_DATA.meta.coachCount >= 100, 'coach data');
 assert(FOOTBALL_DATA.meta.coachAsOf, 'coach snapshot date');
@@ -74,6 +75,7 @@ for (const league of FOOTBALL_DATA.leagues) {
     assert(league.teams.every((t) => Array.isArray(t.squad.injuries)), league.id + ' injury arrays');
     assert(league.teams.every((t) => t.squad.players.some((p) => p.position === 'GK')), league.id + ' goalkeepers');
     assert(league.teams.every((t) => typeof t.squad.keyInjuries === 'number'), league.id + ' key injury counts');
+    assert(league.teams.every((t) => t.squad.injuryImpact && t.squad.injuryImpact.pct >= 0), league.id + ' injury impact');
   }
 
   const homeGoals = a.teams.reduce((sum, t) => sum + t.home.gf, 0);

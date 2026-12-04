@@ -249,6 +249,11 @@ def team_page(league, team, data):
     squad_html = ''
     squad = team.get('squad') or {}
     players = squad.get('players') or []
+    impact = squad.get('injuryImpact')
+    impact_html = ''
+    if impact:
+        impact_html = f'''<h2>伤停影响</h2>
+<div class="box"><b>{esc(impact.get('label'))} · 缺阵身价 {fmt(impact.get('pct'), 1)}%</b><p>关键球员 {impact.get('keyCount', 0)} 人 · 伤停 {impact.get('count', 0)} 人</p><p>按伤停球员身价加权，占阵容总身价比例；仅作分析参考。</p></div>'''
     if players:
         injury_rows = []
         for p in squad.get('injuries') or []:
@@ -256,7 +261,7 @@ def team_page(league, team, data):
         player_rows = []
         for p in sorted(players, key=lambda p: (p.get('position') or '', p.get('number') or 99))[:40]:
             player_rows.append(f'<tr><td>{esc(p.get("nameZh") or p.get("name"))}</td><td>{esc(p.get("positionZh"))}</td><td>{esc(p.get("number") or "—")}</td><td>{esc(p.get("age") or "—")}</td><td>{esc(p.get("nationality"))}</td></tr>')
-        squad_html = f'''<h2>伤停</h2>
+        squad_html = f'''{impact_html}<h2>伤停</h2>
 <table class="squad"><thead><tr><th>球员</th><th>位置</th><th>状态</th></tr></thead><tbody>{''.join(injury_rows) or '<tr><td colspan="3">暂无伤停记录</td></tr>'}</tbody></table>
 <h2>阵容</h2>
 <table class="squad"><thead><tr><th>球员</th><th>位置</th><th>号码</th><th>年龄</th><th>国籍</th></tr></thead><tbody>{''.join(player_rows)}</tbody></table>'''
@@ -380,6 +385,7 @@ def main():
                 'code': team['code'], 'rank': team['rank'], 'pts': team['pts'],
                 'coach': (team.get('coach') or {}).get('nameZh') or (team.get('coach') or {}).get('name', ''),
                 'coachEn': (team.get('coach') or {}).get('name', ''),
+                'injuryImpact': (team.get('squad') or {}).get('injuryImpact') or None,
                 'url': f'teams/{tslug}.html',
             })
             urls.append(f'{BASE}teams/{tslug}.html')

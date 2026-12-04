@@ -152,6 +152,8 @@ def main():
     teams_json = json.loads((out / "data" / "teams.json").read_text(encoding="utf-8"))
     check("coach in teams.json", any((t.get("coach") or "") for t in teams_json.get("teams", [])))
     check("coach on static team page", "主教练" in (out / "teams" / "ucl-rma.html").read_text(encoding="utf-8"))
+    check("injury impact in teams.json", any(t.get("injuryImpact") for t in teams_json.get("teams", [])))
+    check("injury impact on static page", "伤停影响" in (out / "teams" / "pl-ars.html").read_text(encoding="utf-8"))
     index_html = (out / "index.html").read_text(encoding="utf-8")
     check("index canonical", 'rel="canonical"' in index_html)
     check("index noscript summary", "<noscript>" in index_html and "静态页面索引" in index_html)

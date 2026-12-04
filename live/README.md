@@ -76,7 +76,7 @@ node live/check_analytics.js dist/data.js dist/index.html
 | [`../src/fetch_coaches.py`](../src/fetch_coaches.py) | 111 个唯一球队的主教练与当前赛季战绩 |
 | [`../src/fetch_coach_names_zh.py`](../src/fetch_coach_names_zh.py) | 教练中文音译 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
-| `verify.py` | 静态链路 31 项检查，全绿返回 0 |
+| `verify.py` | 静态链路 33 项检查，全绿返回 0 |
 | `check_analytics.js` | 在 Node 中复算拆分后的数据 |
 
 ## 产物

@@ -2553,6 +2553,73 @@ select:disabled {
   color: var(--gold);
 }
 
+.injury-impact {
+  margin: 8px 0 10px;
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: 9px;
+  background: var(--surface-2);
+}
+
+.injury-impact.impact-high { border-left-color: var(--danger); }
+.injury-impact.impact-medium { border-left-color: var(--gold); }
+.injury-impact.impact-low { border-left-color: var(--series-1); }
+
+.impact-head {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  flex-wrap: wrap;
+  color: var(--text-3);
+  font-size: 9.5px;
+}
+
+.impact-head span { color: var(--text-2); font-weight: 600; }
+.impact-head b { color: var(--danger); font-size: 13px; }
+.injury-impact.impact-medium .impact-head b { color: var(--gold); }
+.injury-impact.impact-low .impact-head b { color: var(--series-1); }
+.impact-head em { font-style: normal; }
+
+.impact-bar {
+  height: 5px;
+  margin: 7px 0 5px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.impact-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--danger);
+  transition: width 0.3s ease;
+}
+
+.injury-impact.impact-medium .impact-bar i { background: var(--gold); }
+.injury-impact.impact-low .impact-bar i { background: var(--series-1); }
+
+.impact-meta {
+  color: var(--text-3);
+  font-size: 8.5px;
+}
+
+.impact-dot {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: var(--danger);
+  vertical-align: 2px;
+  box-shadow: 0 0 5px color-mix(in srgb, var(--danger) 60%, transparent);
+}
+
+.cmp-val.impact-high { color: var(--danger); font-weight: 700; }
+.cmp-val.impact-medium { color: var(--gold); font-weight: 600; }
+.cmp-val.impact-low { color: var(--series-1); }
+
 .injury-body {
   display: flex;
   flex-direction: column;
