@@ -250,31 +250,13 @@ def prepare_squad(squad):
     total_value = sum(float(p.get('marketValue') or 0) for p in players)
     weighted_value = 0.0
     by_position = {'GK': 0, 'DF': 0, 'MF': 0, 'FW': 0}
-    excluded_count = 0
-    excluded_key_count = 0
-    excluded_value = 0.0
-    counted_count = 0
-    counted_key_count = 0
     season_ending_count = 0
-    season_ending_key_count = 0
-    season_ending_value = 0.0
     for player in squad['injuries']:
         status = player.get('statusZh') or player.get('status') or ''
-        season_ending = '赛季报销' in status
-        other_long_term = ('归期未定' in status) or ('2027年' in status)
-        player['seasonEnding'] = season_ending
-        player['longTerm'] = other_long_term and not season_ending
-        if player['longTerm']:
-            excluded_count += 1
-            excluded_key_count += 1 if player.get('key') else 0
-            excluded_value += float(player.get('marketValue') or 0)
-            continue
-        counted_count += 1
-        counted_key_count += 1 if player.get('key') else 0
-        if season_ending:
+        player['seasonEnding'] = '赛季报销' in status
+        player['longTerm'] = False
+        if player['seasonEnding']:
             season_ending_count += 1
-            season_ending_key_count += 1 if player.get('key') else 0
-            season_ending_value += float(player.get('marketValue') or 0)
         if player.get('suspension'):
             weight = 1.0
         elif '出战存疑' in status:
@@ -288,10 +270,10 @@ def prepare_squad(squad):
         if pos in by_position:
             by_position[pos] += 1
     pct = (weighted_value / total_value * 100) if total_value else 0
-    key_count = counted_key_count
-    if (pct >= 10 and key_count >= 2) or pct >= 25:
+    key_count = squad['keyInjuries']
+    if pct >= 25 or key_count >= 3:
         level, label = 'high', '高'
-    elif (pct >= 5 and key_count >= 1) or pct >= 12:
+    elif pct >= 12 or key_count >= 2:
         level, label = 'medium', '中'
     else:
         level, label = 'low', '低'
@@ -302,15 +284,11 @@ def prepare_squad(squad):
         'weightedValue': round(weighted_value),
         'totalValue': round(total_value),
         'keyCount': key_count,
-        'count': counted_count,
-        'excludedCount': excluded_count,
-        'excludedKeyCount': excluded_key_count,
-        'excludedValue': round(excluded_value),
+        'count': len(squad['injuries']),
+        'excludedCount': 0,
         'seasonEndingCount': season_ending_count,
-        'seasonEndingKeyCount': season_ending_key_count,
-        'seasonEndingValue': round(season_ending_value),
         'byPosition': by_position,
-        'method': '缺阵身价加权 / 阵容总身价（含赛季报销，不含 2027 复出/归期未定）',
+        'method': '缺阵身价加权 / 阵容总身价（含全部伤停）',
     }
     return squad
 

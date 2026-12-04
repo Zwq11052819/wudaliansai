@@ -253,7 +253,7 @@ def team_page(league, team, data):
     impact_html = ''
     if impact:
         impact_html = f'''<h2>伤停影响</h2>
-<div class="box"><b>{esc(impact.get('label'))} · 缺阵身价 {fmt(impact.get('pct'), 1)}%</b><p>关键球员 {impact.get('keyCount', 0)} 人 · 计入伤停 {impact.get('count', 0)} 人 · 赛季报销 {impact.get('seasonEndingCount', 0)} 人 · 其他长期 {impact.get('excludedCount', 0)} 人不计入</p><p>按伤停球员身价加权，占阵容总身价比例；含赛季报销，不含 2027 复出/归期未定，仅作分析参考。</p></div>'''
+<div class="box"><b>{esc(impact.get('label'))} · 缺阵身价 {fmt(impact.get('pct'), 1)}%</b><p>关键球员 {impact.get('keyCount', 0)} 人 · 伤停 {impact.get('count', 0)} 人</p><p>按伤停球员身价加权，占阵容总身价比例；含全部伤停，仅作分析参考。</p></div>'''
     if players:
         injury_rows = []
         for p in squad.get('injuries') or []:
