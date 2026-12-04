@@ -347,7 +347,7 @@
             <td class="c-form">${formBadges(t.form, t.matches.slice(-5), analysis.byIndex)}</td>
             <td class="c-num wide">${U.fmt(t.ppg, 2)}</td>
             <td class="c-num wide">${t.adv.cleanSheets}</td>
-            ${showInjuries ? `<td class="c-num wide ${injCount ? 'inj-count' : ''} ${impact ? 'impact-' + impact.level : ''}" title="伤停 ${injCount} 人，其中关键球员 ${keyInjCount} 人${impact ? `；影响 ${impact.label}（缺阵身价 ${U.fmt(impact.pct, 1)}%）` : ''}">${injCount}${keyInjCount ? '<i class="key-dot"></i>' : ''}${impact && impact.level === 'high' ? '<i class="impact-dot"></i>' : ''}</td>` : ''}
+            ${showInjuries ? `<td class="c-num wide ${injCount ? 'inj-count' : ''} ${impact ? 'impact-' + impact.level : ''}" title="伤停 ${injCount} 人，其中关键球员 ${keyInjCount} 人${impact ? `；影响 ${impact.label}（计入 ${impact.count} 人，长期缺阵 ${impact.excludedCount} 人不计入，缺阵身价 ${U.fmt(impact.pct, 1)}%）` : ''}">${injCount}${keyInjCount ? '<i class="key-dot"></i>' : ''}${impact && impact.level === 'high' ? '<i class="impact-dot"></i>' : ''}</td>` : ''}
             <td class="c-act"><button type="button" class="cmp-toggle ${isSel ? 'on' : ''}" data-cmp="${t.i}"
               aria-pressed="${isSel}" aria-label="${isSel ? '移出对比' : '加入对比'}" title="${isSel ? '移出对比' : '加入对比'}">${isSel ? '✓' : '+'}</button></td>
           </tr>`;
@@ -470,7 +470,7 @@
       <td class="cmp-val" title="${U.esc(t.coach ? `${t.coach.nameZh || t.coach.name}${t.coach.nameZh ? ' / ' + t.coach.name : ''}${t.coach.countryName ? ' · ' + t.coach.countryName : ''}` : '暂无主教练数据')}">${U.esc(t.coach?.nameZh || t.coach?.name || '—')}</td>`).join('')}</tr>`;
     const impactRow = `<tr><th scope="row" class="cmp-metric">伤停影响</th>${teams.map((t) => {
       const impact = t.squad?.injuryImpact;
-      return `<td class="cmp-val ${impact ? 'impact-' + impact.level : ''}" title="${impact ? `缺阵身价占阵容 ${U.fmt(impact.pct, 1)}% · 关键 ${impact.keyCount} 人` : '暂无阵容/伤停数据'}">${impact ? `${U.esc(impact.label)} ${U.fmt(impact.pct, 1)}%` : '—'}</td>`;
+      return `<td class="cmp-val ${impact ? 'impact-' + impact.level : ''}" title="${impact ? `缺阵身价占阵容 ${U.fmt(impact.pct, 1)}% · 关键 ${impact.keyCount} 人 · 长期缺阵 ${impact.excludedCount} 人不计入` : '暂无阵容/伤停数据'}">${impact ? `${U.esc(impact.label)} ${U.fmt(impact.pct, 1)}%` : '—'}</td>`;
     }).join('')}</tr>`;
 
     $('#compareTable').innerHTML = `
@@ -748,7 +748,7 @@
       const original = p.nameZh ? `${p.name} · ` : '';
       return `<div class="injury-row ${p.key ? 'key' : ''}">
         <span class="injury-badge ${p.suspension ? 'susp' : ''}">${p.suspension ? '停赛' : '伤停'}</span>
-        <div class="injury-body"><b>${U.esc(displayName)}${p.key ? `<span class="key-tag" title="${U.esc(p.keyReason || '关键球员')}">关键</span>` : ''}</b><em>${U.esc(original)}${U.esc(meta)}${p.statusZh ? ` · ${U.esc(p.statusZh)}` : ''}${U.esc(keyNote)}</em></div>
+        <div class="injury-body"><b>${U.esc(displayName)}${p.key ? `<span class="key-tag" title="${U.esc(p.keyReason || '关键球员')}">关键</span>` : ''}${p.longTerm ? '<span class="long-tag" title="长期缺阵，不计入影响">长期</span>' : ''}</b><em>${U.esc(original)}${U.esc(meta)}${p.statusZh ? ` · ${U.esc(p.statusZh)}` : ''}${U.esc(keyNote)}</em></div>
       </div>`;
     }).join('');
     const squadGroups = [
@@ -825,9 +825,9 @@
           <section class="drawer-section">
             <div class="drawer-section-head"><h3>伤停情况</h3><span>关键 ${keyInjuries} 人 · FotMob · ${U.dateShort(DATA.meta.squadAsOf)}</span></div>
             ${injuryImpact ? `<div class="injury-impact impact-${injuryImpact.level}">
-              <div class="impact-head"><span>伤停影响</span><b>${U.esc(injuryImpact.label)}</b><em>缺阵身价占阵容 ${U.fmt(injuryImpact.pct, 1)}%</em></div>
+              <div class="impact-head"><span>伤停影响（不含长期）</span><b>${U.esc(injuryImpact.label)}</b><em>缺阵身价占阵容 ${U.fmt(injuryImpact.pct, 1)}%</em></div>
               <div class="impact-bar"><i style="width:${Math.min(100, injuryImpact.pct)}%"></i></div>
-              <div class="impact-meta">关键球员 ${injuryImpact.keyCount} 人 · 伤停 ${injuryImpact.count} 人${impactPositions ? ` · ${U.esc(impactPositions)}` : ''}</div>
+              <div class="impact-meta">关键球员 ${injuryImpact.keyCount} 人 · 计入伤停 ${injuryImpact.count} 人${injuryImpact.excludedCount ? ` · 长期缺阵 ${injuryImpact.excludedCount} 人不计入` : ''}${impactPositions ? ` · ${U.esc(impactPositions)}` : ''}</div>
             </div>` : ''}
             ${injuryRows || '<p class="squad-empty">暂无伤停记录</p>'}
           </section>
@@ -938,7 +938,7 @@
           <div><dt>伤停</dt><dd>数据源标注的伤病/停赛状态；预计复出时间为数据源文本的中文转写。</dd></div>
           <div><dt>关键球员</dt><dd>队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；用于标注伤停的重要性。</dd></div>
           <div><dt>主教练</dt><dd>FotMob 球队页的当前主教练；赛季战绩为联赛/联赛阶段执教数据，胜率 = 胜场 ÷ 场次。</dd></div>
-          <div><dt>伤停影响</dt><dd>伤停球员身价按状态加权（伤停 1、出战存疑 0.5、恢复训练 0.25）后，占阵容总身价的比例；≥30% 或关键球员 ≥4 人为“高”，≥15% 或关键球员 ≥2 人为“中”。</dd></div>
+          <div><dt>伤停影响</dt><dd>伤停球员身价按状态加权（伤停 1、出战存疑 0.5、恢复训练 0.25）后，占阵容总身价的比例；不含长期缺阵（赛季报销、2027 年复出、归期未定）；≥30% 或关键球员 ≥4 人为“高”，≥15% 或关键球员 ≥2 人为“中”。</dd></div>
           <div><dt>零封率</dt><dd>未失球比赛 ÷ 场次。</dd></div>
           <div><dt>大 2.5 球率</dt><dd>该队参与的比赛总进球大于 2.5 的比例。</dd></div>
           <div><dt>双方进球率</dt><dd>该队参与的比赛双方都取得进球的比例。</dd></div>

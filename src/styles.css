@@ -2647,6 +2647,19 @@ select:disabled {
   vertical-align: 1px;
 }
 
+.long-tag {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 4px;
+  border: 1px solid color-mix(in srgb, var(--text-3) 28%, transparent);
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--text-3) 9%, transparent);
+  color: var(--text-3);
+  font-size: 7.5px;
+  line-height: 1.5;
+  vertical-align: 1px;
+}
+
 .key-number {
   color: var(--gold) !important;
 }
