@@ -289,9 +289,9 @@ def prepare_squad(squad):
             by_position[pos] += 1
     pct = (weighted_value / total_value * 100) if total_value else 0
     key_count = counted_key_count
-    if pct >= 25 or key_count >= 3:
+    if (pct >= 10 and key_count >= 2) or pct >= 25:
         level, label = 'high', '高'
-    elif pct >= 12 or key_count >= 2:
+    elif (pct >= 5 and key_count >= 1) or pct >= 12:
         level, label = 'medium', '中'
     else:
         level, label = 'low', '低'
