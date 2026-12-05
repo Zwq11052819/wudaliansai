@@ -420,6 +420,17 @@
     if (meta) {
       meta.textContent = `预期进球：主 ${U.fmt(p.lambdaHome, 2)} · 客 ${U.fmt(p.lambdaAway, 2)} · 样本 ${p.sample.home}+${p.sample.away} 场 · ${p.model}`;
     }
+    const injuryBox = $('#predictInjury');
+    if (injuryBox) {
+      const hInj = p.injury?.home;
+      const aInj = p.injury?.away;
+      if (hInj && aInj && (hInj.pct || aInj.pct)) {
+        const hit = (x) => `伤停 ${U.fmt(x.pct, 1)}% · 进攻 ${U.fmt((1 - x.attack) * 100, 1)}%↓ / 失球 ${U.fmt((x.defense - 1) * 100, 1)}%↑`;
+        injuryBox.innerHTML = `<span>伤停修正</span><b>主 ${U.esc(hit(hInj))}</b><b>客 ${U.esc(hit(aInj))}</b>`;
+      } else {
+        injuryBox.textContent = '伤停修正：双方暂无可用伤停数据';
+      }
+    }
   }
 
   function renderCompare(analysis) {
@@ -944,7 +955,7 @@
           <div><dt>双方进球率</dt><dd>该队参与的比赛双方都取得进球的比例。</dd></div>
           <div><dt>强强对话</dt><dd>对阵当前排名前六球队的场均积分。</dd></div>
           <div><dt>积分波动</dt><dd>单场积分（3/1/0）的标准差，越低越稳定。</dd></div>
-          <div><dt>胜平负预测</dt><dd>用双方 xG/进球、失球与联赛主客场均值构造 Poisson 期望进球，再累加比分矩阵得到主胜/平/客胜概率；样本少时向联赛均值收缩，仅供参考。</dd></div>
+          <div><dt>胜平负预测</dt><dd>用双方 xG/进球、失球与联赛主客场均值构造 Poisson 期望进球，再叠加伤停修正（缺阵身价占比降低本方进攻、提高对手进攻），累加比分矩阵得到主胜/平/客胜概率；样本少时向联赛均值收缩，仅供参考。</dd></div>
           <div><dt>排名规则</dt><dd>积分 &gt; 净胜球 &gt; 进球数；同分时未计入部分联赛的相互战绩细则。</dd></div>
           <div><dt>能力百分位</dt><dd>同联赛内相对位置，100 代表该项最佳；雷达图为六维百分位。</dd></div>
           <div><dt>赛程强度</dt><dd>对手当前平均积分，数值越高说明已踢赛程越硬。</dd></div>

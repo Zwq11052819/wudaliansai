@@ -166,7 +166,7 @@
             <div>
               <span class="modal-kicker">MATCH PREDICTION</span>
               <h3>胜平负预测</h3>
-              <p>基于双方联赛内攻防与 xG 的泊松模型，仅供分析参考，不构成投注建议</p>
+              <p>基于双方联赛内攻防、xG 与伤停影响的泊松模型，仅供分析参考，不构成投注建议</p>
             </div>
             <div class="prediction-picker">
               <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
@@ -183,6 +183,7 @@
             <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
           </div>
           <div class="prediction-meta" id="predictMeta"></div>
+          <div class="prediction-injury" id="predictInjury"></div>
         </section>
         <p class="compare-note" id="compareNote"></p>
       </article>

@@ -391,8 +391,28 @@
     const a = factors(away);
     const homeFactor = clamp((summary.homeGoalAvg || avg) / avg, 0.7, 1.4);
     const awayFactor = clamp((summary.awayGoalAvg || avg) / avg, 0.7, 1.4);
-    const lambdaHome = clamp(avg * h.attack * a.defense * homeFactor, 0.25, 4.2);
-    const lambdaAway = clamp(avg * a.attack * h.defense * awayFactor, 0.25, 4.2);
+    const baseLambdaHome = clamp(avg * h.attack * a.defense * homeFactor, 0.25, 4.2);
+    const baseLambdaAway = clamp(avg * a.attack * h.defense * awayFactor, 0.25, 4.2);
+
+    // Injury adjustment: missing squad value reduces a team's own attack and
+    // increases the opponent's expected goals. Capped at 25% of squad value.
+    const injuryFor = (team) => {
+      const impact = team.squad && team.squad.injuryImpact;
+      const pct = impact ? Number(impact.pct) || 0 : 0;
+      const alpha = Math.min(Math.max(pct, 0), 25) * 0.004;
+      return {
+        pct: impact ? pct : 0,
+        level: impact ? impact.level : null,
+        label: impact ? impact.label : '',
+        alpha,
+        attack: 1 - alpha,
+        defense: 1 + alpha,
+      };
+    };
+    const homeInjury = injuryFor(home);
+    const awayInjury = injuryFor(away);
+    const lambdaHome = clamp(baseLambdaHome * homeInjury.attack * awayInjury.defense, 0.25, 4.2);
+    const lambdaAway = clamp(baseLambdaAway * awayInjury.attack * homeInjury.defense, 0.25, 4.2);
 
     function poisson(k, lambda) {
       let p = Math.exp(-lambda);
@@ -423,7 +443,10 @@
       homeTeam: home.name,
       awayTeam: away.name,
       sample: { home: home.p || 0, away: away.p || 0 },
-      model: 'Poisson · xG/进球 65/35 · 向联赛均值收缩',
+      injury: { home: homeInjury, away: awayInjury },
+      baseLambdaHome,
+      baseLambdaAway,
+      model: 'Poisson · xG/进球 65/35 · 向联赛均值收缩 · 伤停修正',
     };
   }
 
