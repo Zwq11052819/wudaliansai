@@ -9,6 +9,7 @@ GitHub Actions (cron 10 4 * * *，北京时间 12:10)
        ├─ src/fetch_pl_recent.py # 英超 CSV 滞后时补最新场次+xG
        ├─ src/fetch_ucl.py       # 欧冠联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
        ├─ src/fetch_uel.py       # 欧联联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
+       ├─ src/fetch_uecl.py      # 欧协联联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
        ├─ src/build_data.py      # data.js
        ├─ src/build_site.py      # dist/{index.html,data.js,live.js,manifest.json}
        └─ src/build_static.py    # 可抓取静态页/JSON/sitemap/robots/llms.txt
@@ -20,7 +21,7 @@ GitHub Actions (cron 10 4 * * *，北京时间 12:10)
 ## 快速开始
 
 ```powershell
-# 全流程：下载五大联赛赛果 + 欧冠 + 欧联 -> 编译 -> 拆分包（会覆盖 data/raw 的 CSV/UCL/UEL）
+# 全流程：下载五大联赛赛果 + 欧冠 + 欧联 + 欧协联 -> 编译 -> 拆分包（会覆盖 data/raw 的 CSV/UCL/UEL）
 python live/pipeline.py
 
 # 只用已有 CSV 重新构建
@@ -72,9 +73,10 @@ node live/check_analytics.js dist/data.js dist/index.html
 | --- | --- |
 | [`../src/build_site.py`](../src/build_site.py) | 单文件 → `dist/` 拆分包，写 manifest/版本号 |
 | [`../src/live.js`](../src/live.js) | A 档客户端：轮询 manifest、提示、刷新、恢复视图 |
-| `pipeline.py` | 采集（五大联赛 + 欧冠 + 欧联）→ 编译 → 拆分构建；`--full` 可选富化 |
+| `pipeline.py` | 采集（五大联赛 + 欧冠 + 欧联 + 欧协联）→ 编译 → 拆分构建；`--full` 可选富化 |
 | [`../src/fetch_ucl.py`](../src/fetch_ucl.py) | 欧冠 36 队/90 场 + 逐场 xG，带缓存 |
 | [`../src/fetch_uel.py`](../src/fetch_uel.py) | 欧联 36 队/90 场 + 逐场 xG，带缓存 |
+| [`../src/fetch_uecl.py`](../src/fetch_uecl.py) | 欧协联 36 队/72 场 + 逐场 xG，带缓存 |
 | [`../src/fetch_coaches.py`](../src/fetch_coaches.py) | 111 个唯一球队的主教练与当前赛季战绩 |
 | [`../src/fetch_coach_names_zh.py`](../src/fetch_coach_names_zh.py) | 教练中文音译 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
@@ -109,7 +111,7 @@ dist/
 
 ## 说明
 
-- 赛果与 xG：五大联赛来自 football-data.co.uk，欧冠/欧联来自 FotMob；都是赛后补录，**不是比赛中秒级比分**。A 档目标是“打开即最新一轮”，不是 live 比分。
+- 赛果与 xG：五大联赛来自 football-data.co.uk，欧冠/欧联/欧协联来自 FotMob；都是赛后补录，**不是比赛中秒级比分**。A 档目标是“打开即最新一轮”，不是 live 比分。
 - 主教练：FotMob 球队页，含 111 个唯一球队；随 `--full` 刷新。
 - 实时比分：页面顶部和「赛果」页提供 [football-data Livescore](https://livescore.football-data.co.uk/) 外链；该页面是第三方 widget，站点只做入口，不抓取、不参与积分/xG 计算。
 - 球员榜/阵容/伤停/中文名是天级数据；默认流水线只刷新赛果。要刷新富化数据用 `python live/pipeline.py --full`，或单独跑对应 `fetch_*.py` 后重建。

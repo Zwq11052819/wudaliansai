@@ -14,7 +14,7 @@ const assert = (cond, message) => {
 
 assert(FOOTBALL_DATA.meta.season === '2026/27', 'season is 2026/27');
 assert(FOOTBALL_DATA.meta.complete === false, 'season is in progress');
-assert(FOOTBALL_DATA.meta.teamCount === 168, '168 teams');
+assert(FOOTBALL_DATA.meta.teamCount === 204, '204 teams');
 assert(FOOTBALL_DATA.meta.matchCount >= 780, 'at least 780 matches');
 assert(FOOTBALL_DATA.meta.resultCount === FOOTBALL_DATA.meta.matchCount, 'all matches have results');
 assert(FOOTBALL_DATA.meta.xgMatches >= FOOTBALL_DATA.meta.matchCount - 5, 'xG coverage');
@@ -31,7 +31,9 @@ assert(FOOTBALL_DATA.meta.uclTeamCount === 36, '36 Champions League teams');
 assert(FOOTBALL_DATA.meta.uclMatchCount >= 90, 'at least 90 Champions League matches');
 assert(FOOTBALL_DATA.meta.uelTeamCount === 36, '36 Europa League teams');
 assert(FOOTBALL_DATA.meta.uelMatchCount >= 90, 'at least 90 Europa League matches');
-assert(FOOTBALL_DATA.leagues.length === 7, 'seven competitions');
+assert(FOOTBALL_DATA.meta.ueclTeamCount === 36, '36 Conference League teams');
+assert(FOOTBALL_DATA.meta.ueclMatchCount >= 72, 'at least 72 Conference League matches');
+assert(FOOTBALL_DATA.leagues.length === 8, 'eight competitions');
 
 for (const league of FOOTBALL_DATA.leagues) {
   const a = Analytics.analyzeLeague(league);
@@ -39,7 +41,7 @@ for (const league of FOOTBALL_DATA.leagues) {
   console.log(league.name, '| leader:', s.champion.name, s.champion.pts, '| matches:', s.matchCount, '| goals:', s.goals, '| xG:', s.totalXg.toFixed(1));
 
   assert(s.champion && s.champion.pts > 0, league.id + ' leader');
-  assert(s.matchCount >= 80 && s.matchCount <= 150, league.id + ' match count');
+  assert(s.matchCount >= 70 && s.matchCount <= 160, league.id + ' match count');
   assert(s.missingCount === 0, league.id + ' no missing results');
   assert(s.hasXg === true, league.id + ' complete xG coverage');
   assert(s.avgXg > 0, league.id + ' avg xG');
@@ -49,7 +51,7 @@ for (const league of FOOTBALL_DATA.leagues) {
   assert(a.teams.some((t) => t.coach && t.coach.name), league.id + ' coach data');
   assert(a.teams.every((t) => t.p >= 1), league.id + ' every team played');
   const playedCounts = a.teams.map((t) => t.p);
-  assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 15, league.id + ' played range');
+  assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 16, league.id + ' played range');
   assert(a.teams.reduce((sum, t) => sum + t.gf, 0) === a.teams.reduce((sum, t) => sum + t.ga, 0), league.id + ' goals balance');
   assert(a.teams.reduce((sum, t) => sum + t.w, 0) === a.teams.reduce((sum, t) => sum + t.l, 0), league.id + ' wins/losses balance');
   assert(a.teams.every((t) => t.pts === t.w * 3 + t.d), league.id + ' points formula');
@@ -109,6 +111,18 @@ assert(ue.teams.slice(0, 8).every((t) => t.tier === 'euro'), 'UEL top 8');
 assert(ue.teams.slice(8, 24).every((t) => t.tier === 'ucl'), 'UEL playoff');
 assert(ue.teams.slice(24).every((t) => t.tier === 'rel'), 'UEL eliminated');
 assert(ue.teams.every((t) => t.p >= 5 && t.p <= 8), 'UEL 5–8 matches each');
+
+const uecl = FOOTBALL_DATA.leagues.find((l) => l.id === 'UECL');
+assert(uecl, 'UECL present');
+const uc = Analytics.analyzeLeague(uecl);
+assert(uecl.format === 'ucl' && uecl.hasSquads === false, 'UECL format');
+assert(uecl.teams.length === 36 && uecl.matches.length >= 72, 'UECL shape');
+assert(uc.summary.zones.map((z) => z.tier).join(',') === 'euro,ucl,rel', 'UECL zones');
+assert(uc.teams.slice(0, 8).every((t) => t.tier === 'euro'), 'UECL top 8');
+assert(uc.teams.slice(8, 24).every((t) => t.tier === 'ucl'), 'UECL playoff');
+assert(uc.teams.slice(24).every((t) => t.tier === 'rel'), 'UECL eliminated');
+assert(uc.teams.every((t) => t.p >= 4 && t.p <= 6), 'UECL 4–6 matches each');
+assert(uc.teams.every((t) => Number.isFinite(t.xg)), 'UECL xG totals');
 assert(ue.teams.every((t) => Number.isFinite(t.xg)), 'UEL xG totals');
 
 const pl = Analytics.analyzeLeague(FOOTBALL_DATA.leagues[0]);

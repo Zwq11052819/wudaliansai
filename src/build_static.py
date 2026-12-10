@@ -142,7 +142,7 @@ def page(title, description, canonical, body, jsonld=None, prefix=''):
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="五大联赛 · 欧冠 · 欧联 · 球队数据分析">
+<meta property="og:site_name" content="五大联赛 · 欧战 · 球队数据分析">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{esc(canonical)}">
@@ -167,9 +167,9 @@ footer{{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a href="{prefix}index.html">五大联赛 · 欧冠 · 欧联 · 球队数据分析</a> <span class="meta">2026/27</span></header>
+<header class="top"><a href="{prefix}index.html">五大联赛 · 欧战 · 球队数据分析</a> <span class="meta">2026/27</span></header>
 {body}
-<footer>数据：football-data.co.uk（五大联赛）、FotMob（欧冠/欧联/阵容/伤停）。生成于 {datetime.now().strftime('%Y-%m-%d')}。交互版：<a href="{prefix}index.html">{esc(BASE)}</a></footer>
+<footer>数据：football-data.co.uk（五大联赛）、FotMob（欧冠/欧联/欧协联/阵容/伤停）。生成于 {datetime.now().strftime('%Y-%m-%d')}。交互版：<a href="{prefix}index.html">{esc(BASE)}</a></footer>
 </div>
 </body>
 </html>
@@ -315,7 +315,7 @@ def inject_index(payload, league_summaries):
     for item in league_summaries:
         links.append(f'<li><a href="{item["url"]}">{esc(item["name"])}</a> · 领头羊 {esc(item["leader"])} · {item["matches"]} 场</li>')
     summary = f'''<section class="crawl-index">
-<h1>五大联赛 + 欧冠 + 欧联 2026/27 数据</h1>
+<h1>五大联赛 + 欧冠 + 欧联 + 欧协联 2026/27 数据</h1>
 <p>共 {meta['teamCount']} 支球队、{meta['matchCount']} 场比赛，数据截至 {esc(meta['asOf'])}。以下为静态页面索引，无需 JavaScript 即可阅读。</p>
 <ul>{''.join(links)}</ul>
 <p><a href="data/leagues.json">leagues.json</a> · <a href="data/teams.json">teams.json</a> · <a href="llms.txt">llms.txt</a></p>
@@ -327,8 +327,8 @@ def inject_index(payload, league_summaries):
     dataset = {
         '@context': 'https://schema.org',
         '@type': 'Dataset',
-        'name': '五大联赛 + 欧冠 + 欧联 2026/27 球队数据',
-        'description': '2026/27 英超、西甲、意甲、德甲、法甲、欧冠与欧联联赛阶段赛果、xG、积分榜、阵容与伤停。',
+        'name': '五大联赛 + 欧冠 + 欧联 + 欧协联 2026/27 球队数据',
+        'description': '2026/27 英超、西甲、意甲、德甲、法甲、欧冠、欧联与欧协联联赛阶段赛果、xG、积分榜、阵容与伤停。',
         'url': canonical,
         'temporalCoverage': '2026-08/2027-05',
         'creator': {'@type': 'Organization', 'name': 'Football Analytics'},
@@ -341,9 +341,9 @@ def inject_index(payload, league_summaries):
 <link rel="canonical" href="{esc(canonical)}">
 <link rel="alternate" type="application/json" href="data/leagues.json">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="五大联赛 · 欧冠 · 欧联 · 球队数据分析">
+<meta property="og:site_name" content="五大联赛 · 欧战 · 球队数据分析">
 <meta property="og:title" content="{esc(meta['title'])}">
-<meta property="og:description" content="2026/27 五大联赛、欧冠与欧联积分榜、赛果、xG、伤停与胜平负预测。">
+<meta property="og:description" content="2026/27 五大联赛、欧冠、欧联与欧协联积分榜、赛果、xG、伤停与胜平负预测。">
 <meta property="og:url" content="{esc(canonical)}">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{json.dumps(dataset, ensure_ascii=False)}</script>'''
@@ -407,7 +407,7 @@ def main():
     (DIST / 'sitemap.xml').write_text('\n'.join(sitemap), encoding='utf-8')
     (DIST / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n', encoding='utf-8')
 
-    llms = [f'# 五大联赛 + 欧冠 + 欧联 2026/27 球队数据分析', '', f'> 共 {meta["teamCount"]} 支球队、{meta["matchCount"]} 场比赛，数据截至 {meta["asOf"]}。', '', '## 静态联赛页', '']
+    llms = [f'# 五大联赛 + 欧冠 + 欧联 + 欧协联 2026/27 球队数据分析', '', f'> 共 {meta["teamCount"]} 支球队、{meta["matchCount"]} 场比赛，数据截至 {meta["asOf"]}。', '', '## 静态联赛页', '']
     for item in league_summaries:
         llms.append(f'- [{item["name"]} 积分榜]({BASE}{item["url"]})：{item["leader"]} 领跑，{item["matches"]} 场。')
     llms += ['', '## 数据接口', '', f'- [联赛摘要]({BASE}data/leagues.json)', f'- [球队索引]({BASE}data/teams.json)', '', '## 页面', '', f'- [交互版]({BASE})']

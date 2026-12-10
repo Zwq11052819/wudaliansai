@@ -53,6 +53,8 @@ def once(skip_fetch, full=False):
             print("警告：UCL 下载失败，保留上一版 ucl.json 继续构建")
         if run("src/fetch_uel.py") != 0:
             print("警告：欧联下载失败，保留上一版 uel.json 继续构建")
+        if run("src/fetch_uecl.py") != 0:
+            print("警告：欧协联下载失败，保留上一版 uecl.json 继续构建")
         steps.append(("src/fetch_data.py",))
         steps.append(("src/fetch_pl_recent.py",))
     steps += [("src/build_data.py",), ("src/build_site.py",), ("src/build_static.py",)]
