@@ -1,12 +1,14 @@
-# 五大联赛 + 欧冠 · 球队数据分析
+# 五大联赛 + 欧冠 + 欧联 · 球队数据分析
 
 **永久在线地址：https://zwq11052819.github.io/wudaliansai/**
 
-一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲与欧冠联赛阶段已进行的全部比赛（截至 2026-12-02，共 695 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每日 12:10 自动更新并部署到静态托管。
+一个**零依赖、单文件、离线可用**的足球数据分析网页。内嵌 2026/27 赛季英超、西甲、意甲、德甲、法甲、欧冠与欧联联赛阶段已进行的全部比赛（截至 2026-12-03，共 788 场），打开即可分析，不需要安装、联网或启动服务器。另有 `dist/` 拆分版，由 GitHub Actions 每日 12:10 自动更新并部署到静态托管。
 
 ![工具预览](preview.png)
 
 ![欧冠积分榜](preview-ucl.png)
+
+![欧联积分榜](preview-uel.png)
 
 ![胜平负预测](preview-prediction.png)
 
@@ -22,6 +24,7 @@
 
 - **积分榜**：20/18 队当前积分榜，支持按任意指标排序、中英文/缩写搜索、前四/欧战区/降级区标识。
 - **欧冠联赛阶段**：36 队单循环排名，前 8 直通 16 强、9–24 附加赛、25–36 出局；支持同一套积分榜、赛果、xG、攻防象限与球队对比分析。
+- **欧联联赛阶段**：36 队单循环排名，前 8 直通 16 强、9–24 附加赛、25–36 出局；与欧冠共用同一套分析、预测与静态页。
 - **攻防象限**：场均进球 × 场均失球散点图，可一键切换为 **xG × xGA**；含联赛平均线、四象限、球队标签和悬浮数据卡。
 - **攻防榜**：进攻/防守 Top 10 条形榜，标注联赛平均位置。
 - **球队对比**：同联赛最多 4 队，六维百分位雷达图 + 18 项指标对比（含 xG/xGA/xG 差），自动高亮每项最佳；新增**胜平负概率预测**（可选主客队，Poisson 模型，含预期进球与伤停修正）。
@@ -58,7 +61,7 @@ python -m http.server 8765 --directory site
 零后端方案：GitHub Actions 每天 12:10（北京时间）跑一次 `pipeline.py`，把 `dist/` 部署到 GitHub Pages；前端每 60 秒轮询 `manifest.json`，发现版本变化后提示并刷新。
 
 - 定时：`.github/workflows/update.yml`，`10 4 * * *`（UTC，对应北京时间每日 12:10）
-- 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠）；`--full` 可同时刷新球员/阵容/伤停/中文名
+- 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠 + 欧联）；`--full` 可同时刷新球员/阵容/伤停/中文名
 - 发布：GitHub Pages（Actions artifact），失败不覆盖上一版
 - 客户端：`src/live.js`，无 SSE、无 API，保留刷新前的联赛/页签/滚动位置
 - 本地验证：`python live/verify.py`；详细说明见 [live/README.md](live/README.md)
@@ -70,7 +73,7 @@ python -m http.server 8765 --directory site
 构建时由 `src/build_static.py` 额外生成一套无 JavaScript 页面：
 
 - 联赛页：`/leagues/pl.html`、`/leagues/ucl.html` 等
-- 球队页：`/teams/pl-ars.html`、`/teams/ucl-rma.html` 等 132 个
+- 球队页：`/teams/pl-ars.html`、`/teams/ucl-rma.html` 等 168 个
 - 数据接口：`/data/leagues.json`、`/data/teams.json`、`/data/{league}.json`
 - `/robots.txt`、`/sitemap.xml`、`/llms.txt`
 - 首页增加 `<noscript>` 静态索引、canonical、Open Graph 和 JSON-LD `Dataset`
@@ -83,13 +86,14 @@ python -m http.server 8765 --directory site
 - 英超最新场次补录：FotMob 英超联赛页与比赛页（CSV 尚未收录时使用，含 xG）。
 - 实时比分入口：[football-data Livescore](https://livescore.football-data.co.uk/)（外部页面，仅提供比分，不参与本站计算）。
 - 欧冠数据源：[FotMob Champions League](https://www.fotmob.com/leagues/42/overview/champions-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
+- 欧联数据源：[FotMob Europa League](https://www.fotmob.com/leagues/73/overview/europa-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
 - 球员榜数据源：[ESPN Soccer](https://www.espn.com/soccer/)，仅嵌入联赛进球/助攻 Top 10；球员名为中文音译并保留英文原名，球队名使用中文。
 - 阵容与伤停数据源：[FotMob](https://www.fotmob.com/)；覆盖 96 支球队的当前赛季阵容（2,546 名球员）、370 条伤停状态（其中 79 条为关键球员）。**关键球员定义为队内身价前 3，或身价 ≥ 3000 万欧元**（FotMob 估值），仅用于伤停重要性提示；伤停以数据源标注为准，可能未覆盖全部停赛。**伤停影响 = 伤停球员身价按状态加权后 ÷ 阵容总身价**；伤停 1、出战存疑 0.5、恢复训练 0.25，**含全部伤停**；≥25% 或关键球员 ≥3 人记为“高”，≥12% 或关键球员 ≥2 人记为“中”。FotMob 为公开页面数据，建议仅用于个人分析，再分发前请核对数据源条款。
-- 主教练数据源：FotMob 球队页，覆盖 111 个唯一球队（五大联赛 96 + 欧冠 36，去重后）；含姓名、国籍、年龄、当前赛季胜平负/场均积分/胜率；教练中文名为 MyMemory 机器音译，英文原名保留。
+- 主教练数据源：FotMob 球队页，覆盖 111 个唯一球队（五大联赛 96 + 欧冠 36，去重后；欧联部分球队复用）；含姓名、国籍、年龄、当前赛季胜平负/场均积分/胜率；教练中文名为 MyMemory 机器音译，英文原名保留。
 - 球员中文名：MyMemory + 子代理模型机器音译，英文原名保留；个别冷门姓名可能存在非标准译法。
 - 胜平负预测：Poisson 模型基于双方 xG/进球与失球；伤停修正把缺阵身价占比（上限 25%）乘以 0.4 得到调整幅度，降低本方进攻、提高对手进攻。仅作分析参考，不构成投注建议。
-- 欧冠暂未接入球员榜、阵容与伤停；欧冠球队详情中的这部分会显示暂无数据。
-- 覆盖：5 个国内联赛 + 欧冠，132 支球队（96 + 36）、695 场已进行比赛（截至 2026-12-02）；各队场次可能因延期/补赛不同（国内 11–14 场，欧冠 5 场）。
+- 欧冠/欧联暂未接入球员榜、阵容与伤停；两项欧战球队详情中的这部分会显示暂无数据。
+- 覆盖：5 个国内联赛 + 欧冠 + 欧联，168 支球队（96 + 36 + 36）、788 场已进行比赛（截至 2026-12-03）；各队场次可能因延期/补赛不同（国内 11–14 场，欧冠/欧联 5 场）。
 - 英超补录：football-data.co.uk CSV 尚未收录的最新场次（2026-12-01/02 共 9 场）由 FotMob 补入，含 xG；CSV 更新后自动去重。
 - 原始数据包含比分、xG、射门、射正、角球、犯规、红黄牌等；**不含控球率、传球等事件数据**。
 - 所有积分、排名、场均、零封、大球率、主客场拆分、对手强度、百分位等指标均由原始数据在浏览器中计算。
@@ -107,6 +111,7 @@ python -m http.server 8765 --directory site
 ├─ .github/workflows/update.yml     # 每日 12:10 更新并部署 GitHub Pages
 ├─ preview.png                      # 总览预览图
 ├─ preview-ucl.png                  # 欧冠联赛阶段预览图
+├─ preview-uel.png                  # 欧联联赛阶段预览图
 ├─ preview-prediction.png           # 球队对比胜平负预测预览图
 ├─ preview-players.png              # 球员榜预览图
 ├─ preview-squad.png                # 伤停与阵容预览图
@@ -130,6 +135,7 @@ python -m http.server 8765 --directory site
 │  ├─ fetch_data.py                # 可选：重新下载球队赛果 CSV
 │  ├─ fetch_pl_recent.py           # 英超 CSV 滞后时从 FotMob 补最新场次+xG
 │  ├─ fetch_ucl.py                 # 可选：重新下载欧冠联赛阶段与逐场 xG
+│  ├─ fetch_uel.py                 # 可选：重新下载欧联联赛阶段与逐场 xG
 │  ├─ fetch_players.py             # 可选：重新下载球员榜
 │  ├─ fetch_squads.py              # 可选：重新下载阵容与伤停
 │  ├─ fetch_coaches.py             # 可选：重新下载主教练数据
@@ -152,6 +158,9 @@ python src/fetch_pl_recent.py
 
 # 可选：重新下载欧冠联赛阶段与逐场 xG（会覆盖 ucl.json）
 python src/fetch_ucl.py
+
+# 可选：重新下载欧联联赛阶段与逐场 xG（会覆盖 uel.json）
+python src/fetch_uel.py
 
 # 可选：重新下载球员榜（会覆盖 data/raw/2026-27/players.json）
 python src/fetch_players.py

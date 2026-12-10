@@ -188,6 +188,45 @@ UCL_CN = {
     'Slovan Bratislava': ('布拉迪斯拉发斯洛万', 'SLV'),
 }
 
+UEL_CN = {
+    'AFC Bournemouth': ('伯恩茅斯', 'BOU'),
+    'Juventus': ('尤文图斯', 'JUV'),
+    'Ferencváros': ('费伦茨瓦罗斯', 'FER'),
+    'Bayer Leverkusen': ('勒沃库森', 'LEV'),
+    'Benfica': ('本菲卡', 'BEN'),
+    'Union St.Gilloise': ('圣吉罗斯联合', 'USG'),
+    'Beşiktaş': ('贝西克塔斯', 'BES'),
+    'NEC Nijmegen': ('奈梅亨', 'NEC'),
+    'Olympiacos': ('奥林匹亚科斯', 'OLY'),
+    'AZ Alkmaar': ('阿尔克马尔', 'AZ'),
+    'Anderlecht': ('安德莱赫特', 'AND'),
+    'Crystal Palace': ('水晶宫', 'CRY'),
+    'Sunderland': ('桑德兰', 'SUN'),
+    'Lyon': ('里昂', 'LYO'),
+    'Hoffenheim': ('霍芬海姆', 'HOF'),
+    'Levski Sofia': ('索非亚列夫斯基', 'LSO'),
+    'Dinamo Zagreb': ('萨格勒布迪纳摩', 'DZG'),
+    'Salzburg': ('萨尔茨堡', 'SAL'),
+    'Viktoria Plzeň': ('比尔森胜利', 'PLZ'),
+    'Milan': ('AC米兰', 'MIL'),
+    'OFI Crete': ('OFI克里特', 'OFI'),
+    'Rennes': ('雷恩', 'REN'),
+    'Torreense': ('托里什恩斯', 'TOR'),
+    'Marseille': ('马赛', 'MAR'),
+    'Celtic': ('凯尔特人', 'CEL'),
+    'Omonia Nicosia': ('奥莫尼亚', 'OMO'),
+    'Real Sociedad': ('皇家社会', 'RSO'),
+    'NK Celje': ('采列', 'CLJ'),
+    'Sparta Prague': ('布拉格斯巴达', 'SPA'),
+    'Jagiellonia Białystok': ('雅盖隆', 'JAG'),
+    'Sturm Graz': ('格拉茨风暴', 'STU'),
+    'Celta Vigo': ('塞尔塔', 'CTA'),
+    'Lillestrøm': ('利勒斯特罗姆', 'LIL'),
+    'Lech Poznań': ('波兹南莱赫', 'LPO'),
+    'Hapoel Beer Sheva': ('贝尔谢巴夏普尔', 'HBS'),
+    'Ararat Armenia': ('阿拉拉特亚美尼亚', 'ARA'),
+}
+
 
 def domestic_zones(n):
     return [
@@ -200,6 +239,12 @@ def domestic_zones(n):
 UCL_ZONES = [
     {'tier': 'ucl', 'from': 1, 'to': 8, 'short': '前 8', 'label': '直通 16 强（前 8）'},
     {'tier': 'euro', 'from': 9, 'to': 24, 'short': '9–24', 'label': '附加赛区（9–24）'},
+    {'tier': 'rel', 'from': 25, 'to': 36, 'short': '25–36', 'label': '出局区（25–36）'},
+]
+
+UEL_ZONES = [
+    {'tier': 'euro', 'from': 1, 'to': 8, 'short': '前 8', 'label': '直通 16 强（前 8）'},
+    {'tier': 'ucl', 'from': 9, 'to': 24, 'short': '9–24', 'label': '附加赛区（9–24）'},
     {'tier': 'rel', 'from': 25, 'to': 36, 'short': '25–36', 'label': '出局区（25–36）'},
 ]
 
@@ -515,11 +560,71 @@ def main():
             'tableAsOf': ucl_data.get('asOf', ''),
         })
 
+    # UEFA Europa League 2026/27 league phase (FotMob, 36 teams / 8 rounds).
+    uel_path = os.path.join(RAW_DIR, 'uel.json')
+    uel_data = {}
+    if os.path.exists(uel_path):
+        with open(uel_path, encoding='utf-8') as fh:
+            uel_data = json.load(fh)
+        uel_teams = []
+        for row in uel_data.get('table') or []:
+            en = row['name']
+            if en not in UEL_CN:
+                raise SystemExit(f'UEL: unmapped club {en!r}')
+            zh, code = UEL_CN[en]
+            uel_teams.append({
+                'id': code.lower(),
+                'name': zh,
+                'en': en,
+                'code': code,
+                'uclId': row.get('id'),
+                'coach': coach_map.get(str(row.get('id'))) or None,
+            })
+        uel_idx = {t['en']: i for i, t in enumerate(uel_teams)}
+        uel_matches = []
+        for m in uel_data.get('matches') or []:
+            if m['home'] not in uel_idx or m['away'] not in uel_idx:
+                raise SystemExit(f"UEL: unmapped match {m['home']} / {m['away']}")
+            if m.get('hxg') is None or m.get('axg') is None:
+                missing_xg += 1
+            uel_matches.append([
+                m['date'],
+                uel_idx[m['home']],
+                uel_idx[m['away']],
+                m['hg'],
+                m['ag'],
+                m.get('hxg'),
+                m.get('axg'),
+            ])
+        if len(uel_teams) != 36:
+            raise SystemExit(f'UEL: expected 36 teams, found {len(uel_teams)}')
+        uel_counts = {i: 0 for i in range(len(uel_teams))}
+        for _, h, a, *_ in uel_matches:
+            uel_counts[h] += 1
+            uel_counts[a] += 1
+        print(f"UEL: {len(uel_teams)} teams, {len(uel_matches)} matches, games/team {min(uel_counts.values())}-{max(uel_counts.values())}")
+        all_dates.extend(m[0] for m in uel_matches)
+        total_matches += len(uel_matches)
+        out_leagues.append({
+            'id': 'UEL',
+            'name': '欧联',
+            'nameEn': 'UEFA Europa League',
+            'country': '欧洲',
+            'color': '#22d3ee',
+            'format': 'ucl',
+            'hasSquads': False,
+            'zones': UEL_ZONES,
+            'teams': uel_teams,
+            'matches': uel_matches,
+            'players': {'goals': [], 'assists': []},
+            'tableAsOf': uel_data.get('asOf', ''),
+        })
+
     as_of = max(all_dates) if all_dates else ''
     bundle = {
         'meta': {
             'season': SEASON,
-            'title': '五大联赛 + 欧冠球队数据分析',
+            'title': '五大联赛 + 欧冠 + 欧联球队数据分析',
             'generatedAt': '2026-12-01',
             'asOf': as_of,
             'status': '进行中',
@@ -538,6 +643,13 @@ def main():
             'uclMatchCount': len(ucl_data.get('matches') or []),
             'uclXgMissing': ucl_data.get('xgMissing', 0),
             'uclFormat': '36 队联赛阶段 · 前 8 直通 16 强 · 9–24 附加赛 · 25–36 出局',
+            'uelSource': uel_data.get('source', 'FotMob'),
+            'uelSourceUrl': uel_data.get('sourceUrl', 'https://www.fotmob.com/leagues/73/overview/europa-league'),
+            'uelAsOf': uel_data.get('asOf', ''),
+            'uelTeamCount': len(uel_data.get('table') or []),
+            'uelMatchCount': len(uel_data.get('matches') or []),
+            'uelXgMissing': uel_data.get('xgMissing', 0),
+            'uelFormat': '36 队联赛阶段 · 前 8 直通 16 强 · 9–24 附加赛 · 25–36 出局',
             'playerSource': player_data.get('source', 'ESPN'),
             'playerSourceUrl': player_data.get('sourceUrl', 'https://www.espn.com/soccer/'),
             'playerAsOf': player_data.get('asOf', as_of),
@@ -576,7 +688,8 @@ def main():
                 '各队场次可能因延期/补赛而不同，积分榜为当前积分榜；同分按积分、净胜球、进球数排序。',
                 '球员榜来自 ESPN 公开数据，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名。',
                 '欧冠采用 36 队联赛阶段：前 8 直通 16 强，9–24 进入附加赛，25–36 出局；数据来自 FotMob，含赛后 xG。',
-                '欧冠暂未接入球员榜与阵容/伤停；球队详情中的阵容/伤停仅适用于五大联赛球队。',
+                '欧联采用 36 队联赛阶段：前 8 直通 16 强，9–24 进入附加赛，25–36 出局；数据来自 FotMob，含赛后 xG。',
+                '欧冠/欧联暂未接入球员榜与阵容/伤停；球队详情中的阵容/伤停仅适用于五大联赛球队。',
                 '阵容与伤停来自 FotMob，按球队赛季阵容整理；伤停状态以数据源标注为准，可能未覆盖全部停赛。',
                 '关键球员定义：队内身价前 3，或身价 ≥ 3000 万欧元（FotMob 估值）；仅用于伤停重要性提示。',
                 '球员中文名为 MyMemory 机器音译，英文原名保留；个别非标准译名以原文为准。',

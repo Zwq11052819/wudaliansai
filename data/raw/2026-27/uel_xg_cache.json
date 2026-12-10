@@ -1,0 +1,452 @@
+{
+ "6112254": {
+  "hxg": 1.03,
+  "axg": 0.63,
+  "status": "stats"
+ },
+ "6112244": {
+  "hxg": 2.4,
+  "axg": 0.89,
+  "status": "stats"
+ },
+ "6112383": {
+  "hxg": 1.92,
+  "axg": 2.62,
+  "status": "stats"
+ },
+ "6112310": {
+  "hxg": 1.82,
+  "axg": 1.2,
+  "status": "stats"
+ },
+ "6112363": {
+  "hxg": 0.96,
+  "axg": 0.3,
+  "status": "stats"
+ },
+ "6112344": {
+  "hxg": 0.3,
+  "axg": 1.46,
+  "status": "stats"
+ },
+ "6112379": {
+  "hxg": 0.93,
+  "axg": 1.59,
+  "status": "stats"
+ },
+ "6112268": {
+  "hxg": 2.89,
+  "axg": 0.48,
+  "status": "stats"
+ },
+ "6112330": {
+  "hxg": 2.96,
+  "axg": 1.32,
+  "status": "stats"
+ },
+ "6112299": {
+  "hxg": 1.3,
+  "axg": 1.15,
+  "status": "stats"
+ },
+ "6112373": {
+  "hxg": 1.41,
+  "axg": 1.74,
+  "status": "stats"
+ },
+ "6112354": {
+  "hxg": 2.93,
+  "axg": 1.26,
+  "status": "stats"
+ },
+ "6112324": {
+  "hxg": 2.23,
+  "axg": 1.55,
+  "status": "stats"
+ },
+ "6112253": {
+  "hxg": 4.2,
+  "axg": 0.82,
+  "status": "stats"
+ },
+ "6112377": {
+  "hxg": 2.58,
+  "axg": 1.52,
+  "status": "stats"
+ },
+ "6112272": {
+  "hxg": 1.39,
+  "axg": 0.74,
+  "status": "stats"
+ },
+ "6112283": {
+  "hxg": 1.06,
+  "axg": 3.3,
+  "status": "stats"
+ },
+ "6112260": {
+  "hxg": 2.05,
+  "axg": 1.55,
+  "status": "stats"
+ },
+ "6112265": {
+  "hxg": 2.71,
+  "axg": 1.07,
+  "status": "stats"
+ },
+ "6112336": {
+  "hxg": 0.89,
+  "axg": 2.06,
+  "status": "stats"
+ },
+ "6112318": {
+  "hxg": 0.5,
+  "axg": 5.16,
+  "status": "stats"
+ },
+ "6112294": {
+  "hxg": 0.81,
+  "axg": 3.38,
+  "status": "stats"
+ },
+ "6112305": {
+  "hxg": 1.04,
+  "axg": 0.78,
+  "status": "stats"
+ },
+ "6112360": {
+  "hxg": 0.04,
+  "axg": 1.79,
+  "status": "stats"
+ },
+ "6112328": {
+  "hxg": 2.84,
+  "axg": 0.35,
+  "status": "stats"
+ },
+ "6112286": {
+  "hxg": 1.84,
+  "axg": 0.7,
+  "status": "stats"
+ },
+ "6112346": {
+  "hxg": 1.0,
+  "axg": 1.89,
+  "status": "stats"
+ },
+ "6112279": {
+  "hxg": 2.3,
+  "axg": 1.93,
+  "status": "stats"
+ },
+ "6112247": {
+  "hxg": 3.18,
+  "axg": 1.36,
+  "status": "stats"
+ },
+ "6112291": {
+  "hxg": 2.07,
+  "axg": 1.08,
+  "status": "stats"
+ },
+ "6112353": {
+  "hxg": 1.15,
+  "axg": 3.33,
+  "status": "stats"
+ },
+ "6112341": {
+  "hxg": 2.01,
+  "axg": 0.96,
+  "status": "stats"
+ },
+ "6112274": {
+  "hxg": 0.89,
+  "axg": 0.55,
+  "status": "stats"
+ },
+ "6112309": {
+  "hxg": 1.46,
+  "axg": 0.06,
+  "status": "stats"
+ },
+ "6112382": {
+  "hxg": 0.35,
+  "axg": 1.83,
+  "status": "stats"
+ },
+ "6112369": {
+  "hxg": 1.97,
+  "axg": 1.34,
+  "status": "stats"
+ },
+ "6112293": {
+  "hxg": 2.63,
+  "axg": 1.43,
+  "status": "stats"
+ },
+ "6112251": {
+  "hxg": 2.23,
+  "axg": 1.66,
+  "status": "stats"
+ },
+ "6112281": {
+  "hxg": 2.08,
+  "axg": 0.66,
+  "status": "stats"
+ },
+ "6112320": {
+  "hxg": 2.64,
+  "axg": 2.97,
+  "status": "stats"
+ },
+ "6112314": {
+  "hxg": 1.79,
+  "axg": 0.74,
+  "status": "stats"
+ },
+ "6112289": {
+  "hxg": 2.66,
+  "axg": 0.59,
+  "status": "stats"
+ },
+ "6112370": {
+  "hxg": 0.24,
+  "axg": 3.4,
+  "status": "stats"
+ },
+ "6112326": {
+  "hxg": 3.14,
+  "axg": 0.11,
+  "status": "stats"
+ },
+ "6112300": {
+  "hxg": 0.48,
+  "axg": 1.3,
+  "status": "stats"
+ },
+ "6112350": {
+  "hxg": 2.09,
+  "axg": 0.87,
+  "status": "stats"
+ },
+ "6112339": {
+  "hxg": 0.36,
+  "axg": 1.0,
+  "status": "stats"
+ },
+ "6112267": {
+  "hxg": 2.1,
+  "axg": 0.67,
+  "status": "stats"
+ },
+ "6112335": {
+  "hxg": 1.47,
+  "axg": 1.66,
+  "status": "stats"
+ },
+ "6112342": {
+  "hxg": 0.83,
+  "axg": 3.02,
+  "status": "stats"
+ },
+ "6112285": {
+  "hxg": 1.05,
+  "axg": 1.04,
+  "status": "stats"
+ },
+ "6112306": {
+  "hxg": 0.53,
+  "axg": 0.97,
+  "status": "stats"
+ },
+ "6112311": {
+  "hxg": 2.6,
+  "axg": 0.64,
+  "status": "stats"
+ },
+ "6112255": {
+  "hxg": 1.22,
+  "axg": 3.11,
+  "status": "stats"
+ },
+ "6112325": {
+  "hxg": 1.05,
+  "axg": 1.25,
+  "status": "stats"
+ },
+ "6112380": {
+  "hxg": 0.69,
+  "axg": 1.2,
+  "status": "stats"
+ },
+ "6112315": {
+  "hxg": 0.73,
+  "axg": 1.75,
+  "status": "stats"
+ },
+ "6112375": {
+  "hxg": 0.53,
+  "axg": 2.08,
+  "status": "stats"
+ },
+ "6112270": {
+  "hxg": 1.31,
+  "axg": 0.98,
+  "status": "stats"
+ },
+ "6112368": {
+  "hxg": 1.97,
+  "axg": 1.11,
+  "status": "stats"
+ },
+ "6112262": {
+  "hxg": 2.19,
+  "axg": 0.61,
+  "status": "stats"
+ },
+ "6112304": {
+  "hxg": 2.09,
+  "axg": 2.22,
+  "status": "stats"
+ },
+ "6112242": {
+  "hxg": 0.86,
+  "axg": 1.11,
+  "status": "stats"
+ },
+ "6112347": {
+  "hxg": 1.01,
+  "axg": 2.13,
+  "status": "stats"
+ },
+ "6112365": {
+  "hxg": 1.31,
+  "axg": 0.84,
+  "status": "stats"
+ },
+ "6112316": {
+  "hxg": 3.12,
+  "axg": 1.28,
+  "status": "stats"
+ },
+ "6112331": {
+  "hxg": 1.76,
+  "axg": 1.48,
+  "status": "stats"
+ },
+ "6112361": {
+  "hxg": 2.23,
+  "axg": 1.43,
+  "status": "stats"
+ },
+ "6112356": {
+  "hxg": 0.69,
+  "axg": 0.44,
+  "status": "stats"
+ },
+ "6112357": {
+  "hxg": 3.63,
+  "axg": 2.04,
+  "status": "stats"
+ },
+ "6112374": {
+  "hxg": 2.25,
+  "axg": 2.44,
+  "status": "stats"
+ },
+ "6112348": {
+  "hxg": 2.04,
+  "axg": 0.57,
+  "status": "stats"
+ },
+ "6112290": {
+  "hxg": 1.04,
+  "axg": 1.28,
+  "status": "stats"
+ },
+ "6112277": {
+  "hxg": 2.02,
+  "axg": 0.25,
+  "status": "stats"
+ },
+ "6112266": {
+  "hxg": 1.7,
+  "axg": 2.19,
+  "status": "stats"
+ },
+ "6112297": {
+  "hxg": 3.46,
+  "axg": 0.35,
+  "status": "stats"
+ },
+ "6112288": {
+  "hxg": 2.78,
+  "axg": 1.04,
+  "status": "stats"
+ },
+ "6112282": {
+  "hxg": 2.31,
+  "axg": 0.55,
+  "status": "stats"
+ },
+ "6112322": {
+  "hxg": 4.53,
+  "axg": 2.75,
+  "status": "stats"
+ },
+ "6112280": {
+  "hxg": 3.01,
+  "axg": 0.38,
+  "status": "stats"
+ },
+ "6112352": {
+  "hxg": 2.56,
+  "axg": 1.55,
+  "status": "stats"
+ },
+ "6112261": {
+  "hxg": 1.4,
+  "axg": 0.75,
+  "status": "stats"
+ },
+ "6112252": {
+  "hxg": 2.34,
+  "axg": 1.07,
+  "status": "stats"
+ },
+ "6112367": {
+  "hxg": 3.27,
+  "axg": 2.55,
+  "status": "stats"
+ },
+ "6112371": {
+  "hxg": 1.05,
+  "axg": 1.85,
+  "status": "stats"
+ },
+ "6112302": {
+  "hxg": 2.15,
+  "axg": 1.41,
+  "status": "stats"
+ },
+ "6112332": {
+  "hxg": 2.21,
+  "axg": 1.88,
+  "status": "stats"
+ },
+ "6112248": {
+  "hxg": 2.24,
+  "axg": 0.42,
+  "status": "stats"
+ },
+ "6112359": {
+  "hxg": 0.63,
+  "axg": 1.69,
+  "status": "stats"
+ },
+ "6112301": {
+  "hxg": 1.19,
+  "axg": 1.59,
+  "status": "stats"
+ }
+}

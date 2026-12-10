@@ -121,7 +121,7 @@
     if (statusEl) statusEl.textContent = meta.status;
     if (asOfEl) asOfEl.textContent = meta.asOf;
     document.documentElement.style.setProperty('--league', lg.color);
-    document.title = `${lg.name} · 五大联赛 + 欧冠球队数据分析`;
+    document.title = `${lg.name} · 五大联赛 + 欧冠 + 欧联球队数据分析`;
   }
 
   function renderKpis(analysis) {
@@ -803,7 +803,7 @@
           <div class="drawer-form">${formBadges(t.form, t.matches.slice(-5), analysis.byIndex)}<span>近 5 场</span></div>
           ${squadPlayers.length
             ? `<div class="drawer-health"><span class="health-dot"></span>伤停 <b>${injuries.length}</b> 人 · 关键 <b class="key-number">${keyInjuries}</b> 人 · 阵容 <b>${squadPlayers.length}</b> 人</div>`
-            : '<div class="drawer-health"><span class="health-dot"></span>欧冠暂未接入阵容/伤停</div>'}
+            : '<div class="drawer-health"><span class="health-dot"></span>该赛事暂未接入阵容/伤停</div>'}
         </div>
         <div class="drawer-body">
           ${coach ? `<section class="drawer-section">
@@ -935,6 +935,7 @@
         <h3>数据来源</h3>
         <p>数据来自 <a href="${U.esc(meta.sourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.source)}</a>（${U.esc(meta.license)}），生成于 ${U.esc(meta.generatedAt)}。原始数据包含比分、xG、射门、射正、角球、犯规、红黄牌等；不含控球率、传球等事件数据。所有展示指标均可由这些原始字段复核。</p>
         <p>欧冠来自 <a href="${U.esc(meta.uclSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.uclSource)}</a>，截至 ${U.esc(meta.uclAsOf)}；${U.esc(meta.uclFormat)}。欧冠暂未接入球员榜与阵容/伤停。</p>
+        <p>欧联来自 <a href="${U.esc(meta.uelSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.uelSource)}</a>，截至 ${U.esc(meta.uelAsOf)}；${U.esc(meta.uelFormat)}。欧联暂未接入球员榜与阵容/伤停。</p>
         <p>主教练来自 FotMob 球队页，截至 ${U.esc(meta.coachAsOf)}；含当前赛季胜平负、场均积分与胜率，共 ${meta.coachCount} 支球队。</p>
         <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。</p>
         <p>球员中文名由 ${U.esc(meta.nameSource)} 机器音译生成（已译 ${meta.nameTranslatedCount} 个名字），英文原名同时保留；个别冷门姓名可能存在非标准译法。</p>
