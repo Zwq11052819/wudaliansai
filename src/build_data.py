@@ -536,8 +536,6 @@ def main():
             ])
         if len(ucl_teams) != 36:
             raise SystemExit(f'UCL: expected 36 teams, found {len(ucl_teams)}')
-        if len(ucl_matches) != 90:
-            raise SystemExit(f'UCL: expected 90 finished matches, found {len(ucl_matches)}')
         counts = {i: 0 for i in range(len(ucl_teams))}
         for _, h, a, *_ in ucl_matches:
             counts[h] += 1

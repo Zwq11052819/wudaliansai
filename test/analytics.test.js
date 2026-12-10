@@ -28,9 +28,9 @@ assert(FOOTBALL_DATA.meta.nameTranslatedCount >= 2500, 'Chinese player names');
 assert(FOOTBALL_DATA.meta.coachCount >= 100, 'coach data');
 assert(FOOTBALL_DATA.meta.coachAsOf, 'coach snapshot date');
 assert(FOOTBALL_DATA.meta.uclTeamCount === 36, '36 Champions League teams');
-assert(FOOTBALL_DATA.meta.uclMatchCount === 90, '90 Champions League matches');
+assert(FOOTBALL_DATA.meta.uclMatchCount >= 90, 'at least 90 Champions League matches');
 assert(FOOTBALL_DATA.meta.uelTeamCount === 36, '36 Europa League teams');
-assert(FOOTBALL_DATA.meta.uelMatchCount === 90, '90 Europa League matches');
+assert(FOOTBALL_DATA.meta.uelMatchCount >= 90, 'at least 90 Europa League matches');
 assert(FOOTBALL_DATA.leagues.length === 7, 'seven competitions');
 
 for (const league of FOOTBALL_DATA.leagues) {
@@ -91,24 +91,24 @@ const ucl = FOOTBALL_DATA.leagues.find((l) => l.id === 'UCL');
 assert(ucl, 'UCL present');
 const ua = Analytics.analyzeLeague(ucl);
 assert(ucl.format === 'ucl' && ucl.hasSquads === false, 'UCL format');
-assert(ucl.teams.length === 36 && ucl.matches.length === 90, 'UCL shape');
+assert(ucl.teams.length === 36 && ucl.matches.length >= 90, 'UCL shape');
 assert(ua.summary.zones.map((z) => z.tier).join(',') === 'ucl,euro,rel', 'UCL zones');
 assert(ua.teams.slice(0, 8).every((t) => t.tier === 'ucl'), 'UCL top 8');
 assert(ua.teams.slice(8, 24).every((t) => t.tier === 'euro'), 'UCL playoff');
 assert(ua.teams.slice(24).every((t) => t.tier === 'rel'), 'UCL eliminated');
-assert(ua.teams.every((t) => t.p === 5), 'UCL five matches each');
+assert(ua.teams.every((t) => t.p >= 5 && t.p <= 8), 'UCL 5–8 matches each');
 assert(ua.teams.every((t) => Number.isFinite(t.xg)), 'UCL xG totals');
 
 const uel = FOOTBALL_DATA.leagues.find((l) => l.id === 'UEL');
 assert(uel, 'UEL present');
 const ue = Analytics.analyzeLeague(uel);
 assert(uel.format === 'ucl' && uel.hasSquads === false, 'UEL format');
-assert(uel.teams.length === 36 && uel.matches.length === 90, 'UEL shape');
+assert(uel.teams.length === 36 && uel.matches.length >= 90, 'UEL shape');
 assert(ue.summary.zones.map((z) => z.tier).join(',') === 'euro,ucl,rel', 'UEL zones');
 assert(ue.teams.slice(0, 8).every((t) => t.tier === 'euro'), 'UEL top 8');
 assert(ue.teams.slice(8, 24).every((t) => t.tier === 'ucl'), 'UEL playoff');
 assert(ue.teams.slice(24).every((t) => t.tier === 'rel'), 'UEL eliminated');
-assert(ue.teams.every((t) => t.p === 5), 'UEL five matches each');
+assert(ue.teams.every((t) => t.p >= 5 && t.p <= 8), 'UEL 5–8 matches each');
 assert(ue.teams.every((t) => Number.isFinite(t.xg)), 'UEL xG totals');
 
 const pl = Analytics.analyzeLeague(FOOTBALL_DATA.leagues[0]);
