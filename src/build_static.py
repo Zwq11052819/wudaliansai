@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'src'
 DIST = ROOT / 'dist'
+STATIC_CSS = (SRC / 'static.css').read_text(encoding='utf-8')
 BASE = (os.environ.get('SITE_URL') or 'https://zwq11052819.github.io/wudaliansai/').rstrip('/') + '/'
 
 
@@ -149,19 +150,7 @@ def page(title, description, canonical, body, jsonld=None, prefix=''):
 <meta name="twitter:card" content="summary">
 <title>{esc(title)}</title>
 <style>
-:root{{color-scheme:dark;--bg:#060a12;--card:#0e1726;--line:#1e293b;--text:#e5edf8;--muted:#94a3b8;--lime:#b6f04a;--gold:#fbbf24}}
-*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:14px/1.65 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}}
-.wrap{{max-width:1080px;margin:0 auto;padding:26px 18px 60px}}a{{color:var(--lime);text-decoration:none}}a:hover{{text-decoration:underline}}
-header.top{{border-bottom:1px solid var(--line);padding:14px 0;margin-bottom:28px}}header.top a{{color:var(--text);font-weight:700}}
-h1{{font-size:30px;line-height:1.25;margin:0 0 8px}}h2{{font-size:19px;margin:28px 0 10px}}h3{{font-size:15px}}
-.lead{{color:var(--muted);margin:0 0 20px}}.meta{{color:var(--muted);font-size:12px}}
-.cards{{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}}.chip{{border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--muted);font-size:12px}}
-table{{width:100%;border-collapse:collapse;font-size:12px;margin:8px 0 18px}}th,td{{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){{text-align:left}}th{{color:var(--muted);font-weight:600}}tbody tr:hover{{background:#111d2e}}
-.zone{{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:5px;background:var(--muted)}}.zone.ucl{{background:var(--lime)}}.zone.euro{{background:#38bdf8}}.zone.rel{{background:#fb7185}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}}.box{{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px}}.box b{{display:block;font-size:21px;color:var(--lime)}}
-.match{{display:grid;grid-template-columns:80px 1fr auto;gap:8px;border-bottom:1px solid var(--line);padding:7px 0;font-size:12px}}.match span:first-child{{color:var(--muted)}}.score{{font-variant-numeric:tabular-nums;font-weight:700}}
-.squad{{font-size:12px}}.squad td{{white-space:normal}}.injury{{color:#fbbf24}}
-footer{{border-top:1px solid var(--line);margin-top:36px;padding-top:16px;color:var(--muted);font-size:11px}}
+{STATIC_CSS}
 </style>
 <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
 </head>

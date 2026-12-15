@@ -3576,3 +3576,785 @@ select:disabled {
     scroll-behavior: auto !important;
   }
 }
+
+/* ============================================================
+   V2 visual polish —— night-stadium broadcast studio
+   A layer of light, depth and rhythm on top of the core system.
+   ============================================================ */
+
+:root {
+  --bg: #05080f;
+  --bg-2: #080e18;
+  --surface: #0b1421;
+  --surface-2: #0f1b2d;
+  --surface-3: #16263d;
+  --text-2: #b4c1d5;
+  --text-3: #8798af;
+  --border: rgba(148, 163, 184, 0.12);
+  --border-2: rgba(148, 163, 184, 0.26);
+  --rim: rgba(255, 255, 255, 0.055);
+  --radius: 24px;
+  --radius-sm: 13px;
+}
+
+[data-theme="light"] {
+  --bg: #eef3fa;
+  --bg-2: #f7faff;
+  --surface: #ffffff;
+  --surface-2: #f4f8fd;
+  --surface-3: #e8eff9;
+  --text-2: #3d4d65;
+  --text-3: #687890;
+  --border: rgba(15, 23, 42, 0.09);
+  --border-2: rgba(15, 23, 42, 0.18);
+  --rim: rgba(255, 255, 255, 0.8);
+}
+
+body {
+  font-family: "Segoe UI Variable Display", "Segoe UI", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+}
+
+.backdrop {
+  background:
+    radial-gradient(1100px 620px at 12% -10%, color-mix(in srgb, var(--league) 26%, transparent), transparent 64%),
+    radial-gradient(900px 560px at 92% 4%, color-mix(in srgb, var(--cyan) 12%, transparent), transparent 62%),
+    radial-gradient(900px 700px at 50% 112%, color-mix(in srgb, var(--league) 11%, transparent), transparent 70%),
+    linear-gradient(180deg, var(--bg), var(--bg-2) 55%, var(--bg));
+}
+
+.backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  opacity: 0.16;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+[data-theme="light"] .backdrop::after {
+  opacity: 0.28;
+  mix-blend-mode: multiply;
+}
+
+.glow-a {
+  background: color-mix(in srgb, var(--league) 30%, transparent);
+  animation: v2-drift-a 18s ease-in-out infinite alternate;
+}
+
+.glow-b {
+  background: color-mix(in srgb, var(--cyan) 11%, transparent);
+  animation: v2-drift-b 22s ease-in-out infinite alternate;
+}
+
+@keyframes v2-drift-a {
+  from { transform: translate3d(-18px, 0, 0) scale(1); }
+  to { transform: translate3d(38px, 26px, 0) scale(1.08); }
+}
+
+@keyframes v2-drift-b {
+  from { transform: translate3d(16px, -8px, 0) scale(1.04); }
+  to { transform: translate3d(-34px, 34px, 0) scale(0.96); }
+}
+
+/* ---------------------------------------------------------- orbiting topbar */
+
+.topbar {
+  border-bottom-color: color-mix(in srgb, var(--border) 80%, transparent);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  box-shadow: 0 18px 50px -34px rgba(0, 0, 0, 0.95);
+}
+
+.topbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--league) 58%, transparent), transparent);
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.topbar-inner {
+  max-width: 1480px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  gap: 20px;
+}
+
+.brand {
+  gap: 11px;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  color: var(--accent);
+  background:
+    radial-gradient(circle at 32% 22%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 58%),
+    color-mix(in srgb, var(--accent) 7%, var(--surface));
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--accent) 5%, transparent),
+    0 14px 34px -20px color-mix(in srgb, var(--accent) 70%, transparent);
+}
+
+.brand-text strong {
+  font-size: 15px;
+  letter-spacing: 0.01em;
+}
+
+.brand-text small {
+  letter-spacing: 0.16em;
+  font-size: 8.5px;
+}
+
+.league-tabs {
+  padding: 4px;
+  gap: 2px;
+  border-radius: 15px;
+  border-color: color-mix(in srgb, var(--border) 78%, transparent);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  box-shadow: inset 0 1px 0 var(--rim), 0 12px 30px -26px rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(12px);
+}
+
+.league-tab {
+  padding: 8px 13px;
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: 0.01em;
+  color: var(--text-3);
+}
+
+.league-tab:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface-2) 82%, transparent);
+}
+
+.league-tab.active {
+  color: var(--text);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--c, var(--league)) 19%, var(--surface-3)), var(--surface-2));
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--c, var(--league)) 34%, transparent),
+    0 10px 24px -18px color-mix(in srgb, var(--c, var(--league)) 70%, transparent);
+}
+
+.league-tab.active .league-dot {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--c, var(--league)) 18%, transparent), 0 0 14px var(--c, var(--league));
+}
+
+.icon-btn {
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+.icon-btn:hover {
+  border-color: color-mix(in srgb, var(--league) 32%, var(--border-2));
+  box-shadow: 0 10px 24px -18px color-mix(in srgb, var(--league) 65%, transparent);
+}
+
+.season-chip,
+.live-link {
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+/* --------------------------------------------------------------- hero band */
+
+.app {
+  max-width: 1480px;
+  padding-bottom: 32px;
+}
+
+.league-head {
+  position: relative;
+  isolation: isolate;
+  align-items: center;
+  gap: 30px;
+  margin: 26px 0 18px;
+  padding: clamp(26px, 3.2vw, 40px) clamp(24px, 3.4vw, 42px);
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--league) 27%, var(--border));
+  border-radius: 32px;
+  background:
+    radial-gradient(112% 150% at 90% -22%, color-mix(in srgb, var(--league) 36%, transparent), transparent 56%),
+    radial-gradient(80% 110% at 0% 118%, color-mix(in srgb, var(--cyan) 11%, transparent), transparent 62%),
+    linear-gradient(135deg, color-mix(in srgb, var(--league) 9%, var(--surface)) 0%, var(--surface) 46%, var(--bg-2) 100%);
+  box-shadow:
+    0 38px 90px -46px color-mix(in srgb, var(--league) 62%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  animation: v2-rise 0.62s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.league-head::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 420px;
+  height: 420px;
+  right: -110px;
+  top: -210px;
+  border: 1px solid color-mix(in srgb, var(--league) 32%, transparent);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 52px color-mix(in srgb, var(--league) 7%, transparent),
+    0 0 0 104px color-mix(in srgb, var(--league) 4%, transparent),
+    0 0 0 156px color-mix(in srgb, var(--league) 2.5%, transparent);
+  opacity: 0.86;
+  pointer-events: none;
+}
+
+.league-head::after {
+  content: "26 / 27";
+  position: absolute;
+  z-index: 0;
+  right: 26px;
+  bottom: -42px;
+  font-size: clamp(96px, 11vw, 168px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.08em;
+  color: color-mix(in srgb, var(--league) 11%, transparent);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  user-select: none;
+}
+
+.league-hero-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  color: var(--text-2);
+  font-size: 9.5px;
+  font-weight: 650;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero-eyebrow i {
+  margin: 0 1px;
+  color: var(--text-3);
+  font-style: normal;
+}
+
+.hero-signal {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 12%, transparent), 0 0 16px var(--accent);
+  animation: pulse 2.8s ease-in-out infinite;
+}
+
+.league-title {
+  gap: 19px;
+  align-items: center;
+}
+
+#leagueDot {
+  width: 9px;
+  height: 68px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--league), color-mix(in srgb, var(--league) 24%, transparent));
+  box-shadow: 0 0 36px color-mix(in srgb, var(--league) 55%, transparent);
+}
+
+.league-title h1 {
+  font-size: clamp(38px, 4.4vw, 62px);
+  font-weight: 760;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+
+#leagueSub {
+  margin-top: 9px;
+  color: var(--text-2);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+}
+
+.league-meta {
+  position: relative;
+  z-index: 1;
+  justify-content: flex-end;
+  gap: 7px;
+  max-width: 48%;
+}
+
+.meta-chip {
+  padding: 8px 12px;
+  border-color: color-mix(in srgb, var(--border) 72%, transparent);
+  background: color-mix(in srgb, var(--bg) 42%, transparent);
+  box-shadow: inset 0 1px 0 var(--rim);
+  backdrop-filter: blur(12px);
+  font-size: 10.5px;
+}
+
+.meta-chip b {
+  font-size: 11.5px;
+}
+
+.meta-chip.ok {
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+
+@keyframes v2-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --------------------------------------------------------------- KPI cards */
+
+.kpis {
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.kpi {
+  isolation: isolate;
+  min-height: 124px;
+  padding: 18px 18px 16px;
+  border-radius: 19px;
+  border-color: color-mix(in srgb, var(--border) 84%, transparent);
+  background:
+    radial-gradient(150px 100px at 104% -8%, color-mix(in srgb, var(--league) 15%, transparent), transparent 72%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.045), transparent 44%),
+    var(--surface);
+  box-shadow:
+    0 18px 44px -34px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 var(--rim);
+  transition: transform 0.24s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.24s, box-shadow 0.24s;
+}
+
+.kpi::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, transparent 55%, color-mix(in srgb, var(--league) 6%, transparent));
+  pointer-events: none;
+}
+
+.kpi::after {
+  left: 16px;
+  right: 16px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--league) 68%, transparent), transparent);
+  opacity: 0.75;
+}
+
+.kpi:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--league) 42%, var(--border-2));
+  box-shadow:
+    0 26px 58px -32px color-mix(in srgb, var(--league) 42%, transparent),
+    inset 0 1px 0 var(--rim);
+}
+
+.kpi-mark {
+  top: 14px;
+  right: 14px;
+  padding: 3px 7px;
+  border: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg) 34%, transparent);
+  font-size: 8px;
+  letter-spacing: 0.13em;
+}
+
+.kpi-label {
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--text-2);
+}
+
+.kpi-value {
+  margin-top: 8px;
+  font-size: clamp(25px, 2.25vw, 34px);
+  font-weight: 760;
+  letter-spacing: -0.035em;
+}
+
+.kpi-sub {
+  font-size: 10px;
+  color: var(--text-3);
+}
+
+.kpi-champion {
+  background:
+    radial-gradient(190px 130px at 105% -18%, color-mix(in srgb, var(--league) 38%, transparent), transparent 72%),
+    linear-gradient(145deg, color-mix(in srgb, var(--league) 15%, var(--surface)), var(--surface) 72%);
+}
+
+.kpi-champion::after {
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--league), transparent 85%);
+  opacity: 1;
+}
+
+.kpi-champion .kpi-value {
+  font-size: clamp(21px, 1.8vw, 27px);
+  color: var(--accent);
+  text-shadow: 0 0 28px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+/* --------------------------------------------------------------- view tabs */
+
+.view-tabs {
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 6px;
+  border: 1px solid color-mix(in srgb, var(--border) 84%, transparent);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--surface) 74%, transparent);
+  box-shadow:
+    0 18px 44px -36px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 var(--rim);
+  backdrop-filter: blur(16px);
+}
+
+.tabs {
+  gap: 2px;
+  padding: 0;
+}
+
+.tab {
+  margin: 0;
+  padding: 9px 15px;
+  border: 0;
+  border-radius: 11px;
+  color: var(--text-3);
+  font-size: 12.5px;
+  font-weight: 550;
+  transition: color 0.18s, background 0.18s, box-shadow 0.18s;
+}
+
+.tab:hover {
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface-2) 80%, transparent);
+}
+
+.tab.active {
+  color: var(--text);
+  border: 0;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--league) 24%, var(--surface-2)), var(--surface-2));
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--league) 35%, transparent),
+    0 12px 26px -18px color-mix(in srgb, var(--league) 75%, transparent);
+}
+
+.tab.active::before {
+  content: "";
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--league);
+  box-shadow: 0 0 9px var(--league);
+  vertical-align: 2px;
+}
+
+.tabs-hint {
+  padding-right: 10px;
+  color: var(--text-3);
+  font-size: 8.5px;
+  letter-spacing: 0.16em;
+}
+
+/* -------------------------------------------------------------- glass cards */
+
+.overview-grid,
+.league-bottom {
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.card {
+  position: relative;
+  padding: 22px;
+  border-radius: var(--radius);
+  border-color: color-mix(in srgb, var(--border) 86%, transparent);
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(255, 255, 255, 0.035), transparent 46%),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-2) 52%, var(--surface)), var(--surface));
+  box-shadow:
+    0 26px 76px -52px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 var(--rim);
+  transition: border-color 0.24s, box-shadow 0.24s;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  top: 0;
+  height: 1px;
+  border-radius: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--league) 44%, transparent), transparent);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.card:hover {
+  border-color: color-mix(in srgb, var(--league) 24%, var(--border-2));
+  box-shadow:
+    0 32px 86px -50px color-mix(in srgb, var(--league) 32%, transparent),
+    inset 0 1px 0 var(--rim);
+}
+
+.card.table-card {
+  padding: 0;
+}
+
+.card-head {
+  margin-bottom: 15px;
+}
+
+.card-head h2 {
+  font-size: 15.5px;
+  font-weight: 690;
+  letter-spacing: -0.012em;
+}
+
+.card-head p {
+  color: var(--text-3);
+  font-size: 10.5px;
+}
+
+.soft-badge {
+  padding: 4px 7px;
+  border-color: color-mix(in srgb, var(--border) 85%, transparent);
+  background: color-mix(in srgb, var(--bg) 30%, transparent);
+}
+
+/* ----------------------------------------------------------- table & footer */
+
+.table-toolbar {
+  padding: 14px 18px;
+  border-bottom-color: color-mix(in srgb, var(--border) 82%, transparent);
+  background: color-mix(in srgb, var(--surface-2) 34%, transparent);
+}
+
+.search {
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--bg) 46%, var(--surface));
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+.search:focus-within {
+  border-color: color-mix(in srgb, var(--league) 60%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--league) 11%, transparent);
+}
+
+.standings {
+  font-size: 12px;
+}
+
+.standings th {
+  padding: 11px 8px;
+  background: color-mix(in srgb, var(--surface-2) 56%, var(--surface));
+  color: var(--text-2);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.standings td {
+  padding: 9px 8px;
+  border-bottom-color: color-mix(in srgb, var(--border) 82%, transparent);
+}
+
+.standings tbody tr:hover {
+  background: color-mix(in srgb, var(--league) 8%, var(--surface-2));
+}
+
+.standings tbody tr.current {
+  background: color-mix(in srgb, var(--league) 11%, transparent);
+}
+
+.rank {
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface-3) 80%, transparent);
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+.table-foot {
+  background: color-mix(in srgb, var(--surface-2) 28%, transparent);
+  border-top-color: color-mix(in srgb, var(--border) 82%, transparent);
+}
+
+.site-foot {
+  max-width: 1480px;
+  margin-top: 34px;
+  padding-top: 24px;
+  border-top: 0;
+  position: relative;
+}
+
+.site-foot::before {
+  content: "";
+  position: absolute;
+  left: clamp(16px, 3vw, 40px);
+  right: clamp(16px, 3vw, 40px);
+  top: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--league) 42%, transparent), transparent);
+}
+
+.foot-mark {
+  letter-spacing: 0.22em;
+  color: var(--text-2);
+}
+
+/* --------------------------------------------------------------- responsive */
+
+@media (max-width: 1180px) {
+  .league-head {
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .league-meta {
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 880px) {
+  .league-head {
+    padding: 26px 22px;
+    border-radius: 26px;
+  }
+
+  .league-title h1 {
+    font-size: clamp(34px, 7vw, 46px);
+  }
+
+  #leagueDot {
+    height: 56px;
+  }
+
+  .league-head::after {
+    right: 10px;
+    bottom: -26px;
+    font-size: 108px;
+  }
+
+  .league-tabs {
+    border-radius: 14px;
+  }
+
+  .tab {
+    padding: 9px 13px;
+  }
+}
+
+@media (max-width: 620px) {
+  .league-head {
+    margin-top: 18px;
+    padding: 22px 18px;
+    gap: 16px;
+    border-radius: 22px;
+  }
+
+  .league-head::before,
+  .league-head::after {
+    display: none;
+  }
+
+  .hero-eyebrow {
+    font-size: 8px;
+    letter-spacing: 0.12em;
+  }
+
+  .league-title {
+    gap: 13px;
+  }
+
+  #leagueDot {
+    width: 7px;
+    height: 46px;
+  }
+
+  .league-title h1 {
+    font-size: 34px;
+  }
+
+  #leagueSub {
+    margin-top: 6px;
+    font-size: 8.5px;
+    letter-spacing: 0.11em;
+  }
+
+  .league-meta {
+    gap: 6px;
+  }
+
+  .meta-chip {
+    padding: 6px 9px;
+    font-size: 9.5px;
+  }
+
+  .meta-chip b {
+    font-size: 10.5px;
+  }
+
+  .kpi {
+    min-height: 104px;
+    padding: 14px 14px 12px;
+    border-radius: 15px;
+  }
+
+  .kpi-value {
+    font-size: 24px;
+  }
+
+  .kpi-champion .kpi-value {
+    font-size: 19px;
+  }
+
+  .view-tabs {
+    padding: 5px;
+    border-radius: 15px;
+    gap: 4px;
+  }
+
+  .tab {
+    padding: 8px 11px;
+    font-size: 11.5px;
+  }
+
+  .card {
+    padding: 18px;
+    border-radius: 19px;
+  }
+
+  .card-head h2 {
+    font-size: 14.5px;
+  }
+}

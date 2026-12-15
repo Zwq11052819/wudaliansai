@@ -51,11 +51,17 @@
 
   <main class="app">
     <section class="league-head">
-      <div class="league-title">
-        <span class="league-dot" id="leagueDot" aria-hidden="true"></span>
-        <div>
-          <h1 id="leagueName">英超</h1>
-          <p id="leagueSub">Premier League · 英格兰</p>
+      <div class="league-hero-copy">
+        <span class="hero-eyebrow">
+          <span class="hero-signal" aria-hidden="true"></span>
+          2026/27 赛季<i>·</i>联赛数据驾驶舱
+        </span>
+        <div class="league-title">
+          <span class="league-dot" id="leagueDot" aria-hidden="true"></span>
+          <div>
+            <h1 id="leagueName">英超</h1>
+            <p id="leagueSub">Premier League · 英格兰</p>
+          </div>
         </div>
       </div>
       <div class="league-meta" id="leagueMeta"></div>
@@ -72,7 +78,7 @@
         <button type="button" class="tab" data-tab="matches" role="tab" aria-selected="false">赛果</button>
         <button type="button" class="tab" data-tab="leagues" role="tab" aria-selected="false">联赛对比</button>
       </nav>
-      <span class="tabs-hint">2026/27 · 五大联赛 + 欧冠</span>
+      <span class="tabs-hint">2026/27 · 五大联赛 + 欧战</span>
     </div>
 
     <section class="panel" id="panel-overview" role="tabpanel" aria-label="概览">
@@ -270,10 +276,10 @@
 
   <footer class="site-foot">
     <div>
-      <p>数据：<a href="https://www.football-data.co.uk/" target="_blank" rel="noopener noreferrer">football-data.co.uk</a> · 欧冠：<a href="https://www.fotmob.com/" target="_blank" rel="noopener noreferrer">FotMob</a> · <span id="footSeason">2026/27</span> 赛季 · <span id="footStatus">进行中</span> · 截至 <span id="footAsOf">2026-11-30</span></p>
+      <p>数据：<a href="https://www.football-data.co.uk/" target="_blank" rel="noopener noreferrer">football-data.co.uk</a> · 欧战与阵容：<a href="https://www.fotmob.com/" target="_blank" rel="noopener noreferrer">FotMob</a> · <span id="footSeason">2026/27</span> 赛季 · <span id="footStatus">进行中</span> · 截至 <span id="footAsOf">2026-11-30</span></p>
       <p>纯前端离线运行，全部指标由赛果与 xG 计算 · 生成于 2026-12-01</p>
     </div>
-    <div class="foot-mark">FOOTBALL ANALYTICS <span>·</span> FIVE LEAGUES + UCL</div>
+    <div class="foot-mark">FOOTBALL ANALYTICS <span>·</span> FIVE LEAGUES + UEFA</div>
   </footer>
 
   <div id="drawerRoot"></div>
