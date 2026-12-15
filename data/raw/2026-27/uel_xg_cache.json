@@ -448,5 +448,95 @@
   "hxg": 1.19,
   "axg": 1.59,
   "status": "stats"
+ },
+ "6112385": {
+  "hxg": 1.04,
+  "axg": 1.44,
+  "status": "stats"
+ },
+ "6112313": {
+  "hxg": 1.44,
+  "axg": 3.11,
+  "status": "stats"
+ },
+ "6112362": {
+  "hxg": 0.44,
+  "axg": 3.67,
+  "status": "stats"
+ },
+ "6112264": {
+  "hxg": 1.66,
+  "axg": 1.07,
+  "status": "stats"
+ },
+ "6112276": {
+  "hxg": 2.05,
+  "axg": 1.99,
+  "status": "stats"
+ },
+ "6112343": {
+  "hxg": 2.94,
+  "axg": 2.19,
+  "status": "stats"
+ },
+ "6112307": {
+  "hxg": 3.41,
+  "axg": 1.55,
+  "status": "stats"
+ },
+ "6112334": {
+  "hxg": 1.0,
+  "axg": 1.86,
+  "status": "stats"
+ },
+ "6112327": {
+  "hxg": 2.13,
+  "axg": 1.72,
+  "status": "stats"
+ },
+ "6112249": {
+  "hxg": 5.06,
+  "axg": 0.25,
+  "status": "stats"
+ },
+ "6112256": {
+  "hxg": 2.54,
+  "axg": 0.42,
+  "status": "stats"
+ },
+ "6112259": {
+  "hxg": 1.76,
+  "axg": 2.06,
+  "status": "stats"
+ },
+ "6112273": {
+  "hxg": 2.81,
+  "axg": 0.86,
+  "status": "stats"
+ },
+ "6112295": {
+  "hxg": 1.09,
+  "axg": 0.98,
+  "status": "stats"
+ },
+ "6112245": {
+  "hxg": 3.05,
+  "axg": 0.82,
+  "status": "stats"
+ },
+ "6112340": {
+  "hxg": 1.48,
+  "axg": 0.94,
+  "status": "stats"
+ },
+ "6112319": {
+  "hxg": 0.54,
+  "axg": 1.98,
+  "status": "stats"
+ },
+ "6112381": {
+  "hxg": 1.59,
+  "axg": 2.21,
+  "status": "stats"
  }
 }

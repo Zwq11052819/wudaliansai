@@ -41,7 +41,7 @@ for (const league of FOOTBALL_DATA.leagues) {
   console.log(league.name, '| leader:', s.champion.name, s.champion.pts, '| matches:', s.matchCount, '| goals:', s.goals, '| xG:', s.totalXg.toFixed(1));
 
   assert(s.champion && s.champion.pts > 0, league.id + ' leader');
-  assert(s.matchCount >= 70 && s.matchCount <= 160, league.id + ' match count');
+assert(s.matchCount >= 70 && s.matchCount <= 170, league.id + ' match count');
   assert(s.missingCount === 0, league.id + ' no missing results');
   assert(s.hasXg === true, league.id + ' complete xG coverage');
   assert(s.avgXg > 0, league.id + ' avg xG');
@@ -51,7 +51,7 @@ for (const league of FOOTBALL_DATA.leagues) {
   assert(a.teams.some((t) => t.coach && t.coach.name), league.id + ' coach data');
   assert(a.teams.every((t) => t.p >= 1), league.id + ' every team played');
   const playedCounts = a.teams.map((t) => t.p);
-  assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 16, league.id + ' played range');
+assert(Math.min(...playedCounts) >= 4 && Math.max(...playedCounts) <= 17, league.id + ' played range');
   assert(a.teams.reduce((sum, t) => sum + t.gf, 0) === a.teams.reduce((sum, t) => sum + t.ga, 0), league.id + ' goals balance');
   assert(a.teams.reduce((sum, t) => sum + t.w, 0) === a.teams.reduce((sum, t) => sum + t.l, 0), league.id + ' wins/losses balance');
   assert(a.teams.every((t) => t.pts === t.w * 3 + t.d), league.id + ' points formula');
