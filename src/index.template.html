@@ -82,6 +82,31 @@
     </div>
 
     <section class="panel" id="panel-overview" role="tabpanel" aria-label="概览">
+      <section class="prediction-card home-prediction" aria-label="胜平负概率预测">
+        <div class="prediction-head">
+          <div>
+            <span class="modal-kicker">MATCH PREDICTION</span>
+            <h3>胜平负预测</h3>
+            <p>基于双方联赛内攻防、xG 与伤停影响的泊松模型，仅供分析参考，不构成投注建议</p>
+          </div>
+          <div class="prediction-picker">
+            <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
+            <button type="button" class="btn ghost small predict-swap" id="predictSwap" title="交换主客队" aria-label="交换主客队">⇄</button>
+            <label>客队<select id="predictAway" aria-label="选择预测客队"></select></label>
+          </div>
+        </div>
+        <div class="prediction-probs">
+          <div class="pred-side pred-home"><b id="predictHomePct">—</b><span>主胜</span></div>
+          <div class="pred-side pred-draw"><b id="predictDrawPct">—</b><span>平局</span></div>
+          <div class="pred-side pred-away"><b id="predictAwayPct">—</b><span>客胜</span></div>
+        </div>
+        <div class="prediction-bar" id="predictBar" aria-hidden="true">
+          <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
+        </div>
+        <div class="prediction-meta" id="predictMeta"></div>
+        <div class="prediction-injury" id="predictInjury"></div>
+      </section>
+
       <div class="overview-grid">
         <article class="card scatter-card">
           <header class="card-head">
@@ -167,30 +192,6 @@
           <div class="table-scroll compare-table-wrap" id="compareTable"></div>
         </div>
 
-        <section class="prediction-card" aria-label="胜平负概率预测">
-          <div class="prediction-head">
-            <div>
-              <span class="modal-kicker">MATCH PREDICTION</span>
-              <h3>胜平负预测</h3>
-              <p>基于双方联赛内攻防、xG 与伤停影响的泊松模型，仅供分析参考，不构成投注建议</p>
-            </div>
-            <div class="prediction-picker">
-              <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
-              <button type="button" class="btn ghost small predict-swap" id="predictSwap" title="交换主客队" aria-label="交换主客队">⇄</button>
-              <label>客队<select id="predictAway" aria-label="选择预测客队"></select></label>
-            </div>
-          </div>
-          <div class="prediction-probs">
-            <div class="pred-side pred-home"><b id="predictHomePct">—</b><span>主胜</span></div>
-            <div class="pred-side pred-draw"><b id="predictDrawPct">—</b><span>平局</span></div>
-            <div class="pred-side pred-away"><b id="predictAwayPct">—</b><span>客胜</span></div>
-          </div>
-          <div class="prediction-bar" id="predictBar" aria-hidden="true">
-            <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
-          </div>
-          <div class="prediction-meta" id="predictMeta"></div>
-          <div class="prediction-injury" id="predictInjury"></div>
-        </section>
         <p class="compare-note" id="compareNote"></p>
       </article>
     </section>

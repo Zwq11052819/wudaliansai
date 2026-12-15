@@ -194,6 +194,7 @@
     renderScatterLegend(analysis);
     renderPodium(analysis);
     renderInsight(analysis);
+    renderPrediction(analysis, analysis.teams.slice(0, 2));
   }
 
   function renderScatterLegend(analysis) {
@@ -385,14 +386,6 @@
     return { home, away };
   }
 
-  function syncPredictionToCompare(analysis, selected) {
-    if (selected.length >= 2) {
-      state.predictByLeague[analysis.league.id] = { home: selected[0], away: selected[1] };
-    } else {
-      delete state.predictByLeague[analysis.league.id];
-    }
-  }
-
   function renderPrediction(analysis, teams) {
     const homeSelect = $('#predictHome');
     const awaySelect = $('#predictAway');
@@ -452,8 +445,6 @@
     $('#compareSelect').disabled = !available.length || teams.length >= MAX_COMPARE;
     $('#compareAdd').disabled = !available.length || teams.length >= MAX_COMPARE;
     $('#compareClear').disabled = !teams.length;
-
-    renderPrediction(analysis, teams);
 
     if (!teams.length) {
       $('#radarChart').innerHTML = `<div class="empty-state tall"><strong>选择球队开始对比</strong><span>从上方下拉框添加 2–4 支同联赛球队</span></div>`;
@@ -518,7 +509,6 @@
       selected.push(idx);
     }
     state.compareByLeague[analysis.league.id] = selected;
-    syncPredictionToCompare(analysis, selected);
     renderCompare(analysis);
     syncCompareButtons(analysis);
     const t = analysis.byIndex[idx];
@@ -1176,7 +1166,6 @@
       if (selected.length >= MAX_COMPARE) return toast(`最多同时对比 ${MAX_COMPARE} 支球队`);
       selected.push(idx);
       state.compareByLeague[analysis.league.id] = selected;
-      syncPredictionToCompare(analysis, selected);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -1184,7 +1173,6 @@
     $('#compareClear').addEventListener('click', () => {
       const analysis = getAnalysis();
       state.compareByLeague[analysis.league.id] = [];
-      syncPredictionToCompare(analysis, []);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -1198,7 +1186,6 @@
       const pos = selected.indexOf(idx);
       if (pos >= 0) selected.splice(pos, 1);
       state.compareByLeague[analysis.league.id] = selected;
-      syncPredictionToCompare(analysis, selected);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -1210,7 +1197,7 @@
       const home = Number(e.target.value);
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home, away: home === away ? (home + 1) % analysis.teams.length : away };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#predictAway').addEventListener('change', (e) => {
@@ -1218,7 +1205,7 @@
       const away = Number(e.target.value);
       const home = Number($('#predictHome').value);
       state.predictByLeague[analysis.league.id] = { home: away === home ? (away + 1) % analysis.teams.length : home, away };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#predictSwap').addEventListener('click', () => {
@@ -1226,7 +1213,7 @@
       const home = Number($('#predictHome').value);
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home: away, away: home };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#monthSelect').addEventListener('change', (e) => {

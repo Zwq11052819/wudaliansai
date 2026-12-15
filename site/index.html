@@ -4370,6 +4370,220 @@ body {
   }
 }
 
+/* ------------------------------------------------------- homepage prediction */
+
+.home-prediction {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0 0 16px;
+  padding: clamp(22px, 2.6vw, 32px);
+  border: 1px solid color-mix(in srgb, var(--league) 25%, var(--border));
+  border-radius: 26px;
+  background:
+    radial-gradient(120% 160% at 92% -30%, color-mix(in srgb, var(--league) 24%, transparent), transparent 58%),
+    radial-gradient(80% 120% at 0% 120%, color-mix(in srgb, var(--cyan) 9%, transparent), transparent 62%),
+    linear-gradient(145deg, color-mix(in srgb, var(--surface-2) 58%, var(--surface)), var(--surface));
+  box-shadow:
+    0 30px 80px -48px color-mix(in srgb, var(--league) 45%, transparent),
+    inset 0 1px 0 var(--rim);
+}
+
+.home-prediction::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: -90px;
+  top: -140px;
+  width: 310px;
+  height: 310px;
+  border: 1px solid color-mix(in srgb, var(--league) 26%, transparent);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 42px color-mix(in srgb, var(--league) 6%, transparent),
+    0 0 0 84px color-mix(in srgb, var(--league) 3.5%, transparent);
+  pointer-events: none;
+}
+
+.home-prediction > * {
+  position: relative;
+  z-index: 1;
+}
+
+.home-prediction .prediction-head {
+  align-items: flex-end;
+  gap: 22px;
+}
+
+.home-prediction .prediction-head h3 {
+  margin: 6px 0 6px;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 740;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.home-prediction .prediction-head p {
+  max-width: 650px;
+  font-size: 10.5px;
+  line-height: 1.65;
+  color: var(--text-3);
+}
+
+.home-prediction .modal-kicker {
+  color: var(--accent);
+  font-size: 8.5px;
+  letter-spacing: 0.22em;
+}
+
+.home-prediction .prediction-picker {
+  gap: 8px;
+}
+
+.home-prediction .prediction-picker label {
+  gap: 6px;
+  font-size: 8.5px;
+  letter-spacing: 0.12em;
+}
+
+.home-prediction .prediction-picker select {
+  min-width: 150px;
+  max-width: 190px;
+  height: 38px;
+  padding: 0 10px;
+  border-color: color-mix(in srgb, var(--border) 85%, transparent);
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--bg) 46%, var(--surface));
+  box-shadow: inset 0 1px 0 var(--rim);
+  font-size: 11.5px;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.home-prediction .predict-swap {
+  height: 38px;
+  padding: 0 11px;
+  border-radius: 11px;
+}
+
+.home-prediction .prediction-probs {
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.home-prediction .pred-side {
+  position: relative;
+  overflow: hidden;
+  gap: 10px;
+  padding: 14px 16px;
+  border-color: color-mix(in srgb, var(--border) 86%, transparent);
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--bg) 34%, var(--surface));
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+.home-prediction .pred-side::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  opacity: 0.7;
+}
+
+.home-prediction .pred-home::after {
+  background: linear-gradient(90deg, transparent, var(--series-1), transparent);
+}
+
+.home-prediction .pred-draw::after {
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.home-prediction .pred-away::after {
+  background: linear-gradient(90deg, transparent, var(--series-2), transparent);
+}
+
+.home-prediction .pred-side b {
+  font-size: clamp(30px, 3.3vw, 44px);
+  font-weight: 760;
+  letter-spacing: -0.045em;
+}
+
+.home-prediction .pred-side span {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--text-2);
+}
+
+.home-prediction .prediction-bar {
+  height: 9px;
+  margin-top: 12px;
+  background: color-mix(in srgb, var(--bg) 46%, var(--surface-3));
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+.home-prediction .prediction-meta {
+  margin-top: 11px;
+  font-size: 9.5px;
+  color: var(--text-3);
+}
+
+.home-prediction .prediction-injury {
+  margin-top: 9px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 9.5px;
+}
+
+@media (max-width: 760px) {
+  .home-prediction {
+    padding: 20px 18px;
+    border-radius: 21px;
+  }
+
+  .home-prediction .prediction-head {
+    align-items: flex-start;
+  }
+
+  .home-prediction .prediction-picker {
+    width: 100%;
+  }
+
+  .home-prediction .prediction-picker label {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .home-prediction .prediction-picker select {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .home-prediction .prediction-probs {
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .home-prediction .pred-side {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    padding: 11px 11px 12px;
+    border-radius: 12px;
+  }
+
+  .home-prediction .pred-side b {
+    font-size: 28px;
+  }
+
+  .home-prediction .pred-side span {
+    font-size: 9.5px;
+  }
+}
+
   </style>
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://zwq11052819.github.io/wudaliansai/">
@@ -4457,6 +4671,31 @@ body {
     </div>
 
     <section class="panel" id="panel-overview" role="tabpanel" aria-label="概览">
+      <section class="prediction-card home-prediction" aria-label="胜平负概率预测">
+        <div class="prediction-head">
+          <div>
+            <span class="modal-kicker">MATCH PREDICTION</span>
+            <h3>胜平负预测</h3>
+            <p>基于双方联赛内攻防、xG 与伤停影响的泊松模型，仅供分析参考，不构成投注建议</p>
+          </div>
+          <div class="prediction-picker">
+            <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
+            <button type="button" class="btn ghost small predict-swap" id="predictSwap" title="交换主客队" aria-label="交换主客队">⇄</button>
+            <label>客队<select id="predictAway" aria-label="选择预测客队"></select></label>
+          </div>
+        </div>
+        <div class="prediction-probs">
+          <div class="pred-side pred-home"><b id="predictHomePct">—</b><span>主胜</span></div>
+          <div class="pred-side pred-draw"><b id="predictDrawPct">—</b><span>平局</span></div>
+          <div class="pred-side pred-away"><b id="predictAwayPct">—</b><span>客胜</span></div>
+        </div>
+        <div class="prediction-bar" id="predictBar" aria-hidden="true">
+          <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
+        </div>
+        <div class="prediction-meta" id="predictMeta"></div>
+        <div class="prediction-injury" id="predictInjury"></div>
+      </section>
+
       <div class="overview-grid">
         <article class="card scatter-card">
           <header class="card-head">
@@ -4542,30 +4781,6 @@ body {
           <div class="table-scroll compare-table-wrap" id="compareTable"></div>
         </div>
 
-        <section class="prediction-card" aria-label="胜平负概率预测">
-          <div class="prediction-head">
-            <div>
-              <span class="modal-kicker">MATCH PREDICTION</span>
-              <h3>胜平负预测</h3>
-              <p>基于双方联赛内攻防、xG 与伤停影响的泊松模型，仅供分析参考，不构成投注建议</p>
-            </div>
-            <div class="prediction-picker">
-              <label>主队<select id="predictHome" aria-label="选择预测主队"></select></label>
-              <button type="button" class="btn ghost small predict-swap" id="predictSwap" title="交换主客队" aria-label="交换主客队">⇄</button>
-              <label>客队<select id="predictAway" aria-label="选择预测客队"></select></label>
-            </div>
-          </div>
-          <div class="prediction-probs">
-            <div class="pred-side pred-home"><b id="predictHomePct">—</b><span>主胜</span></div>
-            <div class="pred-side pred-draw"><b id="predictDrawPct">—</b><span>平局</span></div>
-            <div class="pred-side pred-away"><b id="predictAwayPct">—</b><span>客胜</span></div>
-          </div>
-          <div class="prediction-bar" id="predictBar" aria-hidden="true">
-            <span class="pred-home"></span><span class="pred-draw"></span><span class="pred-away"></span>
-          </div>
-          <div class="prediction-meta" id="predictMeta"></div>
-          <div class="prediction-injury" id="predictInjury"></div>
-        </section>
         <p class="compare-note" id="compareNote"></p>
       </article>
     </section>
@@ -5754,6 +5969,7 @@ body {
     renderScatterLegend(analysis);
     renderPodium(analysis);
     renderInsight(analysis);
+    renderPrediction(analysis, analysis.teams.slice(0, 2));
   }
 
   function renderScatterLegend(analysis) {
@@ -5945,14 +6161,6 @@ body {
     return { home, away };
   }
 
-  function syncPredictionToCompare(analysis, selected) {
-    if (selected.length >= 2) {
-      state.predictByLeague[analysis.league.id] = { home: selected[0], away: selected[1] };
-    } else {
-      delete state.predictByLeague[analysis.league.id];
-    }
-  }
-
   function renderPrediction(analysis, teams) {
     const homeSelect = $('#predictHome');
     const awaySelect = $('#predictAway');
@@ -6012,8 +6220,6 @@ body {
     $('#compareSelect').disabled = !available.length || teams.length >= MAX_COMPARE;
     $('#compareAdd').disabled = !available.length || teams.length >= MAX_COMPARE;
     $('#compareClear').disabled = !teams.length;
-
-    renderPrediction(analysis, teams);
 
     if (!teams.length) {
       $('#radarChart').innerHTML = `<div class="empty-state tall"><strong>选择球队开始对比</strong><span>从上方下拉框添加 2–4 支同联赛球队</span></div>`;
@@ -6078,7 +6284,6 @@ body {
       selected.push(idx);
     }
     state.compareByLeague[analysis.league.id] = selected;
-    syncPredictionToCompare(analysis, selected);
     renderCompare(analysis);
     syncCompareButtons(analysis);
     const t = analysis.byIndex[idx];
@@ -6736,7 +6941,6 @@ body {
       if (selected.length >= MAX_COMPARE) return toast(`最多同时对比 ${MAX_COMPARE} 支球队`);
       selected.push(idx);
       state.compareByLeague[analysis.league.id] = selected;
-      syncPredictionToCompare(analysis, selected);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -6744,7 +6948,6 @@ body {
     $('#compareClear').addEventListener('click', () => {
       const analysis = getAnalysis();
       state.compareByLeague[analysis.league.id] = [];
-      syncPredictionToCompare(analysis, []);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -6758,7 +6961,6 @@ body {
       const pos = selected.indexOf(idx);
       if (pos >= 0) selected.splice(pos, 1);
       state.compareByLeague[analysis.league.id] = selected;
-      syncPredictionToCompare(analysis, selected);
       renderCompare(analysis);
       syncCompareButtons(analysis);
     });
@@ -6770,7 +6972,7 @@ body {
       const home = Number(e.target.value);
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home, away: home === away ? (home + 1) % analysis.teams.length : away };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#predictAway').addEventListener('change', (e) => {
@@ -6778,7 +6980,7 @@ body {
       const away = Number(e.target.value);
       const home = Number($('#predictHome').value);
       state.predictByLeague[analysis.league.id] = { home: away === home ? (away + 1) % analysis.teams.length : home, away };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#predictSwap').addEventListener('click', () => {
@@ -6786,7 +6988,7 @@ body {
       const home = Number($('#predictHome').value);
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home: away, away: home };
-      renderPrediction(analysis, ensureCompare(analysis).map((i) => analysis.byIndex[i]));
+      renderPrediction(analysis, analysis.teams.slice(0, 2));
     });
 
     $('#monthSelect').addEventListener('change', (e) => {
