@@ -4584,6 +4584,232 @@ body {
   }
 }
 
+/* -------------------------------------------- prediction: totals & scores */
+
+.prediction-extras {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 12px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+}
+
+.pred-extra {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  border-radius: 16px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.025), transparent 48%),
+    color-mix(in srgb, var(--bg) 30%, var(--surface));
+  box-shadow: inset 0 1px 0 var(--rim);
+}
+
+.pred-extra-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 11px;
+}
+
+.pred-extra-head h4 {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 680;
+  letter-spacing: 0.01em;
+}
+
+.pred-extra-head p {
+  margin: 3px 0 0;
+  color: var(--text-3);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.pred-extra-badge {
+  flex: none;
+  padding: 4px 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  color: var(--accent);
+  font-size: 8.5px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-total-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.pred-total-cell {
+  min-width: 0;
+  padding: 8px 4px 9px;
+  text-align: center;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface-2) 46%, transparent);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.pred-total-cell > span:first-child {
+  display: block;
+  color: var(--text-3);
+  font-size: 8.5px;
+  font-weight: 550;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.pred-total-cell b {
+  display: block;
+  margin: 3px 0 6px;
+  font-size: 15px;
+  font-weight: 740;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-total-cell.top {
+  border-color: color-mix(in srgb, var(--league) 42%, var(--border-2));
+  background: color-mix(in srgb, var(--league) 11%, var(--surface));
+  box-shadow: 0 10px 24px -20px color-mix(in srgb, var(--league) 65%, transparent);
+}
+
+.pred-total-cell.top b {
+  color: var(--accent);
+}
+
+.pred-total-bar {
+  display: block;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface-3) 78%, transparent);
+}
+
+.pred-total-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--league) 55%, transparent), var(--league));
+  opacity: 0.55;
+}
+
+.pred-total-cell.top .pred-total-bar i {
+  opacity: 1;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--league) 55%, transparent);
+}
+
+.pred-extra-foot {
+  margin-top: 9px;
+  color: var(--text-3);
+  font-size: 9px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-score-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.pred-score-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 8px 9px;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--surface-2) 46%, transparent);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.pred-score-rank {
+  flex: none;
+  color: var(--text-3);
+  font-size: 8px;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-score-item b {
+  flex: none;
+  font-size: 13px;
+  font-weight: 720;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-score-item b i {
+  margin: 0 2px;
+  color: var(--text-3);
+  font-style: normal;
+  font-weight: 500;
+}
+
+.pred-score-item em {
+  margin-left: auto;
+  color: var(--text-2);
+  font-size: 10px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.pred-score-item.top {
+  border-color: color-mix(in srgb, var(--league) 40%, var(--border-2));
+  background: color-mix(in srgb, var(--league) 10%, var(--surface));
+}
+
+.pred-score-item.top b {
+  color: var(--accent);
+}
+
+.pred-score-item.top em {
+  color: var(--accent);
+  font-weight: 650;
+}
+
+@media (max-width: 900px) {
+  .prediction-extras {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .pred-extra {
+    padding: 12px;
+    border-radius: 14px;
+  }
+
+  .pred-total-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .pred-total-cell {
+    padding: 8px 6px 9px;
+  }
+
+  .pred-total-cell b {
+    font-size: 16px;
+  }
+
+  .pred-extra-head h4 {
+    font-size: 12px;
+  }
+}
+
   </style>
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://zwq11052819.github.io/wudaliansai/">
@@ -4694,6 +4920,29 @@ body {
         </div>
         <div class="prediction-meta" id="predictMeta"></div>
         <div class="prediction-injury" id="predictInjury"></div>
+        <div class="prediction-extras">
+          <section class="pred-extra pred-extra-totals" aria-label="总进球数预测">
+            <header class="pred-extra-head">
+              <div>
+                <h4>总进球数</h4>
+                <p>0–5+ 球概率分布</p>
+              </div>
+              <span class="pred-extra-badge" id="predictOver25">大 2.5 —</span>
+            </header>
+            <div class="pred-total-grid" id="predictTotals"></div>
+            <div class="pred-extra-foot" id="predictTotalFoot"></div>
+          </section>
+          <section class="pred-extra pred-extra-scores" aria-label="比分预测">
+            <header class="pred-extra-head">
+              <div>
+                <h4>比分预测</h4>
+                <p>最可能的前 6 个比分</p>
+              </div>
+              <span class="pred-extra-badge" id="predictBtts">双方进球 —</span>
+            </header>
+            <div class="pred-score-list" id="predictScores"></div>
+          </section>
+        </div>
       </section>
 
       <div class="overview-grid">
@@ -5355,22 +5604,47 @@ body {
     let pDraw = 0;
     let pAway = 0;
     const MAX_GOALS = 12;
+    const totalDist = new Array(MAX_GOALS * 2 + 1).fill(0);
+    const scorelines = [];
     for (let i = 0; i <= MAX_GOALS; i += 1) {
       const pi = poisson(i, lambdaHome);
       for (let j = 0; j <= MAX_GOALS; j += 1) {
         const p = pi * poisson(j, lambdaAway);
+        totalDist[i + j] += p;
+        scorelines.push({ home: i, away: j, p });
         if (i > j) pHome += p;
         else if (i === j) pDraw += p;
         else pAway += p;
       }
     }
     const total = pHome + pDraw + pAway || 1;
+    const pct = (p) => (p / total) * 100;
+    const totalGroups = [
+      { label: '0 球', p: pct(totalDist[0]) },
+      { label: '1 球', p: pct(totalDist[1]) },
+      { label: '2 球', p: pct(totalDist[2]) },
+      { label: '3 球', p: pct(totalDist[3]) },
+      { label: '4 球', p: pct(totalDist[4]) },
+      { label: '5+ 球', p: pct(totalDist.slice(5).reduce((sum, v) => sum + v, 0)) },
+    ];
+    const topScores = scorelines
+      .slice()
+      .sort((a, b) => b.p - a.p)
+      .slice(0, 6)
+      .map((s) => ({ home: s.home, away: s.away, p: pct(s.p) }));
+    const over25 = pct(totalDist.slice(3).reduce((sum, v) => sum + v, 0));
+    const btts = pct(scorelines.filter((s) => s.home > 0 && s.away > 0).reduce((sum, s) => sum + s.p, 0));
     return {
       homeWin: (pHome / total) * 100,
       draw: (pDraw / total) * 100,
       awayWin: (pAway / total) * 100,
       lambdaHome,
       lambdaAway,
+      expectedTotal: lambdaHome + lambdaAway,
+      totalGroups,
+      topScores,
+      over25,
+      btts,
       homeTeam: home.name,
       awayTeam: away.name,
       sample: { home: home.p || 0, away: away.p || 0 },
@@ -6198,6 +6472,35 @@ body {
       } else {
         injuryBox.textContent = '伤停修正：双方暂无可用伤停数据';
       }
+    }
+
+    const totalBox = $('#predictTotals');
+    if (totalBox) {
+      const groups = p.totalGroups || [];
+      const maxP = Math.max(...groups.map((g) => g.p), 0.01);
+      totalBox.innerHTML = groups.map((g) => `
+        <div class="pred-total-cell ${g.p === maxP ? 'top' : ''}">
+          <span>${U.esc(g.label)}</span>
+          <b>${Math.round(g.p)}%</b>
+          <span class="pred-total-bar"><i style="width:${Math.max(4, (g.p / maxP) * 100).toFixed(1)}%"></i></span>
+        </div>`).join('');
+      const foot = $('#predictTotalFoot');
+      if (foot) {
+        foot.textContent = `预期总进球 ${U.fmt(p.expectedTotal, 2)} · 大 2.5 ${round(p.over25)} · 小 2.5 ${round(100 - p.over25)}`;
+      }
+    }
+    const overBadge = $('#predictOver25');
+    if (overBadge) overBadge.textContent = `大 2.5 ${round(p.over25)}`;
+    const bttsBadge = $('#predictBtts');
+    if (bttsBadge) bttsBadge.textContent = `双方进球 ${round(p.btts)}`;
+    const scoreBox = $('#predictScores');
+    if (scoreBox) {
+      scoreBox.innerHTML = (p.topScores || []).map((s, i) => `
+        <div class="pred-score-item ${i === 0 ? 'top' : ''}">
+          <span class="pred-score-rank">${String(i + 1).padStart(2, '0')}</span>
+          <b>${s.home} <i>-</i> ${s.away}</b>
+          <em>${round(s.p)}</em>
+        </div>`).join('');
     }
   }
 

@@ -424,22 +424,47 @@
     let pDraw = 0;
     let pAway = 0;
     const MAX_GOALS = 12;
+    const totalDist = new Array(MAX_GOALS * 2 + 1).fill(0);
+    const scorelines = [];
     for (let i = 0; i <= MAX_GOALS; i += 1) {
       const pi = poisson(i, lambdaHome);
       for (let j = 0; j <= MAX_GOALS; j += 1) {
         const p = pi * poisson(j, lambdaAway);
+        totalDist[i + j] += p;
+        scorelines.push({ home: i, away: j, p });
         if (i > j) pHome += p;
         else if (i === j) pDraw += p;
         else pAway += p;
       }
     }
     const total = pHome + pDraw + pAway || 1;
+    const pct = (p) => (p / total) * 100;
+    const totalGroups = [
+      { label: '0 球', p: pct(totalDist[0]) },
+      { label: '1 球', p: pct(totalDist[1]) },
+      { label: '2 球', p: pct(totalDist[2]) },
+      { label: '3 球', p: pct(totalDist[3]) },
+      { label: '4 球', p: pct(totalDist[4]) },
+      { label: '5+ 球', p: pct(totalDist.slice(5).reduce((sum, v) => sum + v, 0)) },
+    ];
+    const topScores = scorelines
+      .slice()
+      .sort((a, b) => b.p - a.p)
+      .slice(0, 6)
+      .map((s) => ({ home: s.home, away: s.away, p: pct(s.p) }));
+    const over25 = pct(totalDist.slice(3).reduce((sum, v) => sum + v, 0));
+    const btts = pct(scorelines.filter((s) => s.home > 0 && s.away > 0).reduce((sum, s) => sum + s.p, 0));
     return {
       homeWin: (pHome / total) * 100,
       draw: (pDraw / total) * 100,
       awayWin: (pAway / total) * 100,
       lambdaHome,
       lambdaAway,
+      expectedTotal: lambdaHome + lambdaAway,
+      totalGroups,
+      topScores,
+      over25,
+      btts,
       homeTeam: home.name,
       awayTeam: away.name,
       sample: { home: home.p || 0, away: away.p || 0 },

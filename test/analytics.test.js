@@ -133,6 +133,14 @@ const model = Analytics.predictMatch(pl, 0, pl.teams.length - 1);
 assert(Math.abs(model.homeWin + model.draw + model.awayWin - 100) < 0.001, 'prediction sums to 100');
 assert(model.lambdaHome > 0 && model.lambdaAway > 0, 'prediction lambdas');
 assert(model.homeWin > model.awayWin, 'leader favoured at home');
+assert(model.totalGroups.length === 6, 'six total-goal groups');
+assert(Math.abs(model.totalGroups.reduce((sum, g) => sum + g.p, 0) - 100) < 0.001, 'total-goal groups sum to 100');
+assert(model.topScores.length === 6, 'top six scorelines');
+assert(model.topScores.every((s) => s.p > 0 && s.home >= 0 && s.away >= 0), 'scoreline probabilities');
+assert(model.topScores.every((s, i, arr) => i === 0 || arr[i - 1].p >= s.p), 'scorelines sorted by probability');
+assert(Math.abs(model.expectedTotal - (model.lambdaHome + model.lambdaAway)) < 0.001, 'expected total goals');
+assert(Math.abs(model.over25 - model.totalGroups.slice(3).reduce((sum, g) => sum + g.p, 0)) < 0.001, 'over 2.5 matches total distribution');
+assert(model.btts > 0 && model.btts < 100, 'both-teams-to-score probability');
 const uclModel = Analytics.predictMatch(ua, 0, 1);
 assert(Math.abs(uclModel.homeWin + uclModel.draw + uclModel.awayWin - 100) < 0.001, 'UCL prediction sums to 100');
 

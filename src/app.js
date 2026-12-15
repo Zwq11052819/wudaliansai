@@ -424,6 +424,35 @@
         injuryBox.textContent = '伤停修正：双方暂无可用伤停数据';
       }
     }
+
+    const totalBox = $('#predictTotals');
+    if (totalBox) {
+      const groups = p.totalGroups || [];
+      const maxP = Math.max(...groups.map((g) => g.p), 0.01);
+      totalBox.innerHTML = groups.map((g) => `
+        <div class="pred-total-cell ${g.p === maxP ? 'top' : ''}">
+          <span>${U.esc(g.label)}</span>
+          <b>${Math.round(g.p)}%</b>
+          <span class="pred-total-bar"><i style="width:${Math.max(4, (g.p / maxP) * 100).toFixed(1)}%"></i></span>
+        </div>`).join('');
+      const foot = $('#predictTotalFoot');
+      if (foot) {
+        foot.textContent = `预期总进球 ${U.fmt(p.expectedTotal, 2)} · 大 2.5 ${round(p.over25)} · 小 2.5 ${round(100 - p.over25)}`;
+      }
+    }
+    const overBadge = $('#predictOver25');
+    if (overBadge) overBadge.textContent = `大 2.5 ${round(p.over25)}`;
+    const bttsBadge = $('#predictBtts');
+    if (bttsBadge) bttsBadge.textContent = `双方进球 ${round(p.btts)}`;
+    const scoreBox = $('#predictScores');
+    if (scoreBox) {
+      scoreBox.innerHTML = (p.topScores || []).map((s, i) => `
+        <div class="pred-score-item ${i === 0 ? 'top' : ''}">
+          <span class="pred-score-rank">${String(i + 1).padStart(2, '0')}</span>
+          <b>${s.home} <i>-</i> ${s.away}</b>
+          <em>${round(s.p)}</em>
+        </div>`).join('');
+    }
   }
 
   function renderCompare(analysis) {
