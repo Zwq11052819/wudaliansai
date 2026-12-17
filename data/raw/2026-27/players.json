@@ -1,7 +1,7 @@
 {
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/soccer/",
- "asOf": "2026-11-29",
+ "asOf": "2026-12-17",
  "leagues": {
   "PL": {
    "goals": [
@@ -11,17 +11,8 @@
      "team": "Man City",
      "teamFull": "Manchester City",
      "abbr": "MNC",
-     "apps": 12,
-     "value": 10
-    },
-    {
-     "id": "235662",
-     "name": "Alexander Isak",
-     "team": "Liverpool",
-     "teamFull": "Liverpool",
-     "abbr": "LIV",
-     "apps": 11,
-     "value": 7
+     "apps": 15,
+     "value": 13
     },
     {
      "id": "308524",
@@ -29,8 +20,44 @@
      "team": "Aston Villa",
      "teamFull": "Aston Villa",
      "abbr": "AVL",
-     "apps": 11,
-     "value": 6
+     "apps": 14,
+     "value": 9
+    },
+    {
+     "id": "235662",
+     "name": "Alexander Isak",
+     "team": "Liverpool",
+     "teamFull": "Liverpool",
+     "abbr": "LIV",
+     "apps": 14,
+     "value": 7
+    },
+    {
+     "id": "193010",
+     "name": "Oliver McBurnie",
+     "team": "Hull",
+     "teamFull": "Hull City",
+     "abbr": "HUL",
+     "apps": 14,
+     "value": 7
+    },
+    {
+     "id": "197717",
+     "name": "Dominic Calvert-Lewin",
+     "team": "Leeds",
+     "teamFull": "Leeds United",
+     "abbr": "LEE",
+     "apps": 15,
+     "value": 7
+    },
+    {
+     "id": "301166",
+     "name": "Thierno Barry",
+     "team": "Everton",
+     "teamFull": "Everton",
+     "abbr": "EVE",
+     "apps": 15,
+     "value": 7
     },
     {
      "id": "102368",
@@ -38,7 +65,16 @@
      "team": "Bournemouth",
      "teamFull": "AFC Bournemouth",
      "abbr": "BOU",
-     "apps": 12,
+     "apps": 15,
+     "value": 6
+    },
+    {
+     "id": "243386",
+     "name": "Harvey Barnes",
+     "team": "Newcastle",
+     "teamFull": "Newcastle United",
+     "abbr": "NEW",
+     "apps": 15,
      "value": 6
     },
     {
@@ -47,35 +83,8 @@
      "team": "Bournemouth",
      "teamFull": "AFC Bournemouth",
      "abbr": "BOU",
-     "apps": 12,
+     "apps": 15,
      "value": 6
-    },
-    {
-     "id": "301166",
-     "name": "Thierno Barry",
-     "team": "Everton",
-     "teamFull": "Everton",
-     "abbr": "EVE",
-     "apps": 12,
-     "value": 6
-    },
-    {
-     "id": "298008",
-     "name": "Rayan Cherki",
-     "team": "Man City",
-     "teamFull": "Manchester City",
-     "abbr": "MNC",
-     "apps": 10,
-     "value": 5
-    },
-    {
-     "id": "197717",
-     "name": "Dominic Calvert-Lewin",
-     "team": "Leeds",
-     "teamFull": "Leeds United",
-     "abbr": "LEE",
-     "apps": 12,
-     "value": 5
     },
     {
      "id": "265653",
@@ -83,17 +92,8 @@
      "team": "Chelsea",
      "teamFull": "Chelsea",
      "abbr": "CHE",
-     "apps": 12,
-     "value": 5
-    },
-    {
-     "id": "193010",
-     "name": "Oliver McBurnie",
-     "team": "Hull",
-     "teamFull": "Hull City",
-     "abbr": "HUL",
-     "apps": 12,
-     "value": 5
+     "apps": 15,
+     "value": 6
     }
    ],
    "assists": [
@@ -103,7 +103,16 @@
      "team": "Arsenal",
      "teamFull": "Arsenal",
      "abbr": "ARS",
-     "apps": 11,
+     "apps": 14,
+     "value": 6
+    },
+    {
+     "id": "386992",
+     "name": "Johan Manzambi",
+     "team": "Aston Villa",
+     "teamFull": "Aston Villa",
+     "abbr": "AVL",
+     "apps": 12,
      "value": 5
     },
     {
@@ -112,7 +121,7 @@
      "team": "Bournemouth",
      "teamFull": "AFC Bournemouth",
      "abbr": "BOU",
-     "apps": 12,
+     "apps": 15,
      "value": 5
     },
     {
@@ -121,35 +130,8 @@
      "team": "Liverpool",
      "teamFull": "Liverpool",
      "abbr": "LIV",
-     "apps": 12,
+     "apps": 15,
      "value": 5
-    },
-    {
-     "id": "386992",
-     "name": "Johan Manzambi",
-     "team": "Aston Villa",
-     "teamFull": "Aston Villa",
-     "abbr": "AVL",
-     "apps": 9,
-     "value": 4
-    },
-    {
-     "id": "328238",
-     "name": "Bradley Barcola",
-     "team": "Liverpool",
-     "teamFull": "Liverpool",
-     "abbr": "LIV",
-     "apps": 10,
-     "value": 4
-    },
-    {
-     "id": "307657",
-     "name": "Jaidon Anthony",
-     "team": "Brentford",
-     "teamFull": "Brentford",
-     "abbr": "BRE",
-     "apps": 11,
-     "value": 4
     },
     {
      "id": "162843",
@@ -157,7 +139,34 @@
      "team": "Aston Villa",
      "teamFull": "Aston Villa",
      "abbr": "AVL",
-     "apps": 12,
+     "apps": 15,
+     "value": 5
+    },
+    {
+     "id": "256115",
+     "name": "Pedro Neto",
+     "team": "Chelsea",
+     "teamFull": "Chelsea",
+     "abbr": "CHE",
+     "apps": 15,
+     "value": 5
+    },
+    {
+     "id": "243396",
+     "name": "Morgan Gibbs-White",
+     "team": "Nottm Forest",
+     "teamFull": "Nottingham Forest",
+     "abbr": "NFO",
+     "apps": 14,
+     "value": 4
+    },
+    {
+     "id": "192278",
+     "name": "Diego Gómez",
+     "team": "Brighton",
+     "teamFull": "Brighton & Hove Albion",
+     "abbr": "BHA",
+     "apps": 15,
      "value": 4
     },
     {
@@ -166,7 +175,7 @@
      "team": "Man City",
      "teamFull": "Manchester City",
      "abbr": "MNC",
-     "apps": 12,
+     "apps": 15,
      "value": 4
     },
     {
@@ -175,17 +184,8 @@
      "team": "Brighton",
      "teamFull": "Brighton & Hove Albion",
      "abbr": "BHA",
-     "apps": 12,
+     "apps": 15,
      "value": 4
-    },
-    {
-     "id": "20975",
-     "name": "Julio Enciso",
-     "team": "Ipswich",
-     "teamFull": "Ipswich Town",
-     "abbr": "IPS",
-     "apps": 13,
-     "value": 3
     }
    ]
   },
@@ -197,8 +197,8 @@
      "team": "Barcelona",
      "teamFull": "Barcelona",
      "abbr": "BAR",
-     "apps": 13,
-     "value": 18
+     "apps": 16,
+     "value": 22
     },
     {
      "id": "231388",
@@ -206,8 +206,8 @@
      "team": "Real Madrid",
      "teamFull": "Real Madrid",
      "abbr": "RMA",
-     "apps": 14,
-     "value": 14
+     "apps": 17,
+     "value": 15
     },
     {
      "id": "390389",
@@ -215,8 +215,8 @@
      "team": "Racing",
      "teamFull": "Racing Santander",
      "abbr": "RAC",
-     "apps": 14,
-     "value": 12
+     "apps": 16,
+     "value": 13
     },
     {
      "id": "362150",
@@ -224,17 +224,8 @@
      "team": "Barcelona",
      "teamFull": "Barcelona",
      "abbr": "BAR",
-     "apps": 14,
-     "value": 11
-    },
-    {
-     "id": "207288",
-     "name": "Ante Budimir",
-     "team": "Osasuna",
-     "teamFull": "Osasuna",
-     "abbr": "OSA",
-     "apps": 14,
-     "value": 9
+     "apps": 15,
+     "value": 12
     },
     {
      "id": "354334",
@@ -242,17 +233,26 @@
      "team": "Barcelona",
      "teamFull": "Barcelona",
      "abbr": "BAR",
-     "apps": 12,
-     "value": 8
+     "apps": 14,
+     "value": 10
     },
     {
-     "id": "373542",
-     "name": "Adrián Niño",
-     "team": "Málaga",
-     "teamFull": "Málaga",
-     "abbr": "MCF",
-     "apps": 10,
-     "value": 7
+     "id": "207288",
+     "name": "Ante Budimir",
+     "team": "Osasuna",
+     "teamFull": "Osasuna",
+     "abbr": "OSA",
+     "apps": 16,
+     "value": 10
+    },
+    {
+     "id": "166396",
+     "name": "Alejandro Grimaldo",
+     "team": "Atlético",
+     "teamFull": "Atlético Madrid",
+     "abbr": "ATM",
+     "apps": 16,
+     "value": 8
     },
     {
      "id": "318773",
@@ -260,8 +260,8 @@
      "team": "Espanyol",
      "teamFull": "Espanyol",
      "abbr": "ESP",
-     "apps": 14,
-     "value": 7
+     "apps": 16,
+     "value": 8
     },
     {
      "id": "276652",
@@ -269,17 +269,17 @@
      "team": "Rayo",
      "teamFull": "Rayo Vallecano",
      "abbr": "RAY",
-     "apps": 14,
+     "apps": 15,
      "value": 7
     },
     {
-     "id": "301684",
-     "name": "Fer Niño",
-     "team": "Elche",
-     "teamFull": "Elche",
-     "abbr": "ELC",
-     "apps": 14,
-     "value": 6
+     "id": "297373",
+     "name": "Álex Baena",
+     "team": "Atlético",
+     "teamFull": "Atlético Madrid",
+     "abbr": "ATM",
+     "apps": 16,
+     "value": 7
     }
    ],
    "assists": [
@@ -289,8 +289,17 @@
      "team": "Barcelona",
      "teamFull": "Barcelona",
      "abbr": "BAR",
-     "apps": 14,
+     "apps": 15,
      "value": 11
+    },
+    {
+     "id": "307390",
+     "name": "Alberto Moleiro",
+     "team": "Villarreal",
+     "teamFull": "Villarreal",
+     "abbr": "VIL",
+     "apps": 16,
+     "value": 7
     },
     {
      "id": "367946",
@@ -298,7 +307,25 @@
      "team": "Espanyol",
      "teamFull": "Espanyol",
      "abbr": "ESP",
-     "apps": 14,
+     "apps": 16,
+     "value": 7
+    },
+    {
+     "id": "310452",
+     "name": "Arda Güler",
+     "team": "Real Madrid",
+     "teamFull": "Real Madrid",
+     "abbr": "RMA",
+     "apps": 17,
+     "value": 7
+    },
+    {
+     "id": "277206",
+     "name": "Julián Álvarez",
+     "team": "Atlético",
+     "teamFull": "Atlético Madrid",
+     "abbr": "ATM",
+     "apps": 12,
      "value": 6
     },
     {
@@ -307,44 +334,8 @@
      "team": "Barcelona",
      "teamFull": "Barcelona",
      "abbr": "BAR",
-     "apps": 12,
-     "value": 5
-    },
-    {
-     "id": "268782",
-     "name": "Anthony Gordon",
-     "team": "Barcelona",
-     "teamFull": "Barcelona",
-     "abbr": "BAR",
-     "apps": 13,
-     "value": 5
-    },
-    {
-     "id": "307390",
-     "name": "Alberto Moleiro",
-     "team": "Villarreal",
-     "teamFull": "Villarreal",
-     "abbr": "VIL",
      "apps": 14,
-     "value": 5
-    },
-    {
-     "id": "198832",
-     "name": "Mariano Díaz",
-     "team": "Alavés",
-     "teamFull": "Alavés",
-     "abbr": "ALA",
-     "apps": 14,
-     "value": 5
-    },
-    {
-     "id": "284699",
-     "name": "Iñigo Vicente",
-     "team": "Racing",
-     "teamFull": "Racing Santander",
-     "abbr": "RAC",
-     "apps": 14,
-     "value": 4
+     "value": 6
     },
     {
      "id": "291281",
@@ -352,17 +343,8 @@
      "team": "Real Madrid",
      "teamFull": "Real Madrid",
      "abbr": "RMA",
-     "apps": 14,
-     "value": 4
-    },
-    {
-     "id": "250465",
-     "name": "Pedri",
-     "team": "Barcelona",
-     "teamFull": "Barcelona",
-     "abbr": "BAR",
-     "apps": 14,
-     "value": 4
+     "apps": 16,
+     "value": 6
     },
     {
      "id": "209579",
@@ -370,8 +352,26 @@
      "team": "Athletic",
      "teamFull": "Athletic Club",
      "abbr": "ATH",
-     "apps": 14,
-     "value": 4
+     "apps": 16,
+     "value": 6
+    },
+    {
+     "id": "284699",
+     "name": "Iñigo Vicente",
+     "team": "Racing",
+     "teamFull": "Racing Santander",
+     "abbr": "RAC",
+     "apps": 16,
+     "value": 5
+    },
+    {
+     "id": "16340",
+     "name": "Javi Guerra",
+     "team": "Valencia",
+     "teamFull": "Valencia",
+     "abbr": "VAL",
+     "apps": 16,
+     "value": 5
     }
    ]
   },
@@ -383,8 +383,8 @@
      "team": "AS Roma",
      "teamFull": "AS Roma",
      "abbr": "ROMA",
-     "apps": 12,
-     "value": 13
+     "apps": 14,
+     "value": 14
     },
     {
      "id": "384482",
@@ -392,26 +392,8 @@
      "team": "Monza",
      "teamFull": "Monza",
      "abbr": "MON",
-     "apps": 12,
-     "value": 11
-    },
-    {
-     "id": "319265",
-     "name": "Antonio Raimondo",
-     "team": "Frosinone",
-     "teamFull": "Frosinone",
-     "abbr": "FRO",
-     "apps": 10,
-     "value": 8
-    },
-    {
-     "id": "217331",
-     "name": "Marcus Thuram",
-     "team": "Inter Milan",
-     "teamFull": "Internazionale",
-     "abbr": "INT",
-     "apps": 12,
-     "value": 8
+     "apps": 14,
+     "value": 12
     },
     {
      "id": "258158",
@@ -419,44 +401,26 @@
      "team": "Atalanta",
      "teamFull": "Atalanta",
      "abbr": "ATA",
+     "apps": 15,
+     "value": 10
+    },
+    {
+     "id": "217331",
+     "name": "Marcus Thuram",
+     "team": "Inter Milan",
+     "teamFull": "Internazionale",
+     "abbr": "INT",
      "apps": 13,
+     "value": 9
+    },
+    {
+     "id": "319265",
+     "name": "Antonio Raimondo",
+     "team": "Frosinone",
+     "teamFull": "Frosinone",
+     "abbr": "FRO",
+     "apps": 12,
      "value": 8
-    },
-    {
-     "id": "262071",
-     "name": "Tasos Douvikas",
-     "team": "Como",
-     "teamFull": "Como",
-     "abbr": "COMO",
-     "apps": 13,
-     "value": 7
-    },
-    {
-     "id": "176203",
-     "name": "Adrien Rabiot",
-     "team": "Milan",
-     "teamFull": "AC Milan",
-     "abbr": "MIL",
-     "apps": 11,
-     "value": 6
-    },
-    {
-     "id": "275444",
-     "name": "Milutin Osmajic",
-     "team": "Genoa",
-     "teamFull": "Genoa",
-     "abbr": "GEN",
-     "apps": 12,
-     "value": 6
-    },
-    {
-     "id": "323113",
-     "name": "Tijjani Noslin",
-     "team": "Lazio",
-     "teamFull": "Lazio",
-     "abbr": "LAZ",
-     "apps": 12,
-     "value": 6
     },
     {
      "id": "362674",
@@ -464,7 +428,43 @@
      "team": "Inter Milan",
      "teamFull": "Internazionale",
      "abbr": "INT",
-     "apps": 13,
+     "apps": 15,
+     "value": 8
+    },
+    {
+     "id": "219713",
+     "name": "Lautaro Martínez",
+     "team": "Inter Milan",
+     "teamFull": "Internazionale",
+     "abbr": "INT",
+     "apps": 9,
+     "value": 7
+    },
+    {
+     "id": "323113",
+     "name": "Tijjani Noslin",
+     "team": "Lazio",
+     "teamFull": "Lazio",
+     "abbr": "LAZ",
+     "apps": 14,
+     "value": 7
+    },
+    {
+     "id": "262071",
+     "name": "Tasos Douvikas",
+     "team": "Como",
+     "teamFull": "Como",
+     "abbr": "COMO",
+     "apps": 15,
+     "value": 7
+    },
+    {
+     "id": "312757",
+     "name": "Mateo Pellegrino",
+     "team": "Fiorentina",
+     "teamFull": "Fiorentina",
+     "abbr": "FIO",
+     "apps": 15,
      "value": 6
     }
    ],
@@ -475,7 +475,7 @@
      "team": "Lazio",
      "teamFull": "Lazio",
      "abbr": "LAZ",
-     "apps": 11,
+     "apps": 13,
      "value": 7
     },
     {
@@ -484,7 +484,7 @@
      "team": "Atalanta",
      "teamFull": "Atalanta",
      "abbr": "ATA",
-     "apps": 11,
+     "apps": 13,
      "value": 7
     },
     {
@@ -493,7 +493,7 @@
      "team": "Milan",
      "teamFull": "AC Milan",
      "abbr": "MIL",
-     "apps": 11,
+     "apps": 12,
      "value": 6
     },
     {
@@ -502,7 +502,25 @@
      "team": "Bologna",
      "teamFull": "Bologna",
      "abbr": "BOL",
-     "apps": 10,
+     "apps": 12,
+     "value": 6
+    },
+    {
+     "id": "319167",
+     "name": "Andy Diouf",
+     "team": "Inter Milan",
+     "teamFull": "Internazionale",
+     "abbr": "INT",
+     "apps": 13,
+     "value": 5
+    },
+    {
+     "id": "356536",
+     "name": "Farès Ghedjemis",
+     "team": "Frosinone",
+     "teamFull": "Frosinone",
+     "abbr": "FRO",
+     "apps": 13,
      "value": 5
     },
     {
@@ -511,7 +529,16 @@
      "team": "AS Roma",
      "teamFull": "AS Roma",
      "abbr": "ROMA",
-     "apps": 12,
+     "apps": 13,
+     "value": 5
+    },
+    {
+     "id": "338266",
+     "name": "Gvidas Gineitis",
+     "team": "Torino",
+     "teamFull": "Torino",
+     "abbr": "TOR",
+     "apps": 14,
      "value": 5
     },
     {
@@ -520,8 +547,8 @@
      "team": "Como",
      "teamFull": "Como",
      "abbr": "COMO",
-     "apps": 12,
-     "value": 4
+     "apps": 14,
+     "value": 5
     },
     {
      "id": "323113",
@@ -529,111 +556,30 @@
      "team": "Lazio",
      "teamFull": "Lazio",
      "abbr": "LAZ",
-     "apps": 12,
-     "value": 4
-    },
-    {
-     "id": "297084",
-     "name": "Yan Couto",
-     "team": "Como",
-     "teamFull": "Como",
-     "abbr": "COMO",
-     "apps": 12,
-     "value": 4
-    },
-    {
-     "id": "360714",
-     "name": "Giorgi Kvernadze",
-     "team": "Frosinone",
-     "teamFull": "Frosinone",
-     "abbr": "FRO",
-     "apps": 13,
-     "value": 4
-    },
-    {
-     "id": "238296",
-     "name": "Romano Schmid",
-     "team": "Frosinone",
-     "teamFull": "Frosinone",
-     "abbr": "FRO",
-     "apps": 13,
-     "value": 4
+     "apps": 14,
+     "value": 5
     }
    ]
   },
   "BL1": {
    "goals": [
     {
-     "id": "170257",
-     "name": "Niclas Füllkrug",
-     "team": "Bremen",
-     "teamFull": "Werder Bremen",
-     "abbr": "SVW",
-     "apps": 11,
-     "value": 11
-    },
-    {
      "id": "212330",
      "name": "Patrik Schick",
      "team": "Leverkusen",
      "teamFull": "Bayer Leverkusen",
      "abbr": "B04",
-     "apps": 11,
-     "value": 10
+     "apps": 12,
+     "value": 13
     },
     {
-     "id": "146804",
-     "name": "Michael Gregoritsch",
-     "team": "Augsburg",
-     "teamFull": "FC Augsburg",
-     "abbr": "FCA",
-     "apps": 10,
-     "value": 7
-    },
-    {
-     "id": "234376",
-     "name": "Phillip Tietz",
-     "team": "Mainz",
-     "teamFull": "Mainz",
-     "abbr": "M05",
-     "apps": 11,
-     "value": 7
-    },
-    {
-     "id": "359793",
-     "name": "Younes Ebnoutalib",
-     "team": "Frankfurt",
-     "teamFull": "Eintracht Frankfurt",
-     "abbr": "SGE",
-     "apps": 11,
-     "value": 7
-    },
-    {
-     "id": "324766",
-     "name": "Rômulo",
-     "team": "RB Leipzig",
-     "teamFull": "RB Leipzig",
-     "abbr": "RBL",
-     "apps": 9,
-     "value": 6
-    },
-    {
-     "id": "286831",
-     "name": "Michael Olise",
-     "team": "Bayern",
-     "teamFull": "Bayern Munich",
-     "abbr": "MUN",
-     "apps": 10,
-     "value": 6
-    },
-    {
-     "id": "281122",
-     "name": "Felix Nmecha",
-     "team": "Dortmund",
-     "teamFull": "Borussia Dortmund",
-     "abbr": "DOR",
-     "apps": 11,
-     "value": 6
+     "id": "170257",
+     "name": "Niclas Füllkrug",
+     "team": "Bremen",
+     "teamFull": "Werder Bremen",
+     "abbr": "SVW",
+     "apps": 13,
+     "value": 11
     },
     {
      "id": "310883",
@@ -641,7 +587,61 @@
      "team": "Freiburg",
      "teamFull": "SC Freiburg",
      "abbr": "SCF",
+     "apps": 13,
+     "value": 8
+    },
+    {
+     "id": "234376",
+     "name": "Phillip Tietz",
+     "team": "Mainz",
+     "teamFull": "Mainz",
+     "abbr": "M05",
+     "apps": 13,
+     "value": 8
+    },
+    {
+     "id": "359793",
+     "name": "Younes Ebnoutalib",
+     "team": "Frankfurt",
+     "teamFull": "Eintracht Frankfurt",
+     "abbr": "SGE",
+     "apps": 13,
+     "value": 8
+    },
+    {
+     "id": "286831",
+     "name": "Michael Olise",
+     "team": "Bayern",
+     "teamFull": "Bayern Munich",
+     "abbr": "MUN",
      "apps": 11,
+     "value": 7
+    },
+    {
+     "id": "146804",
+     "name": "Michael Gregoritsch",
+     "team": "Augsburg",
+     "teamFull": "FC Augsburg",
+     "abbr": "FCA",
+     "apps": 12,
+     "value": 7
+    },
+    {
+     "id": "281122",
+     "name": "Felix Nmecha",
+     "team": "Dortmund",
+     "teamFull": "Borussia Dortmund",
+     "abbr": "DOR",
+     "apps": 13,
+     "value": 7
+    },
+    {
+     "id": "380795",
+     "name": "Said El Mala",
+     "team": "Cologne",
+     "teamFull": "FC Cologne",
+     "abbr": "KOE",
+     "apps": 12,
      "value": 6
     },
     {
@@ -650,7 +650,7 @@
      "team": "Frankfurt",
      "teamFull": "Eintracht Frankfurt",
      "abbr": "SGE",
-     "apps": 11,
+     "apps": 13,
      "value": 6
     }
    ],
@@ -670,7 +670,7 @@
      "team": "RB Leipzig",
      "teamFull": "RB Leipzig",
      "abbr": "RBL",
-     "apps": 11,
+     "apps": 13,
      "value": 7
     },
     {
@@ -679,7 +679,7 @@
      "team": "Bremen",
      "teamFull": "Werder Bremen",
      "abbr": "SVW",
-     "apps": 9,
+     "apps": 11,
      "value": 6
     },
     {
@@ -688,7 +688,7 @@
      "team": "Augsburg",
      "teamFull": "FC Augsburg",
      "abbr": "FCA",
-     "apps": 11,
+     "apps": 13,
      "value": 6
     },
     {
@@ -697,7 +697,7 @@
      "team": "RB Leipzig",
      "teamFull": "RB Leipzig",
      "abbr": "RBL",
-     "apps": 9,
+     "apps": 11,
      "value": 5
     },
     {
@@ -706,16 +706,25 @@
      "team": "Hamburg",
      "teamFull": "Hamburg SV",
      "abbr": "HSV",
-     "apps": 10,
+     "apps": 12,
+     "value": 5
+    },
+    {
+     "id": "219294",
+     "name": "Aleix García",
+     "team": "Leverkusen",
+     "teamFull": "Bayer Leverkusen",
+     "abbr": "B04",
+     "apps": 13,
      "value": 4
     },
     {
-     "id": "346619",
-     "name": "Derry Scherhant",
-     "team": "Freiburg",
-     "teamFull": "SC Freiburg",
-     "abbr": "SCF",
-     "apps": 11,
+     "id": "310692",
+     "name": "Lukas Petkov",
+     "team": "Elversberg",
+     "teamFull": "SV Elversberg",
+     "abbr": "ELV",
+     "apps": 13,
      "value": 4
     },
     {
@@ -724,7 +733,7 @@
      "team": "Leverkusen",
      "teamFull": "Bayer Leverkusen",
      "abbr": "B04",
-     "apps": 11,
+     "apps": 13,
      "value": 4
     },
     {
@@ -733,16 +742,7 @@
      "team": "Mainz",
      "teamFull": "Mainz",
      "abbr": "M05",
-     "apps": 11,
-     "value": 4
-    },
-    {
-     "id": "366911",
-     "name": "Tidiam Gomis",
-     "team": "RB Leipzig",
-     "teamFull": "RB Leipzig",
-     "abbr": "RBL",
-     "apps": 11,
+     "apps": 13,
      "value": 4
     }
    ]
@@ -755,8 +755,17 @@
      "team": "Rennes",
      "teamFull": "Stade Rennais",
      "abbr": "REN",
-     "apps": 9,
-     "value": 9
+     "apps": 11,
+     "value": 12
+    },
+    {
+     "id": "259743",
+     "name": "Amine Gouiri",
+     "team": "Marseille",
+     "teamFull": "Marseille",
+     "abbr": "OLM",
+     "apps": 14,
+     "value": 11
     },
     {
      "id": "311118",
@@ -764,7 +773,7 @@
      "team": "Nice",
      "teamFull": "Nice",
      "abbr": "NICE",
-     "apps": 11,
+     "apps": 13,
      "value": 9
     },
     {
@@ -773,26 +782,8 @@
      "team": "Paris FC",
      "teamFull": "Paris FC",
      "abbr": "PAR",
-     "apps": 11,
+     "apps": 13,
      "value": 9
-    },
-    {
-     "id": "259743",
-     "name": "Amine Gouiri",
-     "team": "Marseille",
-     "teamFull": "Marseille",
-     "abbr": "OLM",
-     "apps": 12,
-     "value": 9
-    },
-    {
-     "id": "308246",
-     "name": "Abdallah Sima",
-     "team": "Lens",
-     "teamFull": "Lens",
-     "abbr": "RCL",
-     "apps": 7,
-     "value": 6
     },
     {
      "id": "282381",
@@ -800,8 +791,8 @@
      "team": "Rennes",
      "teamFull": "Stade Rennais",
      "abbr": "REN",
-     "apps": 10,
-     "value": 6
+     "apps": 12,
+     "value": 7
     },
     {
      "id": "293347",
@@ -809,16 +800,25 @@
      "team": "Auxerre",
      "teamFull": "AJ Auxerre",
      "abbr": "AUX",
-     "apps": 10,
+     "apps": 12,
+     "value": 7
+    },
+    {
+     "id": "265869",
+     "name": "Ferran Torres",
+     "team": "PSG",
+     "teamFull": "Paris Saint-Germain",
+     "abbr": "PSG",
+     "apps": 14,
      "value": 6
     },
     {
-     "id": "306664",
-     "name": "Casper Tengstedt",
-     "team": "Toulouse",
-     "teamFull": "Toulouse",
-     "abbr": "TOU",
-     "apps": 10,
+     "id": "243514",
+     "name": "Josh Maja",
+     "team": "Le Havre AC",
+     "teamFull": "Le Havre AC",
+     "abbr": "HAC",
+     "apps": 14,
      "value": 6
     },
     {
@@ -827,7 +827,7 @@
      "team": "Le Mans",
      "teamFull": "Le Mans",
      "abbr": "MNS",
-     "apps": 12,
+     "apps": 14,
      "value": 6
     },
     {
@@ -836,8 +836,8 @@
      "team": "Brest",
      "teamFull": "Brest",
      "abbr": "BRE",
-     "apps": 12,
-     "value": 5
+     "apps": 14,
+     "value": 6
     }
    ],
    "assists": [
@@ -847,8 +847,8 @@
      "team": "Lens",
      "teamFull": "Lens",
      "abbr": "RCL",
-     "apps": 12,
-     "value": 8
+     "apps": 14,
+     "value": 9
     },
     {
      "id": "271244",
@@ -856,7 +856,7 @@
      "team": "Toulouse",
      "teamFull": "Toulouse",
      "abbr": "TOU",
-     "apps": 12,
+     "apps": 14,
      "value": 6
     },
     {
@@ -865,7 +865,16 @@
      "team": "Paris FC",
      "teamFull": "Paris FC",
      "abbr": "PAR",
-     "apps": 11,
+     "apps": 13,
+     "value": 5
+    },
+    {
+     "id": "372260",
+     "name": "Mahamadou Nagida",
+     "team": "Rennes",
+     "teamFull": "Stade Rennais",
+     "abbr": "REN",
+     "apps": 14,
      "value": 5
     },
     {
@@ -874,25 +883,7 @@
      "team": "Marseille",
      "teamFull": "Marseille",
      "abbr": "OLM",
-     "apps": 12,
-     "value": 4
-    },
-    {
-     "id": "379012",
-     "name": "Gessime Yassine",
-     "team": "Strasbourg",
-     "teamFull": "Strasbourg",
-     "abbr": "STR",
-     "apps": 12,
-     "value": 4
-    },
-    {
-     "id": "232089",
-     "name": "Jonathan Clauss",
-     "team": "Nice",
-     "teamFull": "Nice",
-     "abbr": "NICE",
-     "apps": 12,
+     "apps": 14,
      "value": 4
     },
     {
@@ -901,25 +892,34 @@
      "team": "Lyon",
      "teamFull": "Lyon",
      "abbr": "LYON",
-     "apps": 12,
-     "value": 3
+     "apps": 14,
+     "value": 4
     },
     {
-     "id": "334359",
-     "name": "Pablo Pagis",
-     "team": "Paris FC",
-     "teamFull": "Paris FC",
-     "abbr": "PAR",
-     "apps": 12,
-     "value": 3
+     "id": "379012",
+     "name": "Gessime Yassine",
+     "team": "Strasbourg",
+     "teamFull": "Strasbourg",
+     "abbr": "STR",
+     "apps": 14,
+     "value": 4
     },
     {
-     "id": "268591",
-     "name": "Romain Faivre",
-     "team": "Auxerre",
-     "teamFull": "AJ Auxerre",
-     "abbr": "AUX",
-     "apps": 12,
+     "id": "232089",
+     "name": "Jonathan Clauss",
+     "team": "Nice",
+     "teamFull": "Nice",
+     "abbr": "NICE",
+     "apps": 14,
+     "value": 4
+    },
+    {
+     "id": "196234",
+     "name": "Branco van den Boomen",
+     "team": "Angers",
+     "teamFull": "Angers",
+     "abbr": "ANG",
+     "apps": 14,
      "value": 3
     },
     {
@@ -928,7 +928,7 @@
      "team": "Lyon",
      "teamFull": "Lyon",
      "abbr": "LYON",
-     "apps": 12,
+     "apps": 14,
      "value": 3
     }
    ]

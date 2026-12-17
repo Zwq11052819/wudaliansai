@@ -60,7 +60,12 @@ def player_record(leader, athlete, team):
 
 def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    output = {'source': 'ESPN', 'sourceUrl': 'https://www.espn.com/soccer/', 'asOf': '2026-11-29', 'leagues': {}}
+    output = {
+        'source': 'ESPN',
+        'sourceUrl': 'https://www.espn.com/soccer/',
+        'asOf': dt.date.today().isoformat(),
+        'leagues': {},
+    }
     athlete_cache = {}
     team_cache = {}
 

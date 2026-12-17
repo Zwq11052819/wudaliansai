@@ -158,6 +158,7 @@ PLAYER_PHOTO_ALIASES = {
     'Pio Esposito': 'Francesco Pio Esposito',
     'Albert Grønbaek': 'Albert Grønbæk',
     'Cristian Cásseres Jr.': 'Cristian Cásseres',
+    'Javi Guerra': 'Javier Guerra',
 }
 
 

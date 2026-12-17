@@ -1,6 +1,6 @@
 {
-  "version": "723e30413920b4a8",
-  "builtAt": "2026-12-17T18:11:12+08:00",
+  "version": "680b85fb45e4cda1",
+  "builtAt": "2026-12-17T18:45:58+08:00",
   "asOf": "2026-12-14",
   "squadAsOf": "2026-12-02",
   "matchCount": 1011,
@@ -8,5 +8,5 @@
   "playerCount": 100,
   "squadPlayerCount": 2546,
   "injuryCount": 370,
-  "bytes": 1132129
+  "bytes": 1132314
 }
