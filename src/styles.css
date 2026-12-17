@@ -1935,11 +1935,17 @@ select:disabled {
 
 .player-row {
   display: grid;
-  grid-template-columns: 28px 32px minmax(0, 1fr) auto;
-  gap: 10px;
+  grid-template-columns: 28px 40px minmax(0, 1fr) auto;
+  gap: 11px;
   align-items: center;
-  padding: 9px 5px;
+  padding: 9px 7px;
   border-bottom: 1px solid var(--border);
+  border-radius: 10px;
+  transition: background 0.18s;
+}
+
+.player-row:hover {
+  background: color-mix(in srgb, var(--league) 5%, transparent);
 }
 
 .player-row:last-child {
@@ -1963,23 +1969,67 @@ select:disabled {
 }
 
 .player-avatar {
+  position: relative;
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 50%;
-  background: var(--surface-2);
+  background:
+    radial-gradient(circle at 50% 32%, color-mix(in srgb, var(--league) 16%, var(--surface-3)), var(--surface-2) 72%);
   color: var(--text-2);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 var(--rim);
 }
 
 .player-row.top .player-avatar {
   border-color: color-mix(in srgb, var(--accent) 28%, transparent);
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+.player-avatar.has-photo {
+  border-color: color-mix(in srgb, var(--league) 36%, var(--border-2));
+  background:
+    radial-gradient(circle at 50% 28%, color-mix(in srgb, var(--league) 24%, var(--surface-3)), var(--surface) 76%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 10px 22px -16px color-mix(in srgb, var(--league) 70%, transparent);
+}
+
+.player-row.top .player-avatar.has-photo {
+  border-color: color-mix(in srgb, var(--accent) 42%, transparent);
+  background:
+    radial-gradient(circle at 50% 28%, color-mix(in srgb, var(--accent) 18%, var(--surface-3)), var(--surface) 76%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent),
+    0 12px 24px -16px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.player-avatar img {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.player-row:hover .player-avatar img {
+  transform: scale(1.06);
+}
+
+.player-avatar-fallback {
+  position: relative;
+  z-index: 0;
+  display: grid;
+  place-items: center;
 }
 
 .player-info {

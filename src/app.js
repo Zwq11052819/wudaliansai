@@ -562,10 +562,15 @@
     const unit = type === 'goals' ? '球' : '助攻';
     return rows.map((p, i) => {
       const displayName = p.nameZh || p.name;
+      const photo = p.photo
+        ? `<img src="${U.esc(p.photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`
+        : '';
       return `
       <div class="player-row ${i < 3 ? 'top' : ''}">
         <span class="player-rank">${String(i + 1).padStart(2, '0')}</span>
-        <span class="player-avatar">${U.esc(playerInitials(p.name))}</span>
+        <span class="player-avatar ${p.photo ? 'has-photo' : ''}">
+          ${photo}<span class="player-avatar-fallback">${U.esc(playerInitials(p.name))}</span>
+        </span>
         <span class="player-info">
           <b title="${U.esc(p.name)}">${U.esc(displayName)}</b>
           <em title="${U.esc(p.teamFull || p.team)}">${p.nameZh ? `${U.esc(p.name)} · ` : ''}${U.esc(p.teamZh || p.team)} · ${p.apps} 场</em>
@@ -957,7 +962,7 @@
         <p>欧联来自 <a href="${U.esc(meta.uelSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.uelSource)}</a>，截至 ${U.esc(meta.uelAsOf)}；${U.esc(meta.uelFormat)}。欧联暂未接入球员榜与阵容/伤停。</p>
         <p>欧协联来自 <a href="${U.esc(meta.ueclSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.ueclSource)}</a>，截至 ${U.esc(meta.ueclAsOf)}；${U.esc(meta.ueclFormat)}。欧协联暂未接入球员榜与阵容/伤停。</p>
         <p>主教练来自 FotMob 球队页，截至 ${U.esc(meta.coachAsOf)}；含当前赛季胜平负、场均积分与胜率，共 ${meta.coachCount} 支球队。</p>
-        <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。</p>
+        <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。球员头像来自 FotMob，加载失败时回退为姓名缩写。</p>
         <p>球员中文名由 ${U.esc(meta.nameSource)} 机器音译生成（已译 ${meta.nameTranslatedCount} 个名字），英文原名同时保留；个别冷门姓名可能存在非标准译法。</p>
         <p>阵容与伤停来自 <a href="${U.esc(meta.squadSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.squadSource)}</a>，截至 ${U.esc(meta.squadAsOf)}；共 ${meta.squadTeamCount} 支球队、${meta.squadPlayerCount} 名球员、${meta.injuryCount} 条伤停状态，其中 ${meta.keyInjuryCount} 名关键球员。伤停以数据源标注为准，可能未覆盖全部停赛。</p>
         <p class="fine">2026/27 赛季仍在进行中，数据截至 ${U.esc(meta.asOf)}；各队场次可能因延期或补赛而不同，积分榜为当前排名，会随比赛更新。</p>

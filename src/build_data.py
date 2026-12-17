@@ -8,6 +8,7 @@ import datetime as dt
 import json
 import os
 import sys
+import unicodedata
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -147,6 +148,22 @@ PLAYER_TEAM_ZH = {
     'Nice': '尼斯', 'Paris FC': '巴黎FC', 'Rennes': '雷恩',
     'Strasbourg': '斯特拉斯堡', 'Toulouse': '图卢兹',
 }
+
+# ESPN leaderboard names can differ slightly from FotMob squad names. These
+# aliases keep the player-photo lookup working after a fresh data fetch.
+PLAYER_PHOTO_ALIASES = {
+    'Oliver McBurnie': 'Oli McBurnie',
+    'Pascal Gross': 'Pascal Groß',
+    'Tasos Douvikas': 'Anastasios Douvikas',
+    'Pio Esposito': 'Francesco Pio Esposito',
+    'Albert Grønbaek': 'Albert Grønbæk',
+    'Cristian Cásseres Jr.': 'Cristian Cásseres',
+}
+
+
+def player_name_key(name):
+    text = unicodedata.normalize('NFKD', name or '').encode('ascii', 'ignore').decode().lower()
+    return ' '.join(''.join(ch if ch.isalnum() or ch == ' ' else ' ' for ch in text).split())
 
 # UEFA Champions League 2026/27 league-phase clubs (FotMob names).
 UCL_CN = {
@@ -501,6 +518,12 @@ def main():
                 if coach:
                     team['coach'] = coach
             teams.append(team)
+        photo_lookup = {}
+        for team in teams:
+            for squad_player in (team.get('squad') or {}).get('players') or []:
+                key = player_name_key(squad_player.get('name'))
+                if key and squad_player.get('id') is not None:
+                    photo_lookup.setdefault(key, str(squad_player.get('id')))
         idx = {t['en']: i for i, t in enumerate(teams)}
 
         matches = []
@@ -529,6 +552,11 @@ def main():
                 player['teamZh'] = PLAYER_TEAM_ZH.get(player.get('team', ''), player.get('team', ''))
                 translated = name_map.get(player.get('name') or '')
                 player['nameZh'] = translated.get('zh', '') if isinstance(translated, dict) else ''
+                alias = PLAYER_PHOTO_ALIASES.get(player.get('name'), player.get('name'))
+                photo_id = photo_lookup.get(player_name_key(alias))
+                if photo_id:
+                    player['fotmobId'] = photo_id
+                    player['photo'] = f'https://images.fotmob.com/image_resources/playerimages/{photo_id}.png'
         out_leagues.append({
             'id': lid,
             'name': name,
@@ -766,6 +794,14 @@ def main():
             'playerCount': sum(
                 len((player_data.get('leagues', {}).get(lid) or {}).get(group, []))
                 for lid, *_ in LEAGUES for group in ('goals', 'assists')
+            ),
+            'playerPhotoSource': 'FotMob',
+            'playerPhotoCount': sum(
+                1
+                for league in out_leagues
+                for group in ('goals', 'assists')
+                for player in (league.get('players') or {}).get(group, [])
+                if player.get('photo')
             ),
             'squadSource': squad_data.get('source', 'FotMob'),
             'squadSourceUrl': squad_data.get('sourceUrl', 'https://www.fotmob.com/'),

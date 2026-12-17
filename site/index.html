@@ -1946,11 +1946,17 @@ select:disabled {
 
 .player-row {
   display: grid;
-  grid-template-columns: 28px 32px minmax(0, 1fr) auto;
-  gap: 10px;
+  grid-template-columns: 28px 40px minmax(0, 1fr) auto;
+  gap: 11px;
   align-items: center;
-  padding: 9px 5px;
+  padding: 9px 7px;
   border-bottom: 1px solid var(--border);
+  border-radius: 10px;
+  transition: background 0.18s;
+}
+
+.player-row:hover {
+  background: color-mix(in srgb, var(--league) 5%, transparent);
 }
 
 .player-row:last-child {
@@ -1974,23 +1980,67 @@ select:disabled {
 }
 
 .player-avatar {
+  position: relative;
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 50%;
-  background: var(--surface-2);
+  background:
+    radial-gradient(circle at 50% 32%, color-mix(in srgb, var(--league) 16%, var(--surface-3)), var(--surface-2) 72%);
   color: var(--text-2);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.02em;
+  box-shadow: inset 0 1px 0 var(--rim);
 }
 
 .player-row.top .player-avatar {
   border-color: color-mix(in srgb, var(--accent) 28%, transparent);
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+.player-avatar.has-photo {
+  border-color: color-mix(in srgb, var(--league) 36%, var(--border-2));
+  background:
+    radial-gradient(circle at 50% 28%, color-mix(in srgb, var(--league) 24%, var(--surface-3)), var(--surface) 76%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+    0 10px 22px -16px color-mix(in srgb, var(--league) 70%, transparent);
+}
+
+.player-row.top .player-avatar.has-photo {
+  border-color: color-mix(in srgb, var(--accent) 42%, transparent);
+  background:
+    radial-gradient(circle at 50% 28%, color-mix(in srgb, var(--accent) 18%, var(--surface-3)), var(--surface) 76%);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent),
+    0 12px 24px -16px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.player-avatar img {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.player-row:hover .player-avatar img {
+  transform: scale(1.06);
+}
+
+.player-avatar-fallback {
+  position: relative;
+  z-index: 0;
+  display: grid;
+  place-items: center;
 }
 
 .player-info {
@@ -5056,7 +5106,7 @@ body {
           <div class="player-list" id="assistsList"></div>
         </article>
       </div>
-      <p class="player-note">球员中文名为机器音译，英文原名保留；球队名称已中文化。数据来自 ESPN，仅统计联赛。球员榜与球队积分榜可能因数据源更新节奏存在少量时间差。</p>
+      <p class="player-note">球员中文名为机器音译，英文原名保留；球队名称已中文化。数据来自 ESPN，仅统计联赛。球员头像来自 FotMob，加载失败时自动回退为姓名缩写。球员榜与球队积分榜可能因数据源更新节奏存在少量时间差。</p>
     </section>
 
     <section class="panel" id="panel-matches" role="tabpanel" aria-label="赛果" hidden>
@@ -5125,7 +5175,7 @@ body {
   <div id="modalRoot"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script data-data-version="0836d884b778970c" src="data.js?v=0836d884b778970c"></script>
+    <script data-data-version="723e30413920b4a8" src="data.js?v=723e30413920b4a8"></script>
   <script src="live.js" defer></script>
   <script>
 /* Small shared helpers (no dependencies). */
@@ -6611,10 +6661,15 @@ body {
     const unit = type === 'goals' ? '球' : '助攻';
     return rows.map((p, i) => {
       const displayName = p.nameZh || p.name;
+      const photo = p.photo
+        ? `<img src="${U.esc(p.photo)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`
+        : '';
       return `
       <div class="player-row ${i < 3 ? 'top' : ''}">
         <span class="player-rank">${String(i + 1).padStart(2, '0')}</span>
-        <span class="player-avatar">${U.esc(playerInitials(p.name))}</span>
+        <span class="player-avatar ${p.photo ? 'has-photo' : ''}">
+          ${photo}<span class="player-avatar-fallback">${U.esc(playerInitials(p.name))}</span>
+        </span>
         <span class="player-info">
           <b title="${U.esc(p.name)}">${U.esc(displayName)}</b>
           <em title="${U.esc(p.teamFull || p.team)}">${p.nameZh ? `${U.esc(p.name)} · ` : ''}${U.esc(p.teamZh || p.team)} · ${p.apps} 场</em>
@@ -7006,7 +7061,7 @@ body {
         <p>欧联来自 <a href="${U.esc(meta.uelSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.uelSource)}</a>，截至 ${U.esc(meta.uelAsOf)}；${U.esc(meta.uelFormat)}。欧联暂未接入球员榜与阵容/伤停。</p>
         <p>欧协联来自 <a href="${U.esc(meta.ueclSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.ueclSource)}</a>，截至 ${U.esc(meta.ueclAsOf)}；${U.esc(meta.ueclFormat)}。欧协联暂未接入球员榜与阵容/伤停。</p>
         <p>主教练来自 FotMob 球队页，截至 ${U.esc(meta.coachAsOf)}；含当前赛季胜平负、场均积分与胜率，共 ${meta.coachCount} 支球队。</p>
-        <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。</p>
+        <p>球员榜来自 <a href="${U.esc(meta.playerSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.playerSource)}</a>，截至 ${U.esc(meta.playerAsOf)}，仅统计联赛进球/助攻前 10；球员名为中文音译并保留英文原名，球队名称已中文化。球员头像来自 FotMob，加载失败时回退为姓名缩写。</p>
         <p>球员中文名由 ${U.esc(meta.nameSource)} 机器音译生成（已译 ${meta.nameTranslatedCount} 个名字），英文原名同时保留；个别冷门姓名可能存在非标准译法。</p>
         <p>阵容与伤停来自 <a href="${U.esc(meta.squadSourceUrl)}" target="_blank" rel="noopener noreferrer">${U.esc(meta.squadSource)}</a>，截至 ${U.esc(meta.squadAsOf)}；共 ${meta.squadTeamCount} 支球队、${meta.squadPlayerCount} 名球员、${meta.injuryCount} 条伤停状态，其中 ${meta.keyInjuryCount} 名关键球员。伤停以数据源标注为准，可能未覆盖全部停赛。</p>
         <p class="fine">2026/27 赛季仍在进行中，数据截至 ${U.esc(meta.asOf)}；各队场次可能因延期或补赛而不同，积分榜为当前排名，会随比赛更新。</p>
