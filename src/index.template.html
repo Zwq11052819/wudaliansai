@@ -76,6 +76,7 @@
         <button type="button" class="tab" data-tab="compare" role="tab" aria-selected="false">球队对比</button>
         <button type="button" class="tab" data-tab="players" role="tab" aria-selected="false">球员榜</button>
         <button type="button" class="tab" data-tab="matches" role="tab" aria-selected="false">赛果</button>
+        <button type="button" class="tab" data-tab="fixtures" role="tab" aria-selected="false">未来一周</button>
         <button type="button" class="tab" data-tab="leagues" role="tab" aria-selected="false">联赛对比</button>
       </nav>
       <span class="tabs-hint">2026/27 · 五大联赛 + 欧战</span>
@@ -263,6 +264,20 @@
         </div>
         <div id="matchesList"></div>
       </article>
+    </section>
+
+    <section class="panel" id="panel-fixtures" role="tabpanel" aria-label="未来一周赛程" hidden>
+      <div class="fixtures-head">
+        <div>
+          <span class="modal-kicker">UPCOMING · NEXT 7 DAYS</span>
+          <h2>未来一周赛程</h2>
+          <p>五大联赛 + 欧冠 / 欧联 / 欧协联 · 北京时间 · 赛程每 3 天自动更新</p>
+        </div>
+        <div class="fixtures-meta" id="fixturesMeta"></div>
+      </div>
+      <div class="fixture-filters" id="fixtureFilters" role="group" aria-label="赛事筛选"></div>
+      <div class="fixture-days" id="fixtureDays"></div>
+      <p class="fixture-note" id="fixtureNote"></p>
     </section>
 
     <section class="panel" id="panel-leagues" role="tabpanel" aria-label="联赛对比" hidden>

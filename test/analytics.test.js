@@ -21,6 +21,14 @@ assert(FOOTBALL_DATA.meta.xgMatches >= FOOTBALL_DATA.meta.matchCount - 5, 'xG co
 assert(FOOTBALL_DATA.meta.playerCount === 100, '100 player leaderboard rows');
 assert(FOOTBALL_DATA.meta.playerPhotoSource === 'FotMob', 'player photo source');
 assert(FOOTBALL_DATA.meta.playerPhotoCount >= 95, 'player photo coverage');
+const fixtures = FOOTBALL_DATA.fixtures;
+assert(fixtures && Array.isArray(fixtures.matches), 'fixtures payload');
+assert(fixtures.matches.length >= 30, 'upcoming fixture count');
+assert(fixtures.refreshDays === 3, 'fixture refresh interval');
+assert(fixtures.nextRefresh, 'fixture next refresh date');
+assert(fixtures.matches.every((m) => m.kickoff && m.date && m.time && m.league && m.homeZh && m.awayZh), 'fixture fields');
+assert(fixtures.matches.every((m, i, arr) => i === 0 || Date.parse(arr[i - 1].kickoff) <= Date.parse(m.kickoff)), 'fixtures sorted by kickoff');
+assert(new Set(fixtures.matches.map((m) => m.league)).size >= 4, 'fixtures across leagues');
 assert(FOOTBALL_DATA.meta.squadTeamCount === 96, '96 team squads');
 assert(FOOTBALL_DATA.meta.squadPlayerCount > 2000, 'squad player count');
 assert(FOOTBALL_DATA.meta.injuryCount > 0, 'injury records');

@@ -90,6 +90,9 @@ def build(out_dir, data_path=None):
         'playerCount': meta.get('playerCount', 0),
         'squadPlayerCount': meta.get('squadPlayerCount', 0),
         'injuryCount': meta.get('injuryCount', 0),
+        'fixtureCount': meta.get('fixtureCount', 0),
+        'fixturesFetchedDate': meta.get('fixturesFetchedDate', ''),
+        'fixturesNextRefresh': meta.get('fixturesNextRefresh', ''),
         'bytes': len(data_text.encode('utf-8')),
     }
     (out_dir / 'manifest.json').write_text(

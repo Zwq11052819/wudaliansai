@@ -752,6 +752,16 @@ def main():
             'tableAsOf': uecl_data.get('asOf', ''),
         })
 
+    fixtures_path = os.path.join(RAW_DIR, 'fixtures.json')
+    fixture_data = {
+        'source': 'ESPN',
+        'sourceUrl': 'https://www.espn.com/soccer/',
+        'matches': [],
+    }
+    if os.path.exists(fixtures_path):
+        with open(fixtures_path, encoding='utf-8') as fh:
+            fixture_data = json.load(fh)
+
     as_of = max(all_dates) if all_dates else ''
     bundle = {
         'meta': {
@@ -829,6 +839,15 @@ def main():
             'plRecentSource': pl_recent.get('source', ''),
             'plRecentCount': len(pl_recent.get('matches') or []),
             'plRecentAsOf': pl_recent.get('asOf', ''),
+            'fixturesSource': fixture_data.get('source', 'ESPN'),
+            'fixturesSourceUrl': fixture_data.get('sourceUrl', 'https://www.espn.com/soccer/'),
+            'fixturesAsOf': fixture_data.get('fetchedAt', ''),
+            'fixturesFetchedDate': fixture_data.get('fetchedDate', ''),
+            'fixturesNextRefresh': fixture_data.get('nextRefresh', ''),
+            'fixturesRefreshDays': fixture_data.get('refreshDays', 3),
+            'fixturesDisplayDays': fixture_data.get('displayDays', 7),
+            'fixturesHorizonEnd': fixture_data.get('horizonEnd', ''),
+            'fixtureCount': len(fixture_data.get('matches') or []),
             'notes': [
                 f'2026/27 赛季进行中，数据截至 {as_of}。',
                 '原始数据含比分、xG、射门、角球、犯规、红黄牌等；不含控球率、传球等事件数据。',
@@ -843,10 +862,12 @@ def main():
                 '球员中文名为 MyMemory 机器音译，英文原名保留；个别非标准译名以原文为准。',
                 '主教练数据来自 FotMob 球队页，含当前赛季胜平负/场均积分与国籍；欧冠与五大联赛共用同一教练映射。',
                 '英超 CSV 尚未收录的最新场次由 FotMob 补录（含 xG）；CSV 更新后自动去重，以 CSV 为准。',
+                '未来一周赛程来自 ESPN，按北京时间展示；赛程缓存每 3 天刷新一次（TTL），其余数据仍每日更新。',
                 '数据来源 football-data.co.uk，面向个人使用免费；请勿用于商业产品或自动化数据训练。',
             ],
         },
         'leagues': out_leagues,
+        'fixtures': fixture_data,
     }
 
     os.makedirs(OUT_DIR, exist_ok=True)

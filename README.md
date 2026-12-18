@@ -6,6 +6,8 @@
 
 ![工具预览](preview.png)
 
+![未来一周赛程](preview-fixtures.png)
+
 ![欧冠积分榜](preview-ucl.png)
 
 ![欧联积分榜](preview-uel.png)
@@ -35,6 +37,7 @@
 - **球队详情抽屉**：积分走势、能力百分位、主客场拆分、近 5 场比分、xG 表现、零封/大球/强强对话/赛程强度，以及**伤停名单（标注关键球员）与完整阵容**（按门将/后卫/中场/前锋分组）；新增**主教练**信息（中文译名 + 英文原名、国籍/年龄、当前赛季胜平负、场均积分、胜率）和**伤停影响分析**（缺阵身价占阵容比例、影响等级、关键球员数）。
 - **球员榜**：当前联赛射手榜、助攻榜 Top 10（含出场数、所属球队、球员头像），球员名中文音译并保留英文原名；头像来自 FotMob，加载失败自动回退为姓名缩写。
 - **赛果浏览**：按月份、球队筛选，按日期分组；点击队名查看详情。
+- **未来一周赛程**：新增「未来一周」页签，聚合五大联赛 + 欧冠/欧联/欧协联未来 7 天赛程（北京时间），按日期分组、可按赛事筛选；赛程缓存每 3 天自动刷新。
 - **联赛对比**：五大联赛场均进球、场均 xG、主胜率、平局率、大 2.5 球、积分差等横向对比。
 - **实用细节**：深/浅主题、响应式移动端布局、CSV 导出（含 xG 字段）、键盘可操作、数据口径说明弹窗。
 - **界面 V2**：夜景球场视觉，动态极光与细颗粒背景、联赛色 Hero、玻璃拟态卡片、胶囊导航、KPI 浮起反馈；暗/亮主题与移动端同步适配，静态联赛/球队页也使用同一套视觉系统。
@@ -66,7 +69,8 @@ python -m http.server 8765 --directory site
 零后端方案：GitHub Actions 每天 12:10（北京时间）跑一次 `pipeline.py`，把 `dist/` 部署到 GitHub Pages；前端每 60 秒轮询 `manifest.json`，发现版本变化后提示并刷新。
 
 - 定时：`.github/workflows/update.yml`，`10 4 * * *`（UTC，对应北京时间每日 12:10）
-- 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠 + 欧联）；`--full` 可同时刷新球员/阵容/伤停/中文名
+- 构建：`python live/pipeline.py`（五大联赛赛果 + 欧冠 + 欧联 + 欧协联）；`--full` 可同时刷新球员/阵容/伤停/中文名
+- 未来赛程：`fetch_fixtures.py` 以北京时间为准做 3 天缓存；每日构建只在缓存过期时重新抓取，过期刷新后会把 `fixtures.json` 回写仓库供后续运行复用；页面展示滚动 7 天窗口
 - 发布：GitHub Pages（Actions artifact），失败不覆盖上一版
 - 客户端：`src/live.js`，无 SSE、无 API，保留刷新前的联赛/页签/滚动位置
 - 本地验证：`python live/verify.py`；详细说明见 [live/README.md](live/README.md)
@@ -94,6 +98,7 @@ python -m http.server 8765 --directory site
 - 欧联数据源：[FotMob Europa League](https://www.fotmob.com/leagues/73/overview/europa-league)，2026/27 联赛阶段 36 队 90 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
 - 欧协联数据源：[FotMob Conference League](https://www.fotmob.com/leagues/10216/overview/conference-league)，2026/27 联赛阶段 36 队 72 场已赛果与逐场 xG；公开页面数据，建议仅用于个人分析。
 - 球员榜数据源：[ESPN Soccer](https://www.espn.com/soccer/)，仅嵌入联赛进球/助攻 Top 10；每日随流水线自动刷新，`players.json` 的 asOf 取抓取当日日期。球员名为中文音译并保留英文原名，球队名使用中文。球员头像使用 FotMob 公开 CDN 图片，按 FotMob 球员 ID 关联，加载失败时显示姓名缩写。
+- 未来赛程数据源：[ESPN Soccer](https://www.espn.com/soccer/)，抓取未来 10 天五大联赛与欧冠/欧联/欧协联赛程，前端按滚动 7 天窗口展示；`fixtures.json` 按北京时间计算 3 天缓存，每日流水线仅在缓存过期时刷新赛程。
 - 阵容与伤停数据源：[FotMob](https://www.fotmob.com/)；覆盖 96 支球队的当前赛季阵容（2,546 名球员）、370 条伤停状态（其中 79 条为关键球员）。**关键球员定义为队内身价前 3，或身价 ≥ 3000 万欧元**（FotMob 估值），仅用于伤停重要性提示；伤停以数据源标注为准，可能未覆盖全部停赛。**伤停影响 = 伤停球员身价按状态加权后 ÷ 阵容总身价**；伤停 1、出战存疑 0.5、恢复训练 0.25，**含全部伤停**；≥25% 或关键球员 ≥3 人记为“高”，≥12% 或关键球员 ≥2 人记为“中”。FotMob 为公开页面数据，建议仅用于个人分析，再分发前请核对数据源条款。
 - 主教练数据源：FotMob 球队页，覆盖 111 个唯一球队（五大联赛 96 + 欧冠 36，去重后；欧联部分球队复用）；含姓名、国籍、年龄、当前赛季胜平负/场均积分/胜率；教练中文名为 MyMemory 机器音译，英文原名保留。
 - 球员中文名：MyMemory + 子代理模型机器音译，英文原名保留；个别冷门姓名可能存在非标准译法。
@@ -121,6 +126,7 @@ python -m http.server 8765 --directory site
 ├─ preview-uecl.png                 # 欧协联联赛阶段预览图
 ├─ preview-prediction.png           # 球队对比胜平负预测预览图
 ├─ preview-players.png              # 球员榜预览图
+├─ preview-fixtures.png             # 未来一周赛程预览图
 ├─ preview-squad.png                # 伤停与阵容预览图
 ├─ preview-coach.png                # 主教练数据预览图
 ├─ preview-impact.png               # 伤停影响分析预览图
@@ -145,6 +151,7 @@ python -m http.server 8765 --directory site
 │  ├─ fetch_ucl.py                 # 可选：重新下载欧冠联赛阶段与逐场 xG
 │  ├─ fetch_uel.py                 # 可选：重新下载欧联联赛阶段与逐场 xG
 │  ├─ fetch_uecl.py                # 可选：重新下载欧协联联赛阶段与逐场 xG
+│  ├─ fetch_fixtures.py            # 未来 10 天五大联赛/欧战赛程（3 天缓存）
 │  ├─ fetch_players.py             # 可选：重新下载球员榜
 │  ├─ fetch_squads.py              # 可选：重新下载阵容与伤停
 │  ├─ fetch_coaches.py             # 可选：重新下载主教练数据
@@ -173,6 +180,9 @@ python src/fetch_uel.py
 
 # 可选：重新下载欧协联联赛阶段与逐场 xG（会覆盖 uecl.json）
 python src/fetch_uecl.py
+
+# 未来一周赛程：3 天缓存，过期才重新抓取（会更新 fixtures.json）
+python src/fetch_fixtures.py
 
 # 可选：重新下载球员榜（会覆盖 data/raw/2026-27/players.json）
 python src/fetch_players.py

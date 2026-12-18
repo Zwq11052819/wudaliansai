@@ -4860,6 +4860,381 @@ body {
   }
 }
 
+/* ----------------------------------------------------- upcoming fixtures */
+
+.fixtures-head {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin: 2px 0 16px;
+  padding: clamp(22px, 2.6vw, 30px);
+  border: 1px solid color-mix(in srgb, var(--league) 25%, var(--border));
+  border-radius: 26px;
+  background:
+    radial-gradient(110% 150% at 94% -28%, color-mix(in srgb, var(--league) 28%, transparent), transparent 58%),
+    linear-gradient(145deg, color-mix(in srgb, var(--surface-2) 58%, var(--surface)), var(--surface));
+  box-shadow:
+    0 30px 80px -48px color-mix(in srgb, var(--league) 45%, transparent),
+    inset 0 1px 0 var(--rim);
+}
+
+.fixtures-head::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: -100px;
+  top: -170px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid color-mix(in srgb, var(--league) 28%, transparent);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 46px color-mix(in srgb, var(--league) 6%, transparent),
+    0 0 0 92px color-mix(in srgb, var(--league) 3.5%, transparent);
+  pointer-events: none;
+}
+
+.fixtures-head > * {
+  position: relative;
+  z-index: 1;
+}
+
+.fixtures-head .modal-kicker {
+  color: var(--accent);
+  font-size: 8.5px;
+  letter-spacing: 0.22em;
+}
+
+.fixtures-head h2 {
+  margin: 6px 0 5px;
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 740;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.fixtures-head p {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 10.5px;
+  line-height: 1.65;
+}
+
+.fixtures-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.fixture-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 16px;
+}
+
+.fixture-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+  color: var(--text-2);
+  font-size: 11px;
+  font-weight: 550;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 var(--rim);
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+}
+
+.fixture-filter span {
+  min-width: 18px;
+  padding: 1px 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface-3) 75%, transparent);
+  color: var(--text-3);
+  font-size: 8.5px;
+  line-height: 1.55;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.fixture-filter:hover {
+  color: var(--text);
+  border-color: var(--border-2);
+  background: var(--surface-2);
+}
+
+.fixture-filter.active {
+  color: var(--text);
+  border-color: color-mix(in srgb, var(--league) 42%, transparent);
+  background: color-mix(in srgb, var(--league) 15%, var(--surface-2));
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--league) 16%, transparent),
+    0 10px 22px -18px color-mix(in srgb, var(--league) 70%, transparent);
+}
+
+.fixture-filter.active span {
+  background: color-mix(in srgb, var(--league) 24%, transparent);
+  color: var(--text);
+}
+
+.fixture-filter.empty {
+  opacity: 0.58;
+}
+
+.fixture-filter.empty.active {
+  opacity: 0.9;
+}
+
+.fixture-days {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fixture-day {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--border) 88%, transparent);
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--surface-2) 46%, var(--surface)), var(--surface));
+  box-shadow:
+    0 24px 68px -52px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 var(--rim);
+}
+
+.fixture-day-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 17px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 82%, transparent);
+  background: color-mix(in srgb, var(--surface-2) 46%, transparent);
+}
+
+.fixture-day-head div {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.fixture-day-head b {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.fixture-day-head span {
+  color: var(--text-3);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+}
+
+.fixture-day-head em {
+  color: var(--text-3);
+  font-size: 9px;
+  font-style: normal;
+  letter-spacing: 0.04em;
+}
+
+.fixture-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px;
+}
+
+.fixture-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  border-left: 3px solid var(--c, var(--league));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface-2) 42%, transparent);
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.fixture-item:hover {
+  background: color-mix(in srgb, var(--c, var(--league)) 7%, var(--surface-2));
+  border-color: color-mix(in srgb, var(--c, var(--league)) 34%, var(--border-2));
+  border-left-color: var(--c, var(--league));
+}
+
+.fixture-when {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 52px;
+}
+
+.fixture-when b {
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.fixture-when span {
+  color: var(--c, var(--league));
+  font-size: 8.5px;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.fixture-teams {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.fixture-team {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.fixture-side {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--surface-3) 80%, transparent);
+  color: var(--text-3);
+  font-size: 7.5px;
+  line-height: 1;
+}
+
+.fixture-code {
+  flex: none;
+  min-width: 27px;
+  color: var(--text-3);
+  font-size: 8px;
+  letter-spacing: 0.04em;
+}
+
+.fixture-team b {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.fixture-empty {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  padding: 46px 20px;
+  border: 1px dashed var(--border-2);
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--surface-2) 32%, transparent);
+  text-align: center;
+}
+
+.fixture-empty strong {
+  font-size: 14px;
+}
+
+.fixture-empty span {
+  color: var(--text-3);
+  font-size: 10.5px;
+}
+
+.fixture-note {
+  margin: 14px 0 0;
+  color: var(--text-3);
+  font-size: 9.5px;
+  line-height: 1.7;
+}
+
+.fixture-note a {
+  color: var(--text-2);
+  border-bottom: 1px dotted var(--border-2);
+}
+
+@media (max-width: 980px) {
+  .fixtures-head {
+    align-items: flex-start;
+  }
+
+  .fixtures-meta {
+    justify-content: flex-start;
+  }
+
+  .fixture-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .fixtures-head {
+    padding: 20px 18px;
+    border-radius: 21px;
+  }
+
+  .fixtures-head::before {
+    display: none;
+  }
+
+  .fixtures-head h2 {
+    font-size: 25px;
+  }
+
+  .fixture-filters {
+    gap: 5px;
+  }
+
+  .fixture-filter {
+    padding: 6px 9px;
+    font-size: 10px;
+  }
+
+  .fixture-day {
+    border-radius: 17px;
+  }
+
+  .fixture-day-head {
+    padding: 10px 13px;
+  }
+
+  .fixture-list {
+    gap: 6px;
+    padding: 8px;
+  }
+
+  .fixture-item {
+    gap: 9px;
+    padding: 9px 10px;
+  }
+
+  .fixture-team b {
+    font-size: 11.5px;
+  }
+}
+
   </style>
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://zwq11052819.github.io/wudaliansai/">
@@ -4941,6 +5316,7 @@ body {
         <button type="button" class="tab" data-tab="compare" role="tab" aria-selected="false">球队对比</button>
         <button type="button" class="tab" data-tab="players" role="tab" aria-selected="false">球员榜</button>
         <button type="button" class="tab" data-tab="matches" role="tab" aria-selected="false">赛果</button>
+        <button type="button" class="tab" data-tab="fixtures" role="tab" aria-selected="false">未来一周</button>
         <button type="button" class="tab" data-tab="leagues" role="tab" aria-selected="false">联赛对比</button>
       </nav>
       <span class="tabs-hint">2026/27 · 五大联赛 + 欧战</span>
@@ -5130,6 +5506,20 @@ body {
       </article>
     </section>
 
+    <section class="panel" id="panel-fixtures" role="tabpanel" aria-label="未来一周赛程" hidden>
+      <div class="fixtures-head">
+        <div>
+          <span class="modal-kicker">UPCOMING · NEXT 7 DAYS</span>
+          <h2>未来一周赛程</h2>
+          <p>五大联赛 + 欧冠 / 欧联 / 欧协联 · 北京时间 · 赛程每 3 天自动更新</p>
+        </div>
+        <div class="fixtures-meta" id="fixturesMeta"></div>
+      </div>
+      <div class="fixture-filters" id="fixtureFilters" role="group" aria-label="赛事筛选"></div>
+      <div class="fixture-days" id="fixtureDays"></div>
+      <p class="fixture-note" id="fixtureNote"></p>
+    </section>
+
     <section class="panel" id="panel-leagues" role="tabpanel" aria-label="联赛对比" hidden>
       <div class="leagues-head">
         <span class="modal-kicker">CROSS-LEAGUE</span>
@@ -5175,7 +5565,7 @@ body {
   <div id="modalRoot"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script data-data-version="680b85fb45e4cda1" src="data.js?v=680b85fb45e4cda1"></script>
+    <script data-data-version="0f00aa844169a01f" src="data.js?v=0f00aa844169a01f"></script>
   <script src="live.js" defer></script>
   <script>
 /* Small shared helpers (no dependencies). */
@@ -6123,6 +6513,7 @@ body {
     predictByLeague: {},
     month: 'latest',
     matchTeam: 'all',
+    fixtureLeague: 'all',
     theme: 'dark',
   };
 
@@ -6758,6 +7149,98 @@ body {
     $('#matchesList').innerHTML = html;
   }
 
+  /* ------------------------------------------------------------- fixtures */
+
+  function fixtureDateLabel(date) {
+    const parts = String(date || '').split('-');
+    return parts.length === 3 ? `${Number(parts[1])}月${Number(parts[2])}日` : date;
+  }
+
+  function renderFixtures() {
+    const wrap = $('#fixtureDays');
+    if (!wrap) return;
+    const fixtures = DATA.fixtures || {};
+    const all = (fixtures.matches || []).filter((m) => {
+      const t = Date.parse(m.kickoff);
+      return Number.isFinite(t) && t > Date.now() && t <= Date.now() + 7 * 86400000;
+    });
+    const counts = {};
+    all.forEach((m) => { counts[m.league] = (counts[m.league] || 0) + 1; });
+
+    const filterWrap = $('#fixtureFilters');
+    if (filterWrap) {
+      filterWrap.innerHTML = [['all', '全部', all.length], ...DATA.leagues.map((lg) => [lg.id, lg.name, counts[lg.id] || 0])]
+        .map(([id, name, n]) => `
+          <button type="button" class="fixture-filter ${state.fixtureLeague === id ? 'active' : ''} ${n === 0 && id !== 'all' ? 'empty' : ''}"
+            data-fixture-league="${id}" aria-pressed="${state.fixtureLeague === id}">
+            ${U.esc(name)}<span>${n}</span>
+          </button>`).join('');
+    }
+
+    const metaBox = $('#fixturesMeta');
+    if (metaBox) {
+      const meta = DATA.meta || {};
+      const range = all.length
+        ? `${fixtureDateLabel(all[0].date)} – ${fixtureDateLabel(all[all.length - 1].date)}`
+        : '未来 7 天';
+      metaBox.innerHTML = `
+        <span class="meta-chip"><b>${all.length}</b> 场比赛</span>
+        <span class="meta-chip"><b>${U.dateShort(meta.fixturesFetchedDate)}</b> 更新</span>
+        <span class="meta-chip"><b>${U.dateShort(meta.fixturesNextRefresh)}</b> 下次更新</span>
+        <span class="meta-chip ok"><i class="live-dot"></i><b>${meta.fixturesRefreshDays || 3}</b> 天一次</span>`;
+    }
+
+    const selected = state.fixtureLeague;
+    const visible = selected === 'all' ? all : all.filter((m) => m.league === selected);
+    const zeros = DATA.leagues.filter((lg) => !counts[lg.id]).map((lg) => lg.name);
+    const note = $('#fixtureNote');
+    if (note) {
+      const meta = DATA.meta || {};
+      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
+    }
+
+    if (!visible.length) {
+      const name = selected === 'all' ? '未来一周' : (DATA.leagues.find((lg) => lg.id === selected) || {}).name || selected;
+      wrap.innerHTML = `<div class="fixture-empty"><strong>${U.esc(name)}暂无已抓取赛程</strong><span>赛程每 3 天刷新一次；若已超出数据窗口，请等待下一次更新或查看赛果页。</span></div>`;
+      return;
+    }
+
+    const groups = new Map();
+    visible.forEach((m) => {
+      if (!groups.has(m.date)) groups.set(m.date, []);
+      groups.get(m.date).push(m);
+    });
+
+    wrap.innerHTML = Array.from(groups.entries()).map(([date, matches]) => `
+      <section class="fixture-day">
+        <header class="fixture-day-head">
+          <div><b>${U.esc(fixtureDateLabel(date))}</b><span>${U.esc(matches[0].weekday || '')}</span></div>
+          <em>${matches.length} 场</em>
+        </header>
+        <div class="fixture-list">
+          ${matches.map((m) => `
+            <article class="fixture-item" style="--c:${U.esc(m.leagueColor || '#a78bfa')}">
+              <div class="fixture-when">
+                <b>${U.esc(m.time)}</b>
+                <span>${U.esc(m.leagueName)}</span>
+              </div>
+              <div class="fixture-teams">
+                <div class="fixture-team">
+                  <span class="fixture-side">主</span>
+                  <span class="fixture-code">${U.esc(m.homeCode || '')}</span>
+                  <b>${U.esc(m.homeZh || m.home || '')}</b>
+                </div>
+                <div class="fixture-team">
+                  <span class="fixture-side">客</span>
+                  <span class="fixture-code">${U.esc(m.awayCode || '')}</span>
+                  <b>${U.esc(m.awayZh || m.away || '')}</b>
+                </div>
+              </div>
+            </article>`).join('')}
+        </div>
+      </section>`).join('');
+  }
+
   /* -------------------------------------------------------- league compare */
 
   function renderLeagues(currentAnalysis) {
@@ -7146,6 +7629,7 @@ body {
     if (tab === 'compare') renderCompare(getAnalysis());
     if (tab === 'players') renderPlayers(getAnalysis());
     if (tab === 'matches') renderMatches(getAnalysis());
+    if (tab === 'fixtures') renderFixtures();
     if (tab === 'leagues') renderLeagues(getAnalysis());
     if (tab === 'table') renderTable(getAnalysis());
   }
@@ -7161,6 +7645,7 @@ body {
     renderCompare(analysis);
     renderPlayers(analysis);
     renderMatches(analysis);
+    renderFixtures();
     renderLeagues(analysis);
     switchTab(state.tab);
   }
@@ -7347,6 +7832,13 @@ body {
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home: away, away: home };
       renderPrediction(analysis, analysis.teams.slice(0, 2));
+    });
+
+    $('#fixtureFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-fixture-league]');
+      if (!btn) return;
+      state.fixtureLeague = btn.dataset.fixtureLeague;
+      renderFixtures();
     });
 
     $('#monthSelect').addEventListener('change', (e) => {

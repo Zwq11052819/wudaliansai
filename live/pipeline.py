@@ -47,6 +47,11 @@ def once(skip_fetch, full=False):
                 print(f"警告：{script} 返回 {code}，保留上一版富化数据继续构建")
     steps = []
     if not skip_fetch:
+        # Fixtures use a 3-day cache; the daily pipeline only refreshes them
+        # when the cache is stale, so the upcoming-week board updates every
+        # third calendar day without slowing down the daily results build.
+        if run("src/fetch_fixtures.py") != 0:
+            print("警告：未来赛程下载失败，保留上一版 fixtures.json 继续构建")
         # UCL is best effort too: 90 match pages can be slow/flaky, but domestic
         # results should still publish on the last good ucl.json.
         if run("src/fetch_ucl.py") != 0:

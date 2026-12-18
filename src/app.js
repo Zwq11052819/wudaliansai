@@ -24,6 +24,7 @@
     predictByLeague: {},
     month: 'latest',
     matchTeam: 'all',
+    fixtureLeague: 'all',
     theme: 'dark',
   };
 
@@ -659,6 +660,98 @@
     $('#matchesList').innerHTML = html;
   }
 
+  /* ------------------------------------------------------------- fixtures */
+
+  function fixtureDateLabel(date) {
+    const parts = String(date || '').split('-');
+    return parts.length === 3 ? `${Number(parts[1])}月${Number(parts[2])}日` : date;
+  }
+
+  function renderFixtures() {
+    const wrap = $('#fixtureDays');
+    if (!wrap) return;
+    const fixtures = DATA.fixtures || {};
+    const all = (fixtures.matches || []).filter((m) => {
+      const t = Date.parse(m.kickoff);
+      return Number.isFinite(t) && t > Date.now() && t <= Date.now() + 7 * 86400000;
+    });
+    const counts = {};
+    all.forEach((m) => { counts[m.league] = (counts[m.league] || 0) + 1; });
+
+    const filterWrap = $('#fixtureFilters');
+    if (filterWrap) {
+      filterWrap.innerHTML = [['all', '全部', all.length], ...DATA.leagues.map((lg) => [lg.id, lg.name, counts[lg.id] || 0])]
+        .map(([id, name, n]) => `
+          <button type="button" class="fixture-filter ${state.fixtureLeague === id ? 'active' : ''} ${n === 0 && id !== 'all' ? 'empty' : ''}"
+            data-fixture-league="${id}" aria-pressed="${state.fixtureLeague === id}">
+            ${U.esc(name)}<span>${n}</span>
+          </button>`).join('');
+    }
+
+    const metaBox = $('#fixturesMeta');
+    if (metaBox) {
+      const meta = DATA.meta || {};
+      const range = all.length
+        ? `${fixtureDateLabel(all[0].date)} – ${fixtureDateLabel(all[all.length - 1].date)}`
+        : '未来 7 天';
+      metaBox.innerHTML = `
+        <span class="meta-chip"><b>${all.length}</b> 场比赛</span>
+        <span class="meta-chip"><b>${U.dateShort(meta.fixturesFetchedDate)}</b> 更新</span>
+        <span class="meta-chip"><b>${U.dateShort(meta.fixturesNextRefresh)}</b> 下次更新</span>
+        <span class="meta-chip ok"><i class="live-dot"></i><b>${meta.fixturesRefreshDays || 3}</b> 天一次</span>`;
+    }
+
+    const selected = state.fixtureLeague;
+    const visible = selected === 'all' ? all : all.filter((m) => m.league === selected);
+    const zeros = DATA.leagues.filter((lg) => !counts[lg.id]).map((lg) => lg.name);
+    const note = $('#fixtureNote');
+    if (note) {
+      const meta = DATA.meta || {};
+      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
+    }
+
+    if (!visible.length) {
+      const name = selected === 'all' ? '未来一周' : (DATA.leagues.find((lg) => lg.id === selected) || {}).name || selected;
+      wrap.innerHTML = `<div class="fixture-empty"><strong>${U.esc(name)}暂无已抓取赛程</strong><span>赛程每 3 天刷新一次；若已超出数据窗口，请等待下一次更新或查看赛果页。</span></div>`;
+      return;
+    }
+
+    const groups = new Map();
+    visible.forEach((m) => {
+      if (!groups.has(m.date)) groups.set(m.date, []);
+      groups.get(m.date).push(m);
+    });
+
+    wrap.innerHTML = Array.from(groups.entries()).map(([date, matches]) => `
+      <section class="fixture-day">
+        <header class="fixture-day-head">
+          <div><b>${U.esc(fixtureDateLabel(date))}</b><span>${U.esc(matches[0].weekday || '')}</span></div>
+          <em>${matches.length} 场</em>
+        </header>
+        <div class="fixture-list">
+          ${matches.map((m) => `
+            <article class="fixture-item" style="--c:${U.esc(m.leagueColor || '#a78bfa')}">
+              <div class="fixture-when">
+                <b>${U.esc(m.time)}</b>
+                <span>${U.esc(m.leagueName)}</span>
+              </div>
+              <div class="fixture-teams">
+                <div class="fixture-team">
+                  <span class="fixture-side">主</span>
+                  <span class="fixture-code">${U.esc(m.homeCode || '')}</span>
+                  <b>${U.esc(m.homeZh || m.home || '')}</b>
+                </div>
+                <div class="fixture-team">
+                  <span class="fixture-side">客</span>
+                  <span class="fixture-code">${U.esc(m.awayCode || '')}</span>
+                  <b>${U.esc(m.awayZh || m.away || '')}</b>
+                </div>
+              </div>
+            </article>`).join('')}
+        </div>
+      </section>`).join('');
+  }
+
   /* -------------------------------------------------------- league compare */
 
   function renderLeagues(currentAnalysis) {
@@ -1047,6 +1140,7 @@
     if (tab === 'compare') renderCompare(getAnalysis());
     if (tab === 'players') renderPlayers(getAnalysis());
     if (tab === 'matches') renderMatches(getAnalysis());
+    if (tab === 'fixtures') renderFixtures();
     if (tab === 'leagues') renderLeagues(getAnalysis());
     if (tab === 'table') renderTable(getAnalysis());
   }
@@ -1062,6 +1156,7 @@
     renderCompare(analysis);
     renderPlayers(analysis);
     renderMatches(analysis);
+    renderFixtures();
     renderLeagues(analysis);
     switchTab(state.tab);
   }
@@ -1248,6 +1343,13 @@
       const away = Number($('#predictAway').value);
       state.predictByLeague[analysis.league.id] = { home: away, away: home };
       renderPrediction(analysis, analysis.teams.slice(0, 2));
+    });
+
+    $('#fixtureFilters').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-fixture-league]');
+      if (!btn) return;
+      state.fixtureLeague = btn.dataset.fixtureLeague;
+      renderFixtures();
     });
 
     $('#monthSelect').addEventListener('change', (e) => {

@@ -9,7 +9,8 @@ GitHub Actions (cron 10 4 * * *，北京时间 12:10)
        ├─ src/fetch_pl_recent.py # 英超 CSV 滞后时补最新场次+xG
        ├─ src/fetch_ucl.py       # 欧冠联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
        ├─ src/fetch_uel.py       # 欧联联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
-       ├─ src/fetch_uecl.py      # 欧协联联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
+├─ src/fetch_uecl.py      # 欧协联联赛阶段 + 逐场 xG（最好努力，失败沿用旧数据）
+├─ src/fetch_fixtures.py  # 未来 10 天赛程；3 天缓存，过期才刷新
        ├─ src/build_data.py      # data.js
        ├─ src/build_site.py      # dist/{index.html,data.js,live.js,manifest.json}
        └─ src/build_static.py    # 可抓取静态页/JSON/sitemap/robots/llms.txt
@@ -77,6 +78,7 @@ node live/check_analytics.js dist/data.js dist/index.html
 | [`../src/fetch_ucl.py`](../src/fetch_ucl.py) | 欧冠 36 队/90 场 + 逐场 xG，带缓存 |
 | [`../src/fetch_uel.py`](../src/fetch_uel.py) | 欧联 36 队/90 场 + 逐场 xG，带缓存 |
 | [`../src/fetch_uecl.py`](../src/fetch_uecl.py) | 欧协联 36 队/72 场 + 逐场 xG，带缓存 |
+| [`../src/fetch_fixtures.py`](../src/fetch_fixtures.py) | 五大联赛 + 欧冠/欧联/欧协联未来 10 天赛程；按北京时间 3 天缓存，前端展示滚动 7 天 |
 | [`../src/fetch_coaches.py`](../src/fetch_coaches.py) | 111 个唯一球队的主教练与当前赛季战绩 |
 | [`../src/fetch_coach_names_zh.py`](../src/fetch_coach_names_zh.py) | 教练中文音译 |
 | `serve.py` | 本地静态预览（ETag/304；保留旧 B 档接口便于对比） |
