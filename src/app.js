@@ -29,6 +29,7 @@
   };
 
   const cache = new Map();
+  const fixturePredCache = new Map();
   let lastFocused = null;
   let toastTimer = null;
 
@@ -667,6 +668,53 @@
     return parts.length === 3 ? `${Number(parts[1])}月${Number(parts[2])}日` : date;
   }
 
+  function fixturePrediction(match) {
+    if (fixturePredCache.has(match.id)) return fixturePredCache.get(match.id);
+    let result = null;
+    const league = DATA.leagues.find((lg) => lg.id === match.league);
+    if (league) {
+      const analysis = getAnalysis(league.id);
+      const pick = (code, en, zh) => analysis.teams.find((t) => t.code === code)
+        || analysis.teams.find((t) => t.en === en)
+        || analysis.teams.find((t) => t.name === zh);
+      const home = pick(match.homeCode, match.home, match.homeZh);
+      const away = pick(match.awayCode, match.away, match.awayZh);
+      if (home && away && home.i !== away.i) {
+        result = A.predictMatch(analysis, home.i, away.i);
+      }
+    }
+    fixturePredCache.set(match.id, result);
+    return result;
+  }
+
+  function fixtureForecast(p) {
+    if (!p) {
+      return '<div class="fixture-forecast unavailable"><span>暂无预测数据</span></div>';
+    }
+    const totalTop = (p.totalGroups || []).slice().sort((a, b) => b.p - a.p)[0];
+    const scores = (p.topScores || []).slice(0, 2);
+    return `<div class="fixture-forecast">
+      <div class="fx-block">
+        <span class="fx-label">胜平负</span>
+        <div class="fx-probs">
+          <span class="fx-prob home"><i>主胜</i><b>${Math.round(p.homeWin)}%</b></span>
+          <span class="fx-prob draw"><i>平</i><b>${Math.round(p.draw)}%</b></span>
+          <span class="fx-prob away"><i>客胜</i><b>${Math.round(p.awayWin)}%</b></span>
+        </div>
+      </div>
+      <div class="fx-block">
+        <span class="fx-label">总进球</span>
+        <div class="fx-total"><b>${U.fmt(p.expectedTotal, 1)}</b><span>球</span><em>大 2.5 ${Math.round(p.over25)}%</em></div>
+        <span class="fx-sub">最可能 ${U.esc(totalTop ? totalTop.label : '—')} · 小 2.5 ${Math.round(100 - p.over25)}%</span>
+      </div>
+      <div class="fx-block scores">
+        <span class="fx-label">比分</span>
+        <div class="fx-scores">${scores.map((s) => `<span class="fx-score"><b>${s.home}-${s.away}</b><em>${Math.round(s.p)}%</em></span>`).join('')}</div>
+        <span class="fx-sub">最可能前二比分</span>
+      </div>
+    </div>`;
+  }
+
   function renderFixtures() {
     const wrap = $('#fixtureDays');
     if (!wrap) return;
@@ -707,7 +755,7 @@
     const note = $('#fixtureNote');
     if (note) {
       const meta = DATA.meta || {};
-      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
+      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。胜平负、总进球与比分预测由本站联赛模型生成，仅供分析参考。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
     }
 
     if (!visible.length) {
@@ -731,22 +779,25 @@
         <div class="fixture-list">
           ${matches.map((m) => `
             <article class="fixture-item" style="--c:${U.esc(m.leagueColor || '#a78bfa')}">
-              <div class="fixture-when">
-                <b>${U.esc(m.time)}</b>
-                <span>${U.esc(m.leagueName)}</span>
-              </div>
-              <div class="fixture-teams">
-                <div class="fixture-team">
-                  <span class="fixture-side">主</span>
-                  <span class="fixture-code">${U.esc(m.homeCode || '')}</span>
-                  <b>${U.esc(m.homeZh || m.home || '')}</b>
+              <div class="fixture-top">
+                <div class="fixture-when">
+                  <b>${U.esc(m.time)}</b>
+                  <span>${U.esc(m.leagueName)}</span>
                 </div>
-                <div class="fixture-team">
-                  <span class="fixture-side">客</span>
-                  <span class="fixture-code">${U.esc(m.awayCode || '')}</span>
-                  <b>${U.esc(m.awayZh || m.away || '')}</b>
+                <div class="fixture-teams">
+                  <div class="fixture-team">
+                    <span class="fixture-side">主</span>
+                    <span class="fixture-code">${U.esc(m.homeCode || '')}</span>
+                    <b>${U.esc(m.homeZh || m.home || '')}</b>
+                  </div>
+                  <div class="fixture-team">
+                    <span class="fixture-side">客</span>
+                    <span class="fixture-code">${U.esc(m.awayCode || '')}</span>
+                    <b>${U.esc(m.awayZh || m.away || '')}</b>
+                  </div>
                 </div>
               </div>
+              ${fixtureForecast(fixturePrediction(m))}
             </article>`).join('')}
         </div>
       </section>`).join('');
