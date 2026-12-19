@@ -406,6 +406,7 @@ def main():
     total_matches = 0
     all_dates = []
     missing_xg = 0
+    half_time_matches = 0
     players_path = os.path.join(RAW_DIR, 'players.json')
     player_data = {'leagues': {}}
     if os.path.exists(players_path):
@@ -458,6 +459,8 @@ def main():
             date = parse_date(row['Date'])
             hg = int(row['FTHG'])
             ag = int(row['FTAG'])
+            hthg = int(row['HTHG']) if (row.get('HTHG') or '').strip() else None
+            htag = int(row['HTAG']) if (row.get('HTAG') or '').strip() else None
             hxg = parse_float(row.get('HxG'))
             axg = parse_float(row.get('AxG'))
             if hxg is None or axg is None:
@@ -468,6 +471,8 @@ def main():
                 'away': away_en,
                 'hg': hg,
                 'ag': ag,
+                'hthg': hthg,
+                'htag': htag,
                 'hxg': hxg,
                 'axg': axg,
             })
@@ -494,6 +499,8 @@ def main():
                         'away': m['away'],
                         'hg': m['hg'],
                         'ag': m['ag'],
+                        'hthg': None,
+                        'htag': None,
                         'hxg': m.get('hxg'),
                         'axg': m.get('axg'),
                     })
@@ -537,7 +544,11 @@ def main():
                 r['ag'],
                 r['hxg'],
                 r['axg'],
+                r.get('hthg'),
+                r.get('htag'),
             ])
+            if r.get('hthg') is not None and r.get('htag') is not None:
+                half_time_matches += 1
 
         counts = {i: 0 for i in range(len(teams))}
         for _, h, a, *_ in matches:
@@ -778,6 +789,7 @@ def main():
             'matchCount': total_matches,
             'resultCount': total_matches,
             'xgMatches': total_matches - missing_xg,
+            'halfTimeMatchCount': half_time_matches,
             'uclSource': ucl_data.get('source', 'FotMob'),
             'uclSourceUrl': ucl_data.get('sourceUrl', 'https://www.fotmob.com/leagues/42/overview/champions-league'),
             'uclAsOf': ucl_data.get('asOf', ''),
@@ -863,6 +875,7 @@ def main():
                 '主教练数据来自 FotMob 球队页，含当前赛季胜平负/场均积分与国籍；欧冠与五大联赛共用同一教练映射。',
                 '英超 CSV 尚未收录的最新场次由 FotMob 补录（含 xG）；CSV 更新后自动去重，以 CSV 为准。',
                 '未来一周赛程来自 ESPN，按北京时间展示；赛程缓存每 3 天刷新一次（TTL），其余数据仍每日更新。',
+                '半全场预测仅适用于五大联赛：原始 CSV 含半场比分与半场结果（705 场），欧战暂无半场历史数据；模型按各联赛半场进球占比拆分全场 λ。',
                 '数据来源 football-data.co.uk，面向个人使用免费；请勿用于商业产品或自动化数据训练。',
             ],
         },

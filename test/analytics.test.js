@@ -21,6 +21,15 @@ assert(FOOTBALL_DATA.meta.xgMatches >= FOOTBALL_DATA.meta.matchCount - 5, 'xG co
 assert(FOOTBALL_DATA.meta.playerCount === 100, '100 player leaderboard rows');
 assert(FOOTBALL_DATA.meta.playerPhotoSource === 'FotMob', 'player photo source');
 assert(FOOTBALL_DATA.meta.playerPhotoCount >= 95, 'player photo coverage');
+assert(FOOTBALL_DATA.meta.halfTimeMatchCount === 705, 'half-time score coverage');
+for (const lid of ['PL', 'PD', 'SA', 'BL1', 'FL1']) {
+  const league = FOOTBALL_DATA.leagues.find((l) => l.id === lid);
+  assert(league.matches.every((m) => m.length >= 9 && Number.isFinite(m[7]) && Number.isFinite(m[8])), lid + ' half-time scores');
+}
+for (const lid of ['UCL', 'UEL', 'UECL']) {
+  const league = FOOTBALL_DATA.leagues.find((l) => l.id === lid);
+  assert(league.matches.every((m) => m.length === 7), lid + ' has no half-time scores');
+}
 const fixtures = FOOTBALL_DATA.fixtures;
 assert(fixtures && Array.isArray(fixtures.matches), 'fixtures payload');
 assert(fixtures.matches.length >= 30, 'upcoming fixture count');
@@ -153,7 +162,14 @@ assert(model.topScores.every((s, i, arr) => i === 0 || arr[i - 1].p >= s.p), 'sc
 assert(Math.abs(model.expectedTotal - (model.lambdaHome + model.lambdaAway)) < 0.001, 'expected total goals');
 assert(Math.abs(model.over25 - model.totalGroups.slice(3).reduce((sum, g) => sum + g.p, 0)) < 0.001, 'over 2.5 matches total distribution');
 assert(model.btts > 0 && model.btts < 100, 'both-teams-to-score probability');
+assert(model.htft && model.htft.grid.length === 3, 'half-time/full-time matrix');
+assert(model.htft.grid.every((row) => row.length === 3), 'nine HT/FT cells');
+assert(model.htft.grid.flat().every((c) => c.p > 0 && c.label.length === 2), 'HT/FT labels and probabilities');
+assert(Math.abs(model.htft.grid.flat().reduce((sum, c) => sum + c.p, 0) - 100) < 0.001, 'HT/FT sums to 100');
+assert(model.htft.top.length === 9 && model.htft.top[0].p >= model.htft.top[8].p, 'HT/FT sorted outcomes');
+assert(pl.summary.hasHalfTime && pl.summary.halfTimeMatches === pl.matches.length, 'league half-time aggregation');
 const uclModel = Analytics.predictMatch(ua, 0, 1);
 assert(Math.abs(uclModel.homeWin + uclModel.draw + uclModel.awayWin - 100) < 0.001, 'UCL prediction sums to 100');
+assert(uclModel.htft === null, 'UCL has no half-time prediction');
 
 console.log('\nAll analytics assertions passed.');

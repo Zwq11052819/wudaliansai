@@ -4766,6 +4766,101 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.pred-extra-htft {
+  grid-column: 1 / -1;
+}
+
+.htft-wrap {
+  display: grid;
+  grid-template-columns: 78px repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  align-items: stretch;
+}
+
+.htft-axis,
+.htft-col-head,
+.htft-row-label {
+  color: var(--text-3);
+  font-size: 8.5px;
+  line-height: 1.2;
+}
+
+.htft-axis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 20px;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.htft-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 20px;
+  padding-bottom: 3px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.htft-row-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 2px;
+  white-space: nowrap;
+}
+
+.htft-cell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid color-mix(in srgb, var(--border) 86%, transparent);
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--surface-2) 48%, transparent);
+  transition: border-color 0.18s, background 0.18s;
+}
+
+.htft-cell b {
+  color: var(--text-2);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.htft-cell strong {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.htft-cell.top {
+  border-color: color-mix(in srgb, var(--accent) 46%, transparent);
+  background: color-mix(in srgb, var(--accent) 11%, var(--surface-2));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.htft-cell.top b,
+.htft-cell.top strong {
+  color: var(--accent);
+}
+
+.htft-empty {
+  padding: 22px 16px;
+  border: 1px dashed var(--border-2);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface-2) 32%, transparent);
+  color: var(--text-3);
+  font-size: 10px;
+  line-height: 1.65;
+  text-align: center;
+}
+
 .pred-score-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -5299,6 +5394,52 @@ body {
   font-style: normal;
 }
 
+.fx-block.htft {
+  grid-column: 1 / -1;
+}
+
+.fx-htft {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.fx-htft-cell {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3px;
+  min-width: 0;
+  padding: 4px 6px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--surface-2) 48%, transparent);
+  line-height: 1;
+}
+
+.fx-htft-cell b {
+  color: var(--text-2);
+  font-size: 9px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fx-htft-cell em {
+  color: var(--text-3);
+  font-size: 9px;
+  font-style: normal;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.fx-htft-cell.top {
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+}
+
+.fx-htft-cell.top b,
+.fx-htft-cell.top em {
+  color: var(--accent);
+}
+
 .fixture-empty {
   display: flex;
   align-items: center;
@@ -5397,6 +5538,24 @@ body {
 
   .fx-block.scores {
     grid-column: 1 / -1;
+  }
+
+  .htft-wrap {
+    grid-template-columns: 58px repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .htft-cell {
+    gap: 3px;
+    padding: 7px 6px;
+  }
+
+  .htft-cell b {
+    font-size: 9px;
+  }
+
+  .htft-cell strong {
+    font-size: 11px;
   }
 
   .fixture-team b {
@@ -5536,6 +5695,17 @@ body {
               <span class="pred-extra-badge" id="predictBtts">双方进球 —</span>
             </header>
             <div class="pred-score-list" id="predictScores"></div>
+          </section>
+          <section class="pred-extra pred-extra-htft" aria-label="半全场胜平负预测">
+            <header class="pred-extra-head">
+              <div>
+                <h4>半全场胜平负</h4>
+                <p>半场结果 × 全场结果 · 9 种组合</p>
+              </div>
+              <span class="pred-extra-badge" id="predictHtftTop">—</span>
+            </header>
+            <div class="htft-matrix" id="predictHtft"></div>
+            <div class="pred-extra-foot" id="predictHtftFoot"></div>
           </section>
         </div>
       </section>
@@ -5734,7 +5904,7 @@ body {
   <div id="modalRoot"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script data-data-version="0f00aa844169a01f" src="data.js?v=0f00aa844169a01f"></script>
+    <script data-data-version="cc92afd437c8c087" src="data.js?v=cc92afd437c8c087"></script>
   <script src="live.js" defer></script>
   <script>
 /* Small shared helpers (no dependencies). */
@@ -5881,12 +6051,13 @@ body {
 
     const played = [];
 
-    for (const [date, hi, ai, hg, ag, hxg, axg] of league.matches) {
+    for (const [date, hi, ai, hg, ag, hxg, axg, hthg, htag] of league.matches) {
       if (!isNum(hg) || !isNum(ag)) continue;
       const H = teams[hi];
       const A = teams[ai];
       const hasXg = isNum(hxg) && isNum(axg);
-      played.push({ date, h: hi, a: ai, hg, ag, hxg, axg });
+      const hasHt = isNum(hthg) && isNum(htag);
+      played.push({ date, h: hi, a: ai, hg, ag, hxg, axg, hthg: hasHt ? hthg : null, htag: hasHt ? htag : null });
 
       H.p += 1; A.p += 1;
       H.gf += hg; H.ga += ag;
@@ -5920,10 +6091,12 @@ body {
 
       H.matches.push({
         opp: ai, venue: 'H', gf: hg, ga: ag, xg: hxg, xga: axg,
+        hthg: hasHt ? hthg : null, htag: hasHt ? htag : null,
         res: hg > ag ? 'W' : hg < ag ? 'L' : 'D', date,
       });
       A.matches.push({
         opp: hi, venue: 'A', gf: ag, ga: hg, xg: axg, xga: hxg,
+        hthg: hasHt ? htag : null, htag: hasHt ? hthg : null,
         res: ag > hg ? 'W' : ag < hg ? 'L' : 'D', date,
       });
     }
@@ -6042,6 +6215,11 @@ body {
     let btts = 0;
     let totalXg = 0;
     let xgMatches = 0;
+    let homeGoals = 0;
+    let awayGoals = 0;
+    let htMatches = 0;
+    let htHomeGoals = 0;
+    let htAwayGoals = 0;
     let biggestWin = null;
     let highestScoring = null;
     let latestDate = '';
@@ -6049,6 +6227,13 @@ body {
 
     for (const m of played) {
       goals += m.hg + m.ag;
+      homeGoals += m.hg;
+      awayGoals += m.ag;
+      if (isNum(m.hthg) && isNum(m.htag)) {
+        htMatches += 1;
+        htHomeGoals += m.hthg;
+        htAwayGoals += m.htag;
+      }
       if (m.hg > m.ag) homeWins += 1;
       else if (m.hg < m.ag) awayWins += 1;
       else draws += 1;
@@ -6105,6 +6290,11 @@ body {
       awayGoalAvg: totalMatches ? played.reduce((s, m) => s + m.ag, 0) / totalMatches : 0,
       over25,
       over25Rate: totalMatches ? over25 / totalMatches : 0,
+      halfTimeMatches: htMatches,
+      hasHalfTime: htMatches > 0,
+      htGoalShare: htMatches && goals ? (htHomeGoals + htAwayGoals) / goals : 0,
+      htHomeShare: htMatches && homeGoals ? htHomeGoals / homeGoals : 0,
+      htAwayShare: htMatches && awayGoals ? htAwayGoals / awayGoals : 0,
       btts,
       bttsRate: totalMatches ? btts / totalMatches : 0,
       cleanSheets,
@@ -6154,6 +6344,74 @@ body {
   }
 
   /** Poisson goal model for a hypothetical home/away match. */
+  // Half-time/full-time matrix: split the full-match Poisson rates into two
+  // independent halves. The first-half share is league-specific and computed
+  // from the five domestic leagues' HT goals (home and away separately).
+  function buildHtft(summary, lambdaHome, lambdaAway) {
+    if (!summary || !summary.hasHalfTime) return null;
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    const shareHome = clamp(summary.htHomeShare || summary.htGoalShare || 0.4375, 0.3, 0.6);
+    const shareAway = clamp(summary.htAwayShare || summary.htGoalShare || 0.4375, 0.3, 0.6);
+    const lh1 = lambdaHome * shareHome;
+    const la1 = lambdaAway * shareAway;
+    const lh2 = Math.max(0, lambdaHome - lh1);
+    const la2 = Math.max(0, lambdaAway - la1);
+    const MAX_HALF = 8;
+
+    const poisson = (k, lambda) => {
+      let p = Math.exp(-lambda);
+      for (let i = 1; i <= k; i += 1) p *= lambda / i;
+      return p;
+    };
+    const first = [];
+    const second = [];
+    for (let i = 0; i <= MAX_HALF; i += 1) {
+      first.push([]);
+      second.push([]);
+      for (let j = 0; j <= MAX_HALF; j += 1) {
+        first[i].push(poisson(i, lh1) * poisson(j, la1));
+        second[i].push(poisson(i, lh2) * poisson(j, la2));
+      }
+    }
+
+    const cells = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+    const result = (h, a) => (h > a ? 0 : h === a ? 1 : 2);
+    for (let i = 0; i <= MAX_HALF; i += 1) {
+      for (let j = 0; j <= MAX_HALF; j += 1) {
+        const p1 = first[i][j];
+        if (p1 < 1e-10) continue;
+        const ht = result(i, j);
+        for (let k = 0; k <= MAX_HALF; k += 1) {
+          for (let l = 0; l <= MAX_HALF; l += 1) {
+            const p2 = second[k][l];
+            if (p2 < 1e-10) continue;
+            cells[ht][result(i + k, j + l)] += p1 * p2;
+          }
+        }
+      }
+    }
+    const total = cells.reduce((sum, row) => sum + row.reduce((s, v) => s + v, 0), 0) || 1;
+    const labels = [['胜胜', '胜平', '胜负'], ['平胜', '平平', '平负'], ['负胜', '负平', '负负']];
+    const keys = [['HH', 'HD', 'HA'], ['DH', 'DD', 'DA'], ['AH', 'AD', 'AA']];
+    const grid = cells.map((row, i) => row.map((p, j) => ({
+      key: keys[i][j],
+      label: labels[i][j],
+      p: (p / total) * 100,
+    })));
+    const top = grid.reduce((all, row) => all.concat(row), []).sort((a, b) => b.p - a.p);
+    return {
+      grid,
+      top,
+      shareHome,
+      shareAway,
+      lambdaHomeHT: lh1,
+      lambdaAwayHT: la1,
+      lambdaHome2H: lh2,
+      lambdaAway2H: la2,
+      model: '半场/全场进球拆分 · 联赛半场占比',
+    };
+  }
+
   function predictMatch(analysis, homeIdx, awayIdx) {
     const home = analysis.byIndex[homeIdx];
     const away = analysis.byIndex[awayIdx];
@@ -6243,6 +6501,7 @@ body {
       .map((s) => ({ home: s.home, away: s.away, p: pct(s.p) }));
     const over25 = pct(totalDist.slice(3).reduce((sum, v) => sum + v, 0));
     const btts = pct(scorelines.filter((s) => s.home > 0 && s.away > 0).reduce((sum, s) => sum + s.p, 0));
+    const htft = buildHtft(summary, lambdaHome, lambdaAway);
     return {
       homeWin: (pHome / total) * 100,
       draw: (pDraw / total) * 100,
@@ -6260,6 +6519,7 @@ body {
       injury: { home: homeInjury, away: awayInjury },
       baseLambdaHome,
       baseLambdaAway,
+      htft,
       model: 'Poisson · xG/进球 65/35 · 向联赛均值收缩 · 伤停修正',
     };
   }
@@ -7046,6 +7306,23 @@ body {
     return { home, away };
   }
 
+  function renderHtftMatrix(htft) {
+    if (!htft) {
+      return '<div class="htft-empty">半全场预测仅支持五大联赛。欧冠 / 欧联 / 欧协联暂未采集半场历史数据。</div>';
+    }
+    const topKey = htft.top && htft.top[0] ? htft.top[0].key : '';
+    const colLabels = ['全场主胜', '全场平', '全场客胜'];
+    const rowLabels = ['半场主胜', '半场平', '半场客胜'];
+    return `<div class="htft-wrap" role="table" aria-label="半全场胜平负概率">
+      <span class="htft-axis">半场 \\ 全场</span>
+      ${colLabels.map((label) => `<span class="htft-col-head">${label}</span>`).join('')}
+      ${htft.grid.map((row, i) => `
+        <span class="htft-row-label">${rowLabels[i]}</span>
+        ${row.map((c) => `<span class="htft-cell ${c.key === topKey ? 'top' : ''}" role="cell" aria-label="${c.label} ${Math.round(c.p)}%"><b>${c.label}</b><strong>${Math.round(c.p)}%</strong></span>`).join('')}
+      `).join('')}
+    </div>`;
+  }
+
   function renderPrediction(analysis, teams) {
     const homeSelect = $('#predictHome');
     const awaySelect = $('#predictAway');
@@ -7112,6 +7389,21 @@ body {
           <b>${s.home} <i>-</i> ${s.away}</b>
           <em>${round(s.p)}</em>
         </div>`).join('');
+    }
+
+    const htftBox = $('#predictHtft');
+    if (htftBox) {
+      const htft = p.htft;
+      const htftBadge = $('#predictHtftTop');
+      const htftFoot = $('#predictHtftFoot');
+      htftBox.innerHTML = renderHtftMatrix(htft);
+      if (htft) {
+        if (htftBadge) htftBadge.textContent = `最可能 ${htft.top[0].label} ${round(htft.top[0].p)}`;
+        if (htftFoot) htftFoot.textContent = `半场主队进球占比 ${U.fmt(htft.shareHome * 100, 1)}% · 客队 ${U.fmt(htft.shareAway * 100, 1)}%；基于半场/全场进球拆分模型，仅五大联赛提供`;
+      } else {
+        if (htftBadge) htftBadge.textContent = '仅五大联赛';
+        if (htftFoot) htftFoot.textContent = '欧冠 / 欧联 / 欧协联暂无半场历史数据，暂不提供半全场预测';
+      }
     }
   }
 
@@ -7370,6 +7662,10 @@ body {
         <div class="fx-scores">${scores.map((s) => `<span class="fx-score"><b>${s.home}-${s.away}</b><em>${Math.round(s.p)}%</em></span>`).join('')}</div>
         <span class="fx-sub">最可能前二比分</span>
       </div>
+      ${p.htft ? `<div class="fx-block htft">
+        <span class="fx-label">半全场</span>
+        <div class="fx-htft">${p.htft.grid.reduce((all, row) => all.concat(row), []).map((c) => `<span class="fx-htft-cell ${c.key === p.htft.top[0].key ? 'top' : ''}"><b>${c.label}</b><em>${Math.round(c.p)}%</em></span>`).join('')}</div>
+      </div>` : '<div class="fx-block htft"><span class="fx-label">半全场</span><span class="fx-sub">仅五大联赛提供</span></div>'}
     </div>`;
   }
 
@@ -7413,7 +7709,7 @@ body {
     const note = $('#fixtureNote');
     if (note) {
       const meta = DATA.meta || {};
-      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。胜平负、总进球与比分预测由本站联赛模型生成，仅供分析参考。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
+      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。胜平负、总进球、比分与半全场预测由本站联赛模型生成，仅供分析参考；半全场仅五大联赛提供。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
     }
 
     if (!visible.length) {

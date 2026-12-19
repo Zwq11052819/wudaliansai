@@ -388,6 +388,23 @@
     return { home, away };
   }
 
+  function renderHtftMatrix(htft) {
+    if (!htft) {
+      return '<div class="htft-empty">半全场预测仅支持五大联赛。欧冠 / 欧联 / 欧协联暂未采集半场历史数据。</div>';
+    }
+    const topKey = htft.top && htft.top[0] ? htft.top[0].key : '';
+    const colLabels = ['全场主胜', '全场平', '全场客胜'];
+    const rowLabels = ['半场主胜', '半场平', '半场客胜'];
+    return `<div class="htft-wrap" role="table" aria-label="半全场胜平负概率">
+      <span class="htft-axis">半场 \\ 全场</span>
+      ${colLabels.map((label) => `<span class="htft-col-head">${label}</span>`).join('')}
+      ${htft.grid.map((row, i) => `
+        <span class="htft-row-label">${rowLabels[i]}</span>
+        ${row.map((c) => `<span class="htft-cell ${c.key === topKey ? 'top' : ''}" role="cell" aria-label="${c.label} ${Math.round(c.p)}%"><b>${c.label}</b><strong>${Math.round(c.p)}%</strong></span>`).join('')}
+      `).join('')}
+    </div>`;
+  }
+
   function renderPrediction(analysis, teams) {
     const homeSelect = $('#predictHome');
     const awaySelect = $('#predictAway');
@@ -454,6 +471,21 @@
           <b>${s.home} <i>-</i> ${s.away}</b>
           <em>${round(s.p)}</em>
         </div>`).join('');
+    }
+
+    const htftBox = $('#predictHtft');
+    if (htftBox) {
+      const htft = p.htft;
+      const htftBadge = $('#predictHtftTop');
+      const htftFoot = $('#predictHtftFoot');
+      htftBox.innerHTML = renderHtftMatrix(htft);
+      if (htft) {
+        if (htftBadge) htftBadge.textContent = `最可能 ${htft.top[0].label} ${round(htft.top[0].p)}`;
+        if (htftFoot) htftFoot.textContent = `半场主队进球占比 ${U.fmt(htft.shareHome * 100, 1)}% · 客队 ${U.fmt(htft.shareAway * 100, 1)}%；基于半场/全场进球拆分模型，仅五大联赛提供`;
+      } else {
+        if (htftBadge) htftBadge.textContent = '仅五大联赛';
+        if (htftFoot) htftFoot.textContent = '欧冠 / 欧联 / 欧协联暂无半场历史数据，暂不提供半全场预测';
+      }
     }
   }
 
@@ -712,6 +744,10 @@
         <div class="fx-scores">${scores.map((s) => `<span class="fx-score"><b>${s.home}-${s.away}</b><em>${Math.round(s.p)}%</em></span>`).join('')}</div>
         <span class="fx-sub">最可能前二比分</span>
       </div>
+      ${p.htft ? `<div class="fx-block htft">
+        <span class="fx-label">半全场</span>
+        <div class="fx-htft">${p.htft.grid.reduce((all, row) => all.concat(row), []).map((c) => `<span class="fx-htft-cell ${c.key === p.htft.top[0].key ? 'top' : ''}"><b>${c.label}</b><em>${Math.round(c.p)}%</em></span>`).join('')}</div>
+      </div>` : '<div class="fx-block htft"><span class="fx-label">半全场</span><span class="fx-sub">仅五大联赛提供</span></div>'}
     </div>`;
   }
 
@@ -755,7 +791,7 @@
     const note = $('#fixtureNote');
     if (note) {
       const meta = DATA.meta || {};
-      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。胜平负、总进球与比分预测由本站联赛模型生成，仅供分析参考。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
+      note.innerHTML = `赛程来自 <a href="${U.esc(fixtures.sourceUrl || 'https://www.espn.com/soccer/')}" target="_blank" rel="noopener noreferrer">${U.esc(fixtures.source || 'ESPN')}</a>，按北京时间展示；更新于 ${U.esc(meta.fixturesFetchedDate || '—')}，每 ${meta.fixturesRefreshDays || 3} 天更新一次（下次 ${U.esc(meta.fixturesNextRefresh || '—')}）。胜平负、总进球、比分与半全场预测由本站联赛模型生成，仅供分析参考；半全场仅五大联赛提供。${zeros.length ? `当前 7 天暂无赛事：${zeros.join('、')}。` : ''}`;
     }
 
     if (!visible.length) {

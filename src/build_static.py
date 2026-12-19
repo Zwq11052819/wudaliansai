@@ -66,7 +66,7 @@ def compute(league):
         })
     played = []
     for match in league['matches']:
-        date, hi, ai, hg, ag, hxg, axg = match
+        date, hi, ai, hg, ag, hxg, axg, *_ = match
         if hg is None or ag is None:
             continue
         h, a = teams[hi], teams[ai]

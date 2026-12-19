@@ -92,12 +92,13 @@
 
     const played = [];
 
-    for (const [date, hi, ai, hg, ag, hxg, axg] of league.matches) {
+    for (const [date, hi, ai, hg, ag, hxg, axg, hthg, htag] of league.matches) {
       if (!isNum(hg) || !isNum(ag)) continue;
       const H = teams[hi];
       const A = teams[ai];
       const hasXg = isNum(hxg) && isNum(axg);
-      played.push({ date, h: hi, a: ai, hg, ag, hxg, axg });
+      const hasHt = isNum(hthg) && isNum(htag);
+      played.push({ date, h: hi, a: ai, hg, ag, hxg, axg, hthg: hasHt ? hthg : null, htag: hasHt ? htag : null });
 
       H.p += 1; A.p += 1;
       H.gf += hg; H.ga += ag;
@@ -131,10 +132,12 @@
 
       H.matches.push({
         opp: ai, venue: 'H', gf: hg, ga: ag, xg: hxg, xga: axg,
+        hthg: hasHt ? hthg : null, htag: hasHt ? htag : null,
         res: hg > ag ? 'W' : hg < ag ? 'L' : 'D', date,
       });
       A.matches.push({
         opp: hi, venue: 'A', gf: ag, ga: hg, xg: axg, xga: hxg,
+        hthg: hasHt ? htag : null, htag: hasHt ? hthg : null,
         res: ag > hg ? 'W' : ag < hg ? 'L' : 'D', date,
       });
     }
@@ -253,6 +256,11 @@
     let btts = 0;
     let totalXg = 0;
     let xgMatches = 0;
+    let homeGoals = 0;
+    let awayGoals = 0;
+    let htMatches = 0;
+    let htHomeGoals = 0;
+    let htAwayGoals = 0;
     let biggestWin = null;
     let highestScoring = null;
     let latestDate = '';
@@ -260,6 +268,13 @@
 
     for (const m of played) {
       goals += m.hg + m.ag;
+      homeGoals += m.hg;
+      awayGoals += m.ag;
+      if (isNum(m.hthg) && isNum(m.htag)) {
+        htMatches += 1;
+        htHomeGoals += m.hthg;
+        htAwayGoals += m.htag;
+      }
       if (m.hg > m.ag) homeWins += 1;
       else if (m.hg < m.ag) awayWins += 1;
       else draws += 1;
@@ -316,6 +331,11 @@
       awayGoalAvg: totalMatches ? played.reduce((s, m) => s + m.ag, 0) / totalMatches : 0,
       over25,
       over25Rate: totalMatches ? over25 / totalMatches : 0,
+      halfTimeMatches: htMatches,
+      hasHalfTime: htMatches > 0,
+      htGoalShare: htMatches && goals ? (htHomeGoals + htAwayGoals) / goals : 0,
+      htHomeShare: htMatches && homeGoals ? htHomeGoals / homeGoals : 0,
+      htAwayShare: htMatches && awayGoals ? htAwayGoals / awayGoals : 0,
       btts,
       bttsRate: totalMatches ? btts / totalMatches : 0,
       cleanSheets,
@@ -365,6 +385,74 @@
   }
 
   /** Poisson goal model for a hypothetical home/away match. */
+  // Half-time/full-time matrix: split the full-match Poisson rates into two
+  // independent halves. The first-half share is league-specific and computed
+  // from the five domestic leagues' HT goals (home and away separately).
+  function buildHtft(summary, lambdaHome, lambdaAway) {
+    if (!summary || !summary.hasHalfTime) return null;
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    const shareHome = clamp(summary.htHomeShare || summary.htGoalShare || 0.4375, 0.3, 0.6);
+    const shareAway = clamp(summary.htAwayShare || summary.htGoalShare || 0.4375, 0.3, 0.6);
+    const lh1 = lambdaHome * shareHome;
+    const la1 = lambdaAway * shareAway;
+    const lh2 = Math.max(0, lambdaHome - lh1);
+    const la2 = Math.max(0, lambdaAway - la1);
+    const MAX_HALF = 8;
+
+    const poisson = (k, lambda) => {
+      let p = Math.exp(-lambda);
+      for (let i = 1; i <= k; i += 1) p *= lambda / i;
+      return p;
+    };
+    const first = [];
+    const second = [];
+    for (let i = 0; i <= MAX_HALF; i += 1) {
+      first.push([]);
+      second.push([]);
+      for (let j = 0; j <= MAX_HALF; j += 1) {
+        first[i].push(poisson(i, lh1) * poisson(j, la1));
+        second[i].push(poisson(i, lh2) * poisson(j, la2));
+      }
+    }
+
+    const cells = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+    const result = (h, a) => (h > a ? 0 : h === a ? 1 : 2);
+    for (let i = 0; i <= MAX_HALF; i += 1) {
+      for (let j = 0; j <= MAX_HALF; j += 1) {
+        const p1 = first[i][j];
+        if (p1 < 1e-10) continue;
+        const ht = result(i, j);
+        for (let k = 0; k <= MAX_HALF; k += 1) {
+          for (let l = 0; l <= MAX_HALF; l += 1) {
+            const p2 = second[k][l];
+            if (p2 < 1e-10) continue;
+            cells[ht][result(i + k, j + l)] += p1 * p2;
+          }
+        }
+      }
+    }
+    const total = cells.reduce((sum, row) => sum + row.reduce((s, v) => s + v, 0), 0) || 1;
+    const labels = [['胜胜', '胜平', '胜负'], ['平胜', '平平', '平负'], ['负胜', '负平', '负负']];
+    const keys = [['HH', 'HD', 'HA'], ['DH', 'DD', 'DA'], ['AH', 'AD', 'AA']];
+    const grid = cells.map((row, i) => row.map((p, j) => ({
+      key: keys[i][j],
+      label: labels[i][j],
+      p: (p / total) * 100,
+    })));
+    const top = grid.reduce((all, row) => all.concat(row), []).sort((a, b) => b.p - a.p);
+    return {
+      grid,
+      top,
+      shareHome,
+      shareAway,
+      lambdaHomeHT: lh1,
+      lambdaAwayHT: la1,
+      lambdaHome2H: lh2,
+      lambdaAway2H: la2,
+      model: '半场/全场进球拆分 · 联赛半场占比',
+    };
+  }
+
   function predictMatch(analysis, homeIdx, awayIdx) {
     const home = analysis.byIndex[homeIdx];
     const away = analysis.byIndex[awayIdx];
@@ -454,6 +542,7 @@
       .map((s) => ({ home: s.home, away: s.away, p: pct(s.p) }));
     const over25 = pct(totalDist.slice(3).reduce((sum, v) => sum + v, 0));
     const btts = pct(scorelines.filter((s) => s.home > 0 && s.away > 0).reduce((sum, s) => sum + s.p, 0));
+    const htft = buildHtft(summary, lambdaHome, lambdaAway);
     return {
       homeWin: (pHome / total) * 100,
       draw: (pDraw / total) * 100,
@@ -471,6 +560,7 @@
       injury: { home: homeInjury, away: awayInjury },
       baseLambdaHome,
       baseLambdaAway,
+      htft,
       model: 'Poisson · xG/进球 65/35 · 向联赛均值收缩 · 伤停修正',
     };
   }

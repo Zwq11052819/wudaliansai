@@ -1,6 +1,6 @@
 {
-  "version": "0f00aa844169a01f",
-  "builtAt": "2026-12-18T23:29:54+08:00",
+  "version": "cc92afd437c8c087",
+  "builtAt": "2026-12-19T12:46:58+08:00",
   "asOf": "2026-12-14",
   "squadAsOf": "2026-12-02",
   "matchCount": 1011,
@@ -11,5 +11,5 @@
   "fixtureCount": 49,
   "fixturesFetchedDate": "2026-12-18",
   "fixturesNextRefresh": "2026-12-21",
-  "bytes": 1147166
+  "bytes": 1150200
 }
